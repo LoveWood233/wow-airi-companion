@@ -1,5 +1,5 @@
 // Uses an existing Playwright installation; no browser-test dependency is added to the server.
-// Example: DASHBOARD_PLAYWRIGHT_MODULES=/path/to/airi/node_modules node --test tests/dashboard.browser.test.mjs
+// Example: DASHBOARD_PLAYWRIGHT_MODULES=/path/to/wow-companion/node_modules node --test tests/dashboard.browser.test.mjs
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';

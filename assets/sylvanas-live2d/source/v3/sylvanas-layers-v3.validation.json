@@ -1,0 +1,929 @@
+{
+  "scope": "PSD container packaging only. No Live2D rig, model, or runtime validation.",
+  "container_validation_passed": true,
+  "pixel_policy": "Unmodified RGBA bytes and dimensions. Placement only, no resizing, cropping, repainting, or source PNG writes.",
+  "manifest_version": 2,
+  "canvas_size": [
+    1143,
+    1376
+  ],
+  "layer_order": "bottom_to_top",
+  "layer_count": 29,
+  "output_file": "sylvanas-layers-v3.psd",
+  "output_bytes": 13050502,
+  "output_sha256": "a972c8f87727596575668adbd5c54aeeedcaf53bf4f014d2569fb504a07e265e",
+  "library_versions": {
+    "psd-tools": "1.17.4",
+    "Pillow": "10.3.0",
+    "numpy": "1.26.4"
+  },
+  "manifest_sha256": "dee139d74276400118b30bc9530829a89f07a1d501c7530bced78ca94243f6ef",
+  "layers_with_pixels_outside_canvas": [
+    "EyeWhiteR",
+    "IrisL",
+    "IrisR",
+    "EyeLashUpperL",
+    "LipLower"
+  ],
+  "layers": [
+    {
+      "name": "CapeBack",
+      "source": "../layers/cape-back-v1.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        146,
+        153,
+        904,
+        1312
+      ],
+      "document_alpha_bbox": [
+        146,
+        153,
+        904,
+        1312
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "1865189fe9373d029424b51f6b563c27e676dd4c174a2aedffa1edb404748db3",
+      "source_rgba_sha256": "2319ac90fad68de13a82af49952e64f7a11809e06c0cf8697c3a874a6206fbfc",
+      "psd_layer_rgba_sha256": "2319ac90fad68de13a82af49952e64f7a11809e06c0cf8697c3a874a6206fbfc",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "HairBack",
+      "source": "layers/hair-back.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        154,
+        117,
+        1059,
+        1224
+      ],
+      "document_alpha_bbox": [
+        154,
+        117,
+        1059,
+        1224
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "718b65bfc4886a6f2f73af0a93253cb9abb9d17bb2818a9cbeed766ad379047f",
+      "source_rgba_sha256": "0dd95f6af0ebfe349776b27257a03a8a167ed2efad13a93ba37c5c5f09088ce8",
+      "psd_layer_rgba_sha256": "0dd95f6af0ebfe349776b27257a03a8a167ed2efad13a93ba37c5c5f09088ce8",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "LegL",
+      "source": "layers/leg-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        98,
+        166,
+        1083,
+        1336
+      ],
+      "document_alpha_bbox": [
+        98,
+        166,
+        1083,
+        1336
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "d49c20e3960371ed0af783d0e8fc2bb40202c737b6fdf794fc08b5232162a7f1",
+      "source_rgba_sha256": "5b152506b4e6cc526d1c5aedc56d42f16e4d9ed6a9dd0ef4b4fec8df609ac889",
+      "psd_layer_rgba_sha256": "5b152506b4e6cc526d1c5aedc56d42f16e4d9ed6a9dd0ef4b4fec8df609ac889",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "LegR",
+      "source": "layers/leg-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        31,
+        55,
+        1057,
+        1303
+      ],
+      "document_alpha_bbox": [
+        31,
+        55,
+        1057,
+        1303
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "574eaff1eb850d0e4bfa606ae39d01590296f4475c76b3b15fd7f9481b21360b",
+      "source_rgba_sha256": "0f547473212ee9d482dfd48058ec5b8f76c8fd9216b8fb1688c75887749c8295",
+      "psd_layer_rgba_sha256": "0f547473212ee9d482dfd48058ec5b8f76c8fd9216b8fb1688c75887749c8295",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "UpperArmL",
+      "source": "layers/upper-arm-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        120,
+        93,
+        1123,
+        1190
+      ],
+      "document_alpha_bbox": [
+        120,
+        93,
+        1123,
+        1190
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "e1c2edc0a814e07e68147418c1624586214014f028fd807887d77f80df046bc9",
+      "source_rgba_sha256": "2ff420ea14c0af69ef1efa9abb7a5718302d4e8b7a695a75d8043a3d5e3017d6",
+      "psd_layer_rgba_sha256": "2ff420ea14c0af69ef1efa9abb7a5718302d4e8b7a695a75d8043a3d5e3017d6",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "UpperArmR",
+      "source": "layers/upper-arm-left-clean.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        210,
+        79,
+        1105,
+        1238
+      ],
+      "document_alpha_bbox": [
+        210,
+        79,
+        1105,
+        1238
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "ee4beaa6aff39d9e7b2c2eb8c64c71b922cdcb4d746ec5fb8147e0d9b99d5e93",
+      "source_rgba_sha256": "f92b4362894c2ae231ba45826c2a87371b960c16ba813dcb145325aeb4984746",
+      "psd_layer_rgba_sha256": "f92b4362894c2ae231ba45826c2a87371b960c16ba813dcb145325aeb4984746",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "Torso",
+      "source": "layers/torso-short.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        30,
+        -60
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        114,
+        110,
+        987,
+        1413
+      ],
+      "document_alpha_bbox": [
+        144,
+        50,
+        1017,
+        1353
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "d3ed78db1cf4568505cf7f209b777612291ca67f9727b97e3e89e5b177c2dc70",
+      "source_rgba_sha256": "fe067e71e9d6e968c81a79d7670a6385b0ae868a678264211de82d322e6ef3a3",
+      "psd_layer_rgba_sha256": "fe067e71e9d6e968c81a79d7670a6385b0ae868a678264211de82d322e6ef3a3",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "ForearmHandL",
+      "source": "layers/forearm-hand-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        130,
+        69,
+        1113,
+        1184
+      ],
+      "document_alpha_bbox": [
+        130,
+        69,
+        1113,
+        1184
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "ab164f927499d273d34217b1ec46908dfad459d37784b4feb40ef2936f119ffe",
+      "source_rgba_sha256": "c364121fc28bab4ecb939706d85334eed4b078c5549ff9a66141fae43330728c",
+      "psd_layer_rgba_sha256": "c364121fc28bab4ecb939706d85334eed4b078c5549ff9a66141fae43330728c",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "ForearmHandR",
+      "source": "layers/forearm-hand-left-clean.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        234,
+        537,
+        1000,
+        1240
+      ],
+      "document_alpha_bbox": [
+        234,
+        537,
+        1000,
+        1240
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "da583ba4f6f844e2c93fdd27f1983319d8342b718bc6518ba56fe4135bd2d329",
+      "source_rgba_sha256": "b0f6d1bd147feedb504783f0a177f47cc009e99ff7c48388b760e7ad12a44eb6",
+      "psd_layer_rgba_sha256": "b0f6d1bd147feedb504783f0a177f47cc009e99ff7c48388b760e7ad12a44eb6",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EarL",
+      "source": "layers/ear-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        194,
+        79,
+        968,
+        1320
+      ],
+      "document_alpha_bbox": [
+        194,
+        79,
+        968,
+        1320
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "26eea05656b2d49ffda5c0801fe4212511a2a221992a06534d5741c80a6e6bd6",
+      "source_rgba_sha256": "53dccd569b9340081992deed5a58ff13c39abe322f1534ab718e9765505b89ad",
+      "psd_layer_rgba_sha256": "53dccd569b9340081992deed5a58ff13c39abe322f1534ab718e9765505b89ad",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EarR",
+      "source": "layers/ear-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        89,
+        61,
+        1073,
+        1207
+      ],
+      "document_alpha_bbox": [
+        89,
+        61,
+        1073,
+        1207
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "8a7d8d49ca90685f1c28425d77fb45b5601f2b473edd0a86ac24b768aa00976d",
+      "source_rgba_sha256": "c912560f57fa7b879779652702d1b4f3a56011dcf79f3cc7738f0f63239ed53e",
+      "psd_layer_rgba_sha256": "c912560f57fa7b879779652702d1b4f3a56011dcf79f3cc7738f0f63239ed53e",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "FaceSkin",
+      "source": "layers/face-skin.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        30,
+        -30
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        122,
+        72,
+        1013,
+        1220
+      ],
+      "document_alpha_bbox": [
+        152,
+        42,
+        1043,
+        1190
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "f82fe02dcda00328880dc2d9a52cc063b49477895edf8caa9bf3414bdc38c6f6",
+      "source_rgba_sha256": "f88b3c24b360d812c04c73c53cfb3fa7de9713a7b6e5bd248643fec91845617e",
+      "psd_layer_rgba_sha256": "f88b3c24b360d812c04c73c53cfb3fa7de9713a7b6e5bd248643fec91845617e",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EyeWhiteL",
+      "source": "layers/eye-white-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        26,
+        -27
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        72,
+        53,
+        959,
+        1387
+      ],
+      "document_alpha_bbox": [
+        98,
+        26,
+        985,
+        1360
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "e7a7353931b6a4dd451fc66ffc87d03ca1ddcf181973902c233d66e4a192bd81",
+      "source_rgba_sha256": "af037278fb63d60b8dbc376f3a31d1824e71d2fd137dff111469e56f63213da7",
+      "psd_layer_rgba_sha256": "af037278fb63d60b8dbc376f3a31d1824e71d2fd137dff111469e56f63213da7",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EyeWhiteR",
+      "source": "layers/eye-white-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        25,
+        -40
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        66,
+        39,
+        1038,
+        1333
+      ],
+      "document_alpha_bbox": [
+        91,
+        -1,
+        1063,
+        1293
+      ],
+      "nontransparent_pixels_inside_canvas": false,
+      "png_sha256": "1d3e487ec13e56bd32c82cf90d6f11c943c03ad4b9df86399d3b70d4c463edfc",
+      "source_rgba_sha256": "ff19c7ab436d092a0308ddabf7b9bfe2754b51ad1c9d6aa4b0c99bcf344b5ba1",
+      "psd_layer_rgba_sha256": "ff19c7ab436d092a0308ddabf7b9bfe2754b51ad1c9d6aa4b0c99bcf344b5ba1",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "IrisL",
+      "source": "layers/iris-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        42,
+        -53
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        405,
+        37,
+        979,
+        1349
+      ],
+      "document_alpha_bbox": [
+        447,
+        -16,
+        1021,
+        1296
+      ],
+      "nontransparent_pixels_inside_canvas": false,
+      "png_sha256": "6e3e332fb5a6587700eaf2baaf52910d60f5b2f2be8d45aab6bb939d0157d4e2",
+      "source_rgba_sha256": "5448cb366ea835726d7230835dfac94726a6490f928ae3f6e261401546a1f2d5",
+      "psd_layer_rgba_sha256": "5448cb366ea835726d7230835dfac94726a6490f928ae3f6e261401546a1f2d5",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "IrisR",
+      "source": "layers/iris-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        35,
+        -59
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        300,
+        19,
+        1011,
+        1025
+      ],
+      "document_alpha_bbox": [
+        335,
+        -40,
+        1046,
+        966
+      ],
+      "nontransparent_pixels_inside_canvas": false,
+      "png_sha256": "2ebd63e81fcc85b8a1f0adcc46324de28a8994b346c6c35ac8b1f07204c2fdb9",
+      "source_rgba_sha256": "4bb29803a8c7852a3fe013551cfd8ff42553c2861293f7e8ab01b2df1bc58bfc",
+      "psd_layer_rgba_sha256": "4bb29803a8c7852a3fe013551cfd8ff42553c2861293f7e8ab01b2df1bc58bfc",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EyeLineLowerL",
+      "source": "layers/eye-line-lower-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        11,
+        -45
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        0,
+        195,
+        987,
+        1301
+      ],
+      "document_alpha_bbox": [
+        11,
+        150,
+        998,
+        1256
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "4fb2bfc6f42e207933bc49333b5aecbab4388ee7a39a621d64727406f84d7733",
+      "source_rgba_sha256": "1a8799186897b426b705ab222dd1775029ca9bb741573d7cf3ce156ac1ee011d",
+      "psd_layer_rgba_sha256": "1a8799186897b426b705ab222dd1775029ca9bb741573d7cf3ce156ac1ee011d",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EyeLineLowerR",
+      "source": "layers/eye-line-lower-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        22,
+        -70
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        0,
+        160,
+        904,
+        1349
+      ],
+      "document_alpha_bbox": [
+        22,
+        90,
+        926,
+        1279
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "c66326e0ee6fb4901e0f4ff5b783233a6f13992a069823e56772bc6cbf13268a",
+      "source_rgba_sha256": "fcb5d9e56cfe91f93d82f9e7222c688c23eb615e69701a3e450050b923cd4aca",
+      "psd_layer_rgba_sha256": "fcb5d9e56cfe91f93d82f9e7222c688c23eb615e69701a3e450050b923cd4aca",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EyeLashUpperL",
+      "source": "layers/eye-lash-upper-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        16,
+        -24
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        49,
+        19,
+        1058,
+        1412
+      ],
+      "document_alpha_bbox": [
+        65,
+        -5,
+        1074,
+        1388
+      ],
+      "nontransparent_pixels_inside_canvas": false,
+      "png_sha256": "4a778fbdb82f02296d5f26a66f33ad8bcfef9bfaa4886b4030d92787067b1e8d",
+      "source_rgba_sha256": "b92169af9b30b65f854f90fc630c9333e3c20b7cb16080a55e1e51a5f6a6bd82",
+      "psd_layer_rgba_sha256": "b92169af9b30b65f854f90fc630c9333e3c20b7cb16080a55e1e51a5f6a6bd82",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "EyeLashUpperR",
+      "source": "layers/eye-lash-upper-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "origin": [
+        52,
+        -33
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        57,
+        314,
+        963,
+        1220
+      ],
+      "document_alpha_bbox": [
+        109,
+        281,
+        1015,
+        1187
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "d49354f497c1893c2f54ea87a495776c366e8d1d5547926b46a72e4a74de84bd",
+      "source_rgba_sha256": "e75f056941a2e55e29ba2b78748a2435bc121b6e273ecd17c689ab876bb6bf51",
+      "psd_layer_rgba_sha256": "e75f056941a2e55e29ba2b78748a2435bc121b6e273ecd17c689ab876bb6bf51",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "BrowL",
+      "source": "layers/brow-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        19,
+        37,
+        815,
+        1320
+      ],
+      "document_alpha_bbox": [
+        19,
+        37,
+        815,
+        1320
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "9454aa4e3146dba8ed4debe3a4a3e6f193dd44c6d78ea0daf5ea48ca8ccbdb78",
+      "source_rgba_sha256": "d0b0016eb93f04e9bbe8526a9555bd1b9b19871da48cf9f57eb5074b86b4a18f",
+      "psd_layer_rgba_sha256": "d0b0016eb93f04e9bbe8526a9555bd1b9b19871da48cf9f57eb5074b86b4a18f",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "BrowR",
+      "source": "layers/brow-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        130,
+        117,
+        1075,
+        1096
+      ],
+      "document_alpha_bbox": [
+        130,
+        117,
+        1075,
+        1096
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "4bc8369af144200ea0920dd4ab5330060c421153fbcffc97d8d0ad71a6daeb3d",
+      "source_rgba_sha256": "b4385cb10146537120cb0e7cc47bb530af858bf3fb2e3eff47d5701c6ea456e5",
+      "psd_layer_rgba_sha256": "b4385cb10146537120cb0e7cc47bb530af858bf3fb2e3eff47d5701c6ea456e5",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "MouthInner",
+      "source": "layers/mouth-inner.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": false,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        98,
+        167,
+        630,
+        1240
+      ],
+      "document_alpha_bbox": [
+        98,
+        167,
+        630,
+        1240
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "4ea014a6467b5e325b569028b6d59e82b064bb7621220106b7973a9fa894f73e",
+      "source_rgba_sha256": "6ea1f211c4b00cf10949a929c6e98ee7f855bfcb2a4f41ab7341b2d4e861f9fa",
+      "psd_layer_rgba_sha256": "6ea1f211c4b00cf10949a929c6e98ee7f855bfcb2a4f41ab7341b2d4e861f9fa",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "LipLower",
+      "source": "layers/lip-lower.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        2,
+        8
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        0,
+        21,
+        1129,
+        1376
+      ],
+      "document_alpha_bbox": [
+        2,
+        29,
+        1131,
+        1384
+      ],
+      "nontransparent_pixels_inside_canvas": false,
+      "png_sha256": "51238491388ea08de9787b2f45315167cedd221b19b075fe1705b9aaa651dc12",
+      "source_rgba_sha256": "26e3513e8976ec246256c6b95fad93390d6c199151dbf83aff27192a5c42d385",
+      "psd_layer_rgba_sha256": "26e3513e8976ec246256c6b95fad93390d6c199151dbf83aff27192a5c42d385",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "LipUpper",
+      "source": "layers/lip-upper.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        403,
+        301,
+        1067,
+        670
+      ],
+      "document_alpha_bbox": [
+        403,
+        301,
+        1067,
+        670
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "9d36f39158a940430aa76fcf1a9bf51d94c7ca2caf826b4dabf15ae1a61972f6",
+      "source_rgba_sha256": "122e93acc5790fcb28bf5724725ac05dcf93516c4f8a7b41bca685f52c5f1329",
+      "psd_layer_rgba_sha256": "122e93acc5790fcb28bf5724725ac05dcf93516c4f8a7b41bca685f52c5f1329",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "HairSideL",
+      "source": "layers/hair-side-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        100,
+        55,
+        1123,
+        1354
+      ],
+      "document_alpha_bbox": [
+        100,
+        55,
+        1123,
+        1354
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "b5ce318074a6296ceac4a7eb264a0a605e33c80a1b41feb3678160ccb4c0b3ef",
+      "source_rgba_sha256": "c942b9ab436d2051064529760c24ac461702579a124c5005eb366dcc757f929a",
+      "psd_layer_rgba_sha256": "c942b9ab436d2051064529760c24ac461702579a124c5005eb366dcc757f929a",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "HairSideR",
+      "source": "layers/hair-side-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        176,
+        36,
+        930,
+        1350
+      ],
+      "document_alpha_bbox": [
+        176,
+        36,
+        930,
+        1350
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "f14899d565dd98df7dbc9c3b7971f80d5554f005f8a1ed57725cac1421f7f6d0",
+      "source_rgba_sha256": "dee0f0d1b0dcdddb9632935f1e63408b7d3c739d8d042d9c9dd5cc8877543738",
+      "psd_layer_rgba_sha256": "dee0f0d1b0dcdddb9632935f1e63408b7d3c739d8d042d9c9dd5cc8877543738",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "HairBangs",
+      "source": "layers/hair-bangs-clean.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        75,
+        189,
+        853,
+        976
+      ],
+      "document_alpha_bbox": [
+        75,
+        189,
+        853,
+        976
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "8427f11b77729ac6c78d3deb51c8bba78ca0cd5c077faa0996dc9d84780ba0b3",
+      "source_rgba_sha256": "b36548541415bab37fb162fb018b2eff7fee51e29d31a6476de0e45b8cf2eaaf",
+      "psd_layer_rgba_sha256": "b36548541415bab37fb162fb018b2eff7fee51e29d31a6476de0e45b8cf2eaaf",
+      "rgba_roundtrip_identical": true
+    },
+    {
+      "name": "HoodShell",
+      "source": "layers/hood-shell.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible": true,
+      "opacity": 255,
+      "source_alpha_bbox": [
+        73,
+        102,
+        1105,
+        1140
+      ],
+      "document_alpha_bbox": [
+        73,
+        102,
+        1105,
+        1140
+      ],
+      "nontransparent_pixels_inside_canvas": true,
+      "png_sha256": "441b0801b3903cd4d9a791227adda05c06b86473c5ce28059c8b6932c4126b77",
+      "source_rgba_sha256": "45cf9515554e26190100ca6c8d4faf1c72df83f0225fceb3d82e580c00149951",
+      "psd_layer_rgba_sha256": "45cf9515554e26190100ca6c8d4faf1c72df83f0225fceb3d82e580c00149951",
+      "rgba_roundtrip_identical": true
+    }
+  ]
+}

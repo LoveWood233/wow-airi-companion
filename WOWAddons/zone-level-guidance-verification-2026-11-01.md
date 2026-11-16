@@ -14,7 +14,7 @@
 
 ## 修改
 
-`I:\GameTools\airi\apps\stage-tamagotchi\src\renderer\stores\wow-companion.ts`：
+`I:\GameTools\wow-companion\apps\stage-tamagotchi\src\renderer\stores\wow-companion.ts`：
 
 - 区域播报增加角色当前等级。
 - 普通对话和区域播报共享区域等级建议规则。
@@ -24,19 +24,19 @@
 - 未知等级条件时明确说明尚未确认，不编造等级区间、经验惩罚、任务锁定、路线或 NPC。
 - 禁止把资料片整体范围或其他游戏版本要求作为当前区域的结论。
 
-ADR：`I:\GameTools\airi\docs\ai\adr\wow-companion-location-lore.md`。
+ADR：`I:\GameTools\wow-companion\docs\ai\adr\wow-companion-location-lore.md`。
 
 ## 验证
 
-以下 pnpm 命令均带 `--config.verify-deps-before-run=false`，在 AIRI 根目录运行。
+以下 pnpm 命令均带 `--config.verify-deps-before-run=false`，在 wow-companion 根目录运行。
 
 | 命令 | 结果 |
 | --- | --- |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-companion.browser.test.ts -t 'includes player level and evidence limits\|requires specific zone level evidence'` | 修改前新增的 2 项回归用例均失败，复现缺少等级和约束的问题 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-companion.browser.test.ts` | 最终 125 项通过 |
 | `pnpm exec eslint apps/stage-tamagotchi/src/renderer/stores/wow-companion.ts apps/stage-tamagotchi/src/renderer/pages/settings/wow-companion.browser.test.ts` | 通过，无输出 |
-| `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi build` | 通过，更新本地 `out` 构建产物 |
+| `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi build` | 通过，更新本地 `out` 构建产物 |
 | `pnpm lint` | 通过，0 个错误、670 个警告 |
 
 日志：`I:\GameTools\WOWAddons\logs\zone-level-*.log`。

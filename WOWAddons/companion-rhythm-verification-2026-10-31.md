@@ -2,7 +2,7 @@
 
 日期：2026-10-31
 
-项目：`I:\GameTools\airi`
+项目：`I:\GameTools\wow-companion`
 
 ## 已实现
 
@@ -23,16 +23,16 @@
 
 ## 自动检查
 
-工作目录：`I:\GameTools\airi`。
+工作目录：`I:\GameTools\wow-companion`。
 
 | 命令 | 结果 |
 | --- | --- |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-rhythm.test.ts wow-companion-policy.test.ts wow-companion-idle.test.ts wow-companion-location-policy.test.ts wow-scenery-controller.test.ts` | 154 项通过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-chatter-settings.browser.test.ts wow-chatter.browser.test.ts` | 最终 35 项通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi build` | 通过 |
-| `pnpm -F @proj-airi/i18n typecheck` | 通过 |
-| `pnpm -F @proj-airi/i18n build` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi build` | 通过 |
+| `pnpm -F @wow-companion/i18n typecheck` | 通过 |
+| `pnpm -F @wow-companion/i18n build` | 通过 |
 | `pnpm lint` | 0 错误、670 项既有警告 |
 | `pnpm typecheck` | 既有 scenarios-stage-tamagotchi-browser 包缺少 vue-tsc，未通过；本次桌面独立检查通过 |
 
@@ -45,9 +45,9 @@
 本轮没有请求真实付费模型或语音服务，也未更改游戏插件和 MCP 配置。
 实际角色台词、音色及游戏事件采集仍需用户实机验证。“完成真实链路验收”仍按原要求排除。
 
-- [节奏策略](/I:/GameTools/airi/apps/stage-tamagotchi/src/renderer/stores/wow-companion-rhythm.ts)
-- [闲聊设置](/I:/GameTools/airi/apps/stage-tamagotchi/src/renderer/components/wow-chatter-settings.vue)
-- [设计记录](/I:/GameTools/airi/docs/ai/adr/wow-companion-rhythm.md)
+- [节奏策略](/I:/GameTools/wow-companion/apps/stage-tamagotchi/src/renderer/stores/wow-companion-rhythm.ts)
+- [闲聊设置](/I:/GameTools/wow-companion/apps/stage-tamagotchi/src/renderer/components/wow-chatter-settings.vue)
+- [设计记录](/I:/GameTools/wow-companion/docs/ai/adr/wow-companion-rhythm.md)
 - 截图：`I:\GameTools\WOWAddons\output\companion-rhythm`
 - 日志：`I:\GameTools\WOWAddons\logs\rhythm-*.log`
 

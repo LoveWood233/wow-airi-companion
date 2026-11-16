@@ -2,7 +2,7 @@
 
 日期：2026-10-31
 
-项目：`I:\GameTools\airi`
+项目：`I:\GameTools\wow-companion`
 
 ## 本次范围
 
@@ -31,16 +31,16 @@
 
 ## 验证命令与结果
 
-工作目录均为 `I:\GameTools\airi`。
+工作目录均为 `I:\GameTools\wow-companion`。
 
 | 命令 | 结果 |
 | --- | --- |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-mcp-evidence.test.ts` | 5 项通过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-mcp-check.browser.test.ts wow-guide.browser.test.ts use-wow-guide-startup.browser.test.ts wow-setup-checks.browser.test.ts` | 26 项通过，其中新入口 9 项 |
-| `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi build` | 最后一次桌面构建通过 |
-| `pnpm -F @proj-airi/i18n typecheck` | 通过 |
-| `pnpm -F @proj-airi/i18n build` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi build` | 最后一次桌面构建通过 |
+| `pnpm -F @wow-companion/i18n typecheck` | 通过 |
+| `pnpm -F @wow-companion/i18n build` | 通过 |
 | `pnpm lint` | 0 错误、670 项既有警告 |
 | `pnpm typecheck` | 未通过：既有场景包缺少 vue-tsc，MediaPipe 包缺少本地依赖，与本次改动无关 |
 
@@ -53,9 +53,9 @@
 
 ## 文件与交付
 
-- [验收界面](/I:/GameTools/airi/apps/stage-tamagotchi/src/renderer/components/wow-mcp-check.vue)
-- [工具回执与来源检查](/I:/GameTools/airi/apps/stage-tamagotchi/src/renderer/utils/wow-mcp-evidence.ts)
-- [设计记录](/I:/GameTools/airi/docs/ai/adr/wow-companion-mcp-acceptance.md)
+- [验收界面](/I:/GameTools/wow-companion/apps/stage-tamagotchi/src/renderer/components/wow-mcp-check.vue)
+- [工具回执与来源检查](/I:/GameTools/wow-companion/apps/stage-tamagotchi/src/renderer/utils/wow-mcp-evidence.ts)
+- [设计记录](/I:/GameTools/wow-companion/docs/ai/adr/wow-companion-mcp-acceptance.md)
 - [功能现状与扩展规划](/I:/GameTools/WOWAddons/魔兽陪伴精灵-功能现状与扩展规划.md)
 - [中文深色窄屏截图](/I:/GameTools/WOWAddons/output/mcp-acceptance/wow-mcp-check-zh-dark.png)
 - 日志：`I:\GameTools\WOWAddons\logs\mcp-acceptance-*.log`

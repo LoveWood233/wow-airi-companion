@@ -1,0 +1,39 @@
+{
+  "name": "@wow-companion/discord-bot",
+  "type": "module",
+  "private": true,
+  "description": "Discord bot for WOW_COMPANION",
+  "author": {
+    "name": "LoveWood233",
+    "url": "https://github.com/LoveWood233"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/integrations/discord-bot"
+  },
+  "scripts": {
+    "start": "tsx --env-file=.env --env-file-if-exists=.env.local src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@discordjs/voice": "catalog:",
+    "@guiiai/logg": "catalog:",
+    "@huggingface/transformers": "catalog:",
+    "@snazzah/davey": "catalog:",
+    "@wow-companion/audio": "workspace:^",
+    "@wow-companion/server-sdk": "workspace:^",
+    "@wow-companion/server-shared": "workspace:^",
+    "@xsai-ext/providers": "catalog:",
+    "@xsai/generate-speech": "catalog:",
+    "@xsai/generate-text": "catalog:",
+    "@xsai/generate-transcription": "catalog:",
+    "@xsai/shared-chat": "catalog:",
+    "discord.js": "catalog:",
+    "libsodium-wrappers": "catalog:",
+    "opusscript": "catalog:",
+    "tsx": "catalog:",
+    "wavefile": "catalog:"
+  }
+}

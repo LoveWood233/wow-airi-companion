@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>希尔瓦娜斯 v3 图层注册检查</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div><h1>希尔瓦娜斯 v3 · 图层注册检查</h1><p>原始 PNG 直接叠放。缩放与镜像只影响预览，并记录为 Cubism 待做的模型变换。</p></div>
+    <div class="actions"><button id="import-button">载入注册 JSON</button><input type="file" id="import-file" accept=".json,application/json" hidden><button id="export-button">导出注册 JSON</button></div>
+  </header>
+  <main>
+    <aside class="layers-panel">
+      <h2>图层 <span id="layer-count"></span></h2>
+      <p class="hint">列表按绘制顺序从上至下显示。勾选可见性，点击名称调整。</p>
+      <div class="actions small"><button id="show-all">全部显示</button><button id="hide-all">全部隐藏</button><button id="reset-layout">恢复初始注册</button></div>
+      <div id="layer-list"></div>
+    </aside>
+    <section class="preview-panel" aria-label="原始图层预览">
+      <div class="preview-tools">
+        <label>显示缩放 <input id="zoom" type="range" min="20" max="100" value="50"><output id="zoom-value">50%</output></label>
+        <label><input id="reference-visible" type="checkbox">参考原画覆盖</label>
+        <label>参考透明度 <input id="reference-opacity" type="range" min="0" max="100" value="35"><output id="reference-value">35%</output></label>
+        <label><input id="bounds-visible" type="checkbox" checked>选中层边界</label>
+      </div>
+      <div id="scene-viewport"><div id="scene-scale"><div id="scene"><div id="images"></div><img id="reference" alt="原始概念参考" hidden><div id="selected-bounds" hidden></div></div></div></div>
+      <p id="load-status" role="status">正在读取注册清单…</p>
+    </section>
+    <aside class="settings-panel">
+      <h2 id="selected-name">请选择图层</h2>
+      <dl id="source-info"></dl>
+      <fieldset id="layer-settings" disabled>
+        <legend>图层放置与模型变换</legend>
+        <div class="field-grid">
+          <label>画布 X <input id="origin-x" type="number" step="1"></label>
+          <label>画布 Y <input id="origin-y" type="number" step="1"></label>
+          <label>模型缩放 <input id="model-scale" type="number" min="0.05" max="5" step="0.01"></label>
+          <label>镜像 <span><input id="model-mirror" type="checkbox">水平翻转</span></label>
+        </div>
+        <p class="hint">X/Y 是 PSD 图层原点。模型缩放和镜像不改变 PNG，也不会由 PSD 打包器执行，需在 Cubism 内完成。</p>
+        <p id="transform-pivot" class="hint"></p>
+        <label>问题与待做事项<textarea id="layer-note" rows="5"></textarea></label>
+      </fieldset>
+      <div class="notice"><strong>这是注册草稿，不是 Live2D 成品。</strong><p>检查页没有网格、关键形、物理或 MOC3，不代表任何动画已绑定。</p><p id="missing-layers"></p></div>
+      <details><summary>当前注册 JSON</summary><pre id="json-preview"></pre></details>
+    </aside>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "@wow-companion/evals-asr-rewrite",
+  "type": "module",
+  "private": true,
+  "description": "Vieval suite for the rewrite of speech recognition text",
+  "author": {
+    "name": "LoveWood233",
+    "url": "https://github.com/LoveWood233"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/evals/asr-rewrite"
+  },
+  "scripts": {
+    "eval:run": "vieval run --config ./vieval.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@wow-companion/agents": "workspace:^",
+    "@wow-companion/provider-inference": "workspace:^",
+    "valibot": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "vieval": "catalog:"
+  }
+}

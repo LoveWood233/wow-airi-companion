@@ -14,14 +14,14 @@
 
 观看与重建
 仓库预览见preview/happy-jump.mp4（八职业开心蹦跳）与preview/continuity-comparison.mp4（连续性对照）。
-MP4是带背景的观看副本；AIRI使用每个职业目录中的透明WebM。
+MP4是带背景的观看副本；wow-companion使用每个职业目录中的透明WebM。
 源文件不包含生成的视频；先按README运行tools/render.py，完整生成的职业位于build/packs/。
 tools/package.py生成的ZIP包含packs/<职业>/pack.json与120个WebM，以及IMPORT.txt和ATTRIBUTION.txt。
 该ZIP不包含预览页面、图集、提示词和验证报告；这些内容保存在Git仓库资产目录。
 
 导入步骤
 1. 完整解压ZIP，不要直接把ZIP作为角色目录选择。
-2. 在AIRI的大肥鱼资源包导入入口，选择packs下面某一个职业文件夹。
+2. 在wow-companion的大肥鱼资源包导入入口，选择packs下面某一个职业文件夹。
    所选文件夹内应直接看到pack.json和120个.webm文件。
 3. 按需分别导入八职业，选择名称含“120动作 60fps v0.3.1”的角色包。
 
@@ -52,7 +52,7 @@ pack.json沿用原版严格version=1 schema。
 大哭
 开心蹦跳
 新增6动作放入现有categories接口的“情绪”分类，可以按精确动作名调用。
-本资源包没有修改AIRI已有的自动emotion映射；不会凭资源文件新增fear/cry等自动路由。
+本资源包没有修改wow-companion已有的自动emotion映射；不会凭资源文件新增fear/cry等自动路由。
 
 核验与源文件
 以下路径均相对于Git仓库的assets/dafeiyu-classic目录，未收录到生成的ZIP中。
@@ -63,9 +63,9 @@ verification/portable-render-smoke.json：独立重建两段关键动作的逐�
 source/sheets/、source/base-keyframes/、source/prompts/、source/provenance/：图源、提示词与制作记录。
 本次工具运行的报告输出到build/中，具体命令和路径见README。
 连续性抽检不代表960段全部关节均经逐帧人工验收；复杂遮挡处仍可能出现重影。
-导入验证在隔离临时profile完成；没有在用户当前AIRI Electron窗口中做运行验收。
+导入验证在隔离临时profile完成；没有在用户当前wow-companion Electron窗口中做运行验收。
 
 目标接口源码
-LoveWood233/wow-airi-companion
+LoveWood233/wow-companion
 e3ddb35f8bf692c4fe3f8284caae9f4e4d526790
 https://github.com/LoveWood233/wow-airi-companion/blob/e3ddb35f8bf692c4fe3f8284caae9f4e4d526790/HANDOVER.md

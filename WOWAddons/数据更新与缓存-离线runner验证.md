@@ -24,12 +24,12 @@
 复现 Node 集成：
 
 ```powershell
-Set-Location 'I:\GameTools\airi'
+Set-Location 'I:\GameTools\wow-companion'
 $env:pnpm_config_verify_deps_before_run='false'
-$env:AIRI_WOW_RUNTIME_TEST_PYTHON=(Get-Command python).Source
-$env:AIRI_WOW_RETAIL_TEST_BRIDGE_DIR='I:/GameTools/WOWAddons/WoWCompanionBridge'
-$env:AIRI_WOW_UPDATE_TEST_TOOLS_DIR='I:/GameTools/CASCExplorer'
-pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node --no-file-parallelism src/main/services/airi/wow-data-update-service.test.ts src/main/services/airi/wow-retail-database-service.test.ts
+$env:WOW_COMPANION_WOW_RUNTIME_TEST_PYTHON=(Get-Command python).Source
+$env:WOW_COMPANION_WOW_RETAIL_TEST_BRIDGE_DIR='I:/GameTools/WOWAddons/WoWCompanionBridge'
+$env:WOW_COMPANION_WOW_UPDATE_TEST_TOOLS_DIR='I:/GameTools/CASCExplorer'
+pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node --no-file-parallelism src/main/services/wow-companion/wow-data-update-service.test.ts src/main/services/wow-companion/wow-retail-database-service.test.ts
 ```
 
 ## 尚未验收

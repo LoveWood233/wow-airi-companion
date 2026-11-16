@@ -42,27 +42,27 @@
 
 ## 修改位置
 
-- `I:\GameTools\airi\apps\stage-tamagotchi\src\renderer\stores\wow-companion-equipment-prompt.ts`
-- `I:\GameTools\airi\apps\stage-tamagotchi\src\renderer\stores\wow-companion.ts`
+- `I:\GameTools\wow-companion\apps\stage-tamagotchi\src\renderer\stores\wow-companion-equipment-prompt.ts`
+- `I:\GameTools\wow-companion\apps\stage-tamagotchi\src\renderer\stores\wow-companion.ts`
 - 对应控制器单元测试和 `wow-companion.browser.test.ts`
-- `I:\GameTools\airi\packages\i18n\src\locales\en\wow-companion.yaml`
-- `I:\GameTools\airi\packages\i18n\src\locales\zh-Hans\wow-companion.yaml`
-- `I:\GameTools\airi\docs\ai\adr\wow-companion-fast-equipment-offers.md`
+- `I:\GameTools\wow-companion\packages\i18n\src\locales\en\wow-companion.yaml`
+- `I:\GameTools\wow-companion\packages\i18n\src\locales\zh-Hans\wow-companion.yaml`
+- `I:\GameTools\wow-companion\docs\ai\adr\wow-companion-fast-equipment-offers.md`
 
 ## 验证结果
 
-pnpm 命令均带 `--config.verify-deps-before-run=false`，在 AIRI 根目录运行。
+pnpm 命令均带 `--config.verify-deps-before-run=false`，在 wow-companion 根目录运行。
 
 | 命令 | 最终结果 |
 | --- | --- |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-equipment-prompt.test.ts wow-companion-equipment-comparisons.test.ts` | 97 项通过，2 项按运行条件跳过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-companion.browser.test.ts` | 128 项通过 |
-| `pnpm -F @proj-airi/i18n build` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi build` | 通过，更新本地 `out` 构建 |
+| `pnpm -F @wow-companion/i18n build` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi build` | 通过，更新本地 `out` 构建 |
 | `pnpm exec eslint <本次修改的四个 TS 文件和两个 YAML 文件> --fix` | 通过，无输出 |
 | `pnpm lint` | 0 个错误、670 个警告 |
-| `pnpm typecheck` | 未通过：既有模块 `@proj-airi/scenarios-stage-tamagotchi-browser` 找不到 `vue-tsc`，退出码 127 |
+| `pnpm typecheck` | 未通过：既有模块 `@wow-companion/scenarios-stage-tamagotchi-browser` 找不到 `vue-tsc`，退出码 127 |
 
 新增回归用例先复现了原来的静默行为。
 后续测试还发现并修复了复核提醒与延迟换装邀请的去重和优先级冲突。

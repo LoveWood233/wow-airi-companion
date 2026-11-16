@@ -1,12 +1,13 @@
 $ErrorActionPreference = 'Stop'
 $fixtureRoot = Join-Path ([IO.Path]::GetTempPath()) ('wow-companion-launcher-' + [guid]::NewGuid())
 $launcherRoot = Join-Path $fixtureRoot 'WOWAddons'
-$sourceRoot = Join-Path $fixtureRoot 'airi'
+$sourceRoot = Join-Path $fixtureRoot 'wow-companion'
 $appRoot = Join-Path $sourceRoot 'apps\stage-tamagotchi'
 $packagedExe = Join-Path $appRoot 'dist-portable-2.27.1\win-unpacked\wow-companion.exe'
 $electronExe = Join-Path $appRoot 'node_modules\electron\dist\electron.exe'
-$defaultProfile = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'
+$defaultProfile = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.wow-companion'
 $oldProfile = Join-Path ([Environment]::GetFolderPath('ApplicationData')) '@proj-airi\stage-tamagotchi'
+$oldHomeProfile = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'
 $explicitProfile = Join-Path $fixtureRoot 'explicit-profile'
 $environmentProfile = Join-Path $fixtureRoot 'environment-profile'
 foreach ($directory in @($launcherRoot, (Join-Path $launcherRoot 'WoWCompanionBridge'), (Join-Path $sourceRoot 'node_modules'), (Join-Path $appRoot 'out\main'), (Split-Path $electronExe -Parent))) {
@@ -33,9 +34,9 @@ function Test-Path {
     if ($LiteralPath -eq $packagedExe) { return $global:packagedExists }
     if ($LiteralPath -eq (Join-Path $sourceRoot 'node_modules')) { return $global:dependenciesExist }
     if ($LiteralPath -eq (Join-Path $appRoot 'out\main\index.js')) { return $global:buildExists }
-    if ($LiteralPath.StartsWith($defaultProfile + '\') -or $LiteralPath.StartsWith($oldProfile + '\')) {
+    if ($LiteralPath.StartsWith($defaultProfile + '\') -or $LiteralPath.StartsWith($oldProfile + '\') -or $LiteralPath.StartsWith($oldHomeProfile + '\')) {
         $global:profileProbes++
-        return $LiteralPath.StartsWith($oldProfile + '\') -and $global:oldProfileExists
+        return ($LiteralPath.StartsWith($oldProfile + '\') -or $LiteralPath.StartsWith($oldHomeProfile + '\')) -and $global:oldProfileExists
     }
     Microsoft.PowerShell.Management\Test-Path -LiteralPath $LiteralPath -PathType $PathType
 }
@@ -87,13 +88,13 @@ $initialNode = $env:ELECTRON_RUN_AS_NODE
 $initialDirectory = (Get-Location).Path
 try {
     $cmd = Get-Content -LiteralPath (Join-Path $PSScriptRoot '..\Start-WoWCompanion.cmd') -Raw
-    Assert-True ($cmd.Contains('%~dp0Start-WoWCompanion.ps1') -and -not $cmd.Contains('wow-airi-companion')) 'CMD must use the adjacent launcher'
+    Assert-True ($cmd.Contains('%~dp0Start-WoWCompanion.ps1') -and -not $cmd.Contains('wow-companion')) 'CMD must use the adjacent launcher'
     Assert-True ($cmd.Contains('-WindowStyle Hidden') -and $cmd.Contains('latest-launcher-log.txt')) 'CMD must hide its helper and index the latest diagnostics'
     Assert-True ($cmd.Contains('launcher-%RANDOM%-%RANDOM%.log') -and -not $cmd.Contains('>>"%~dp0logs\launcher.log"')) 'Each launch must own a distinct log, including while the primary process holds an old log open'
 
     Reset-Fixture
     $global:dependenciesExist = $false
-    & $script -AiriPath $sourceRoot -UserDataPath $explicitProfile | Out-Null
+    & $script -CompanionPath $sourceRoot -UserDataPath $explicitProfile | Out-Null
     Assert-True ($global:launch.FilePath -eq $packagedExe -and $global:commandLookups -eq 0) 'Packaged release must run without source dependencies'
     Assert-True ($null -eq $global:launch.Arguments -and $global:launch.WorkingDirectory -eq (Split-Path $packagedExe -Parent)) 'Packaged release must use its own executable directory'
     Assert-True ($global:launch.Profile -eq $explicitProfile -and $global:launch.WindowStyle -eq 'Normal') 'The interactive app and startup error dialogs must remain visible'
@@ -103,17 +104,17 @@ try {
 
     Reset-Fixture
     $global:packagedExists = $false
-    & $script -AiriPath $sourceRoot | Out-Null
+    & $script -CompanionPath $sourceRoot | Out-Null
     Assert-True ($global:launch.FilePath -eq $electronExe -and $global:launch.Arguments -eq ('"' + $appRoot + '"')) 'Source fallback must launch the selected checkout'
     Assert-True ($global:launch.Profile -eq $environmentProfile -and $global:pnpmArguments.Count -eq 0) 'Source fallback must retain environment profile without rebuilding existing output'
 
     Reset-Fixture
     $env:APP_USER_DATA_PATH = $null
-    & $script -AiriPath $sourceRoot | Out-Null
+    & $script -CompanionPath $sourceRoot | Out-Null
     Assert-True ($global:launch.Profile -eq $defaultProfile -and [string]::IsNullOrEmpty($env:APP_USER_DATA_PATH)) 'Default profile must be stable and restore the absent override'
 
     Reset-Fixture
-    & $script -AiriPath $sourceRoot -Dev -UserDataPath $explicitProfile | Out-Null
+    & $script -CompanionPath $sourceRoot -Dev -UserDataPath $explicitProfile | Out-Null
     Assert-True ($null -eq $global:launch -and $global:pnpmArguments[-1] -eq 'dev' -and $global:pnpmProfile -eq $explicitProfile) 'Dev must retain the source development path'
 
     Reset-Fixture
@@ -124,44 +125,44 @@ try {
     Reset-Fixture
     $env:APP_USER_DATA_PATH = $null
     $global:oldProfileExists = $true
-    try { & $script -AiriPath $sourceRoot | Out-Null; throw 'Expected migration protection' }
+    try { & $script -CompanionPath $sourceRoot | Out-Null; throw 'Expected migration protection' }
     catch { Assert-True ($_.Exception.Message -like 'Existing * data was found at *') 'An unmigrated profile must produce migration guidance'
     }
     Assert-True ($null -eq $global:launch -and $global:directoryRequests.Count -eq 0) 'Migration protection must run before creating a profile'
 
     Reset-Fixture
     $global:launchFails = $true
-    try { & $script -AiriPath $sourceRoot | Out-Null; throw 'Expected native failure' }
+    try { & $script -CompanionPath $sourceRoot | Out-Null; throw 'Expected native failure' }
     catch { Assert-True ($_.Exception.Message -eq 'Simulated native launch failure') 'Native failure must propagate' }
     Assert-True ($env:APP_USER_DATA_PATH -eq $environmentProfile -and $env:ELECTRON_RUN_AS_NODE -eq 'parent-node-value') 'Native failure must restore the environment'
 
     Reset-Fixture
     $global:exitsEarly = $true
-    & $script -AiriPath $sourceRoot | Out-Null
+    & $script -CompanionPath $sourceRoot | Out-Null
     Assert-True ($global:launch.FilePath -eq $packagedExe) 'A successful secondary process must remain a valid launch'
 
     Reset-Fixture
     $global:processWindowTitle = 'Error'
-    try { & $script -AiriPath $sourceRoot | Out-Null; throw 'Expected visible startup error' }
+    try { & $script -CompanionPath $sourceRoot | Out-Null; throw 'Expected visible startup error' }
     catch { Assert-True ($_.Exception.Message.Contains('error.log')) 'A startup error dialog must produce launcher diagnostics'
     }
 
     Reset-Fixture
     $global:exitsEarly = $true
     $global:processExit = 7
-    try { & $script -AiriPath $sourceRoot | Out-Null; throw 'Expected exit failure' }
+    try { & $script -CompanionPath $sourceRoot | Out-Null; throw 'Expected exit failure' }
     catch { Assert-True ($_.Exception.Message.Contains('7') -and $_.Exception.Message.Contains('-error.log')) 'Early failure must include its exit code and log path' }
 
     Reset-Fixture
     $global:packagedExists = $false
     $global:buildExists = $false
-    & $script -AiriPath $sourceRoot | Out-Null
+    & $script -CompanionPath $sourceRoot | Out-Null
     Assert-True ($global:pnpmArguments[-1] -eq 'build' -and $global:launch.FilePath -eq $electronExe) 'Missing source output must build before launch'
 
     Reset-Fixture
     $global:packagedExists = $false
     $global:dependenciesExist = $false
-    try { & $script -AiriPath $sourceRoot | Out-Null; throw 'Expected missing dependencies' }
+    try { & $script -CompanionPath $sourceRoot | Out-Null; throw 'Expected missing dependencies' }
     catch { Assert-True ($_.Exception.Message.Contains('dependencies are missing')) 'Missing source dependencies must explain setup' }
     Assert-True ($null -eq $global:launch) 'Missing dependencies must not launch a process'
 

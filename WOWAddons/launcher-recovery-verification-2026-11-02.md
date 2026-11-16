@@ -20,11 +20,11 @@
 
 再次核对 PID、命令行、启动时间、窗口句柄和子进程后，已单独清理确认失败的 PID 52116。
 
-`I:/GameTools/WOWAddons/Start-WoWCompanion.cmd` 及其快捷方式已转向 `I:/GameTools/wow-airi-companion/WOWAddons/Start-WoWCompanion.cmd`，使用最近更新的构建。
+`I:/GameTools/WOWAddons/Start-WoWCompanion.cmd` 及其快捷方式已转向 `I:/GameTools/wow-companion/WOWAddons/Start-WoWCompanion.cmd`，使用最近更新的构建。
 
 本机入口的原始文件备份在：`I:/GameTools/WOWAddons/backups/launcher-fix-20261102-005004-266`。
 
-配置继续使用 `C:/Users/10413/.airi-wow-companion`，未迁移或合并配置数据。
+配置继续使用 `C:/Users/10413/.wow-companion`，未迁移或合并配置数据。
 
 ## 验证
 
@@ -34,10 +34,10 @@
 - `pnpm --config.verify-deps-before-run=false exec vitest run --project=node single-instance.test.ts window.test.ts`：11 项通过。
 - 实际使用 Windows PowerShell 启动已更新程序：主进程 PID 63420，标题“魔兽陪伴精灵”，窗口可见，未最小化。
 - 再次启动成功转交现有实例，主进程保持不变，窗口继续可见。没有出现旧版主进程加载错误。
-- `git diff --check` 通过。未修改 AIRI 的 TypeScript 生产代码，无需重新构建。
+- `git diff --check` 通过。未修改 wow-companion 的 TypeScript 生产代码，无需重新构建。
 
 隔离测试日志：`I:/GameTools/WOWAddons/logs/launcher-tests-final-ps51.log`。
 
-实际启动日志：`WOWAddons/logs/airi-20261102-005049-177.log` 及对应错误日志。
+实际启动日志：`WOWAddons/logs/wow-companion-20261102-005049-177.log` 及对应错误日志。
 
 本次未提交或推送 GitHub。

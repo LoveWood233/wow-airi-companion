@@ -7,7 +7,7 @@
     "paladin/actions-03 edited via image_gen to remove laptop and use two bare-table palm-tapping poses",
     "priest/actions-01 initial gray-haze alpha rejected; cleaned via image_gen before encoding",
     "original action semantics are redrawn in 2 key poses each, not a pixel-exact recreation of upstream video choreography",
-    "animation and AIRI import validation delegated to parent"
+    "animation and wow-companion import validation delegated to parent"
   ],
   "items": [
     {

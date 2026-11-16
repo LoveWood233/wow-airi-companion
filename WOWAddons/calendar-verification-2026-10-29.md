@@ -25,4 +25,4 @@
 
 本机正式服已安装 2.14.0，旧插件已备份。正式服 2.14.0、无限服 1.11.0 ZIP 完整性、Calendar.lua 和 TOC 加载条目已核对。打包后共享目录的 Protocol.lua 又被其他工作修改，压缩包保留打包时版本。游戏正在运行，未执行重载或退出；需正常重启游戏与陪伴精灵加载更新。尚未进行真实游戏日历加载和语音播报验收。
 
-源码设计说明：`I:/GameTools/airi/docs/ai/adr/wow-companion-calendar.md`。
+源码设计说明：`I:/GameTools/wow-companion/docs/ai/adr/wow-companion-calendar.md`。

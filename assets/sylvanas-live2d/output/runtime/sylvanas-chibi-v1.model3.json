@@ -9,7 +9,7 @@
     "Motions": {
       "Idle": [
         {
-          "File": "motions/airi-idle-breath.motion3.json",
+          "File": "motions/wow-companion-idle-breath.motion3.json",
           "FadeInTime": 0.5,
           "FadeOutTime": 0.5
         }

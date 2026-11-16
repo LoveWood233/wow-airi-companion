@@ -26,7 +26,7 @@ VERSION = "2.25.0"
 def allowed_origin(origin: str | None) -> bool:
     if origin is None:
         return True
-    if origin.rstrip("/") == "airi://local":
+    if origin.rstrip("/") == "wow-companion://local":
         return True
     try:
         parts = urlsplit(origin)
@@ -358,7 +358,7 @@ def capture_loop(state: CompanionState, stop: threading.Event, config_path: Path
 
 
 def watch_parent_input(server: BridgeServer, stream: BinaryIO) -> None:
-    """A managed child exits when AIRI closes its pipe, including after a crash."""
+    """A managed child exits when wow-companion closes its pipe, including after a crash."""
     while stream.read(1):
         pass
     server.shutdown()
@@ -409,7 +409,7 @@ def main():
         worker.start()
     if args.managed_stdin:
         threading.Thread(target=watch_parent_input, args=(server, sys.stdin.buffer), daemon=True,
-                         name="airi-parent-watch").start()
+                         name="wow-companion-parent-watch").start()
     print(f"WoW Companion Bridge ({'query-only' if args.query_only else args.game}): http://127.0.0.1:{args.port}/", flush=True)
     print("Demo enabled: " + str(args.demo), flush=True)
     try:

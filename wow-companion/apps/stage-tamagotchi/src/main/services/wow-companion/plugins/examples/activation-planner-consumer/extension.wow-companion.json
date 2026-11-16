@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 2,
+  "kind": "manifest.extension.wow-companion.moeru.ai",
+  "id": "activation-planner-consumer",
+  "version": "1.0.0",
+  "engines": {
+    "wowCompanion": "*",
+    "runtimes": [
+      "electron"
+    ]
+  },
+  "entrypoints": {
+    "electron": "./activation-planner-consumer.mjs"
+  },
+  "permissions": {},
+  "kits": {
+    "uses": [
+      {
+        "id": "dev.wow-companion.example-activation",
+        "version": "^1.0.0"
+      }
+    ]
+  }
+}

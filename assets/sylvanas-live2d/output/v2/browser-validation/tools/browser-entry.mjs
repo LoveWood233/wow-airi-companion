@@ -4,11 +4,11 @@ import { BatchRenderer } from '@pixi/core'
 import { extensions } from '@pixi/extensions'
 import { Ticker, TickerPlugin } from '@pixi/ticker'
 import { Live2DFactory, Live2DModel } from 'pixi-live2d-display/cubism4'
-import 'airi-live2d-zip-loader'
-import { validateLive2DZip } from 'airi-live2d-validator'
-import { loadLive2DModelPreview } from 'airi-live2d-preview'
+import 'wow-companion-live2d-zip-loader'
+import { validateLive2DZip } from 'wow-companion-live2d-validator'
+import { loadLive2DModelPreview } from 'wow-companion-live2d-preview'
 
-// Match the renderer plugins registered by AIRI's Canvas.vue.
+// Match the renderer plugins registered by WOW_COMPANION's Canvas.vue.
 extensions.add(BatchRenderer, TickerPlugin)
 Live2DModel.registerTicker(Ticker)
 
@@ -42,7 +42,7 @@ function changedDrawables(before, after, ids) {
 
 async function renderedPreview(file) {
   const dataUrl = await loadLive2DModelPreview(file)
-  if (!dataUrl?.startsWith('data:image/png;base64,')) throw new Error('AIRI preview returned no PNG')
+  if (!dataUrl?.startsWith('data:image/png;base64,')) throw new Error('WOW_COMPANION preview returned no PNG')
   const bitmap = await createImageBitmap(await (await fetch(dataUrl)).blob())
   try {
     const canvas = document.createElement('canvas')
@@ -50,7 +50,7 @@ async function renderedPreview(file) {
     canvas.height = bitmap.height
     canvas.getContext('2d').drawImage(bitmap, 0, 0)
     const summary = pixelSummary(canvas)
-    if (summary.nonTransparentPixels === 0) throw new Error('AIRI preview rendered no non-transparent pixels')
+    if (summary.nonTransparentPixels === 0) throw new Error('WOW_COMPANION preview rendered no non-transparent pixels')
     document.querySelector('#preview').src = dataUrl
     return { ...summary, dataUrl }
   }

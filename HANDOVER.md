@@ -4,41 +4,41 @@
 
 ## 1. 先确认目录与交付状态
 
-**唯一开发目录是 `I:\GameTools\wow-airi-companion`。桌面源码在 `airi/`，插件和配套服务在 `WOWAddons/`。** 新电脑可以使用其他盘符，但必须保留这两个目录的相邻关系。
+**唯一开发目录是 `E:\PythonWorkspace\wow-companion`。桌面源码在 `wow-companion/`，插件和配套服务在 `WOWAddons/`。** 新电脑可以使用其他盘符，但必须保留这两个目录的相邻关系。
 
 | 位置 | 当前用途 |
 | --- | --- |
 | 本仓库根目录 | 唯一 Git 仓库、开发规范、产品 README、统一启动入口和本文 |
-| `airi/` | 桌面端源码、共享包、依赖声明、桌面构建和打包脚本 |
+| `wow-companion/` | 桌面端源码、共享包、依赖声明、桌面构建和打包脚本 |
 | `WOWAddons/` | 魔兽插件、像素桥接、数据中台、游戏数据、启动脚本、使用说明 |
 | `assets/` | 已有角色素材和参考资源。不能仅凭目录名判断素材可直接导入桌面端 |
 | `backups/`、`logs/` | 本机迁移回退资料与验证日志，均不进入 Git |
 | 旧 `I:\GameTools\WOWAddons` | 历史副本和兼容启动入口。不要在这里继续修改源码 |
-| 旧 `I:\GameTools\airi` | 已迁移，不再作为源码目录。不要重新创建 |
+| 历史桌面开发目录 | 已迁移，不再作为源码目录。不要重新创建 |
 
-GitHub 仓库：[LoveWood233/wow-airi-companion](https://github.com/LoveWood233/wow-airi-companion)。`airi/` 原有的独立 Git 元数据已经移出工作树，保存在本机 `backups/migration-20261108-001/source-airi.git`。在 `airi/` 中执行 Git，操作的也是产品根仓库。
+GitHub 仓库：[wow-companion](https://github.com/LoveWood233/wow-airi-companion)。桌面源码原有的独立 Git 元数据已经移出工作树，保存在本机 `backups/migration-20261108-001/` 的源库备份中。在 `wow-companion/` 中执行 Git，操作的也是产品根仓库。
 
 **本次迁移及兼容功能合并已纳入产品仓库的统一发布提交。** 接手者从远端 `main` 拉取后，运行 `git rev-parse HEAD`，与维护者核对实际提交号。安装包、依赖、个人配置和本机迁移备份不进入 Git，不能把它们当成源码仓库的一部分。
 
 发布分支为 `main`，迁移前的 Git 基线为 `654f6b5e90f1ce093f890372770cb7a7129dd52d`。该旧提交不包含本次迁移。实际交接以包含本文及迁移源码的最新提交 SHA 为准。
 
-当前维护目标为桌面版 **2.27.1**。正式服插件及桥接为 **2.25.0**，无限服插件为 **1.21.0**。桌面 workspace 的 `package.json` 仍有上游内部版本 `0.12.0-beta.5`，它不是产品安装包版本。产品版本定义在 `airi/apps/stage-tamagotchi/scripts/companion-release/files.ts`。
+当前维护目标为桌面版 **2.27.1**。正式服插件及桥接为 **2.25.0**，无限服插件为 **1.21.0**。桌面 workspace 的 `package.json` 仍有上游内部版本 `0.12.0-beta.5`，它不是产品安装包版本。产品版本定义在 `wow-companion/apps/stage-tamagotchi/scripts/companion-release/files.ts`。
 
-本机恢复资料位于 `backups/migration-20261108-001/`。该目录保留原目标的 `airi/`、`WOWAddons/` 和原上游 Git 元数据。源目录整体迁入了当前 `airi/`。其中 `source-worktree-after-consolidation.patch` 是兼容功能合并后的差异，不能视为合并前原件。逆向重建的恢复资料在 `source-merge-before/`，使用前先读其说明。
+本机恢复资料位于 `backups/migration-20261108-001/`。该目录保留原目标的 `wow-companion/`、`WOWAddons/` 和原上游 Git 元数据。源目录整体迁入了当前 `wow-companion/`。其中 `source-worktree-after-consolidation.patch` 是兼容功能合并后的差异，不能视为合并前原件。逆向重建的恢复资料在 `source-merge-before/`，使用前先读其说明。
 
 > 本文记录迁移后的源码和本机验证结果。最终结果见第 8 节。另一台电脑、真实游戏和完整安装／卸载流程仍需独立验收。
 
 ## 2. 开发者和 AI 的入场步骤
 
 1. 打开产品根目录，先读根 `AGENTS.md`、`README.md` 和本文。
-2. 修改桌面代码前，读 `airi/AGENTS.md`。根据其 Task Routing 读取对应 skill 和嵌套规范。
+2. 修改桌面代码前，读 `wow-companion/AGENTS.md`。根据其 Task Routing 读取对应 skill 和嵌套规范。
 3. 运行下面的只读命令，核对 Git 根、分支、提交和未提交文件。
 4. 根据任务读取第 5 节对应源码及 ADR，先找已有实现，再决定修改点。
 5. 将方案、用户可见行为和验证范围写清楚。影响游戏协议时同时检查 Lua、桥接和桌面消费方。
 6. 修改后运行相关测试、对应 workspace 类型检查和 lint。共享导出发生变化时再运行根类型检查。
 
 ```powershell
-Set-Location I:\GameTools\wow-airi-companion
+Set-Location E:\PythonWorkspace\wow-companion
 git rev-parse --show-toplevel
 git remote -v
 git status --short
@@ -47,9 +47,9 @@ git log -5 --oneline
 
 已有工作树有其他人的改动时，先识别归属。不要运行 `git reset --hard`、`git clean`，不要覆盖未提交文件，也不要盲目暂存整个仓库。
 
-用户可见名称统一为“魔兽陪伴精灵”。`@proj-airi/*`、Eventa 名称和内部目录仍保留技术标识，不做全文机械替换。共享包还被网页端和移动端使用，不能因桌面改版直接删除通用实现。
+用户可见名称保留“魔兽陪伴精灵”，英文项目名统一为 `wow-companion`。内部包使用 `@wow-companion/*`，配置目录使用 `%USERPROFILE%\.wow-companion`。真实第三方包名、上游链接、版权说明和固定来源快照保留原始标识。
 
-本项目已有 12 个语言目录：`en`、`es`、`fr`、`it`、`ja`、`ko`、`pt`、`ru`、`th`、`vi`、`zh-Hans`、`zh-Hant`。用户已经要求主流语言适配，新功能需补齐对应文本。遵循 `airi/packages/i18n/AGENTS.md`，不要把英文占位当成其他语言的翻译。
+本项目已有 12 个语言目录：`en`、`es`、`fr`、`it`、`ja`、`ko`、`pt`、`ru`、`th`、`vi`、`zh-Hans`、`zh-Hant`。用户已经要求主流语言适配，新功能需补齐对应文本。遵循 `wow-companion/packages/i18n/AGENTS.md`，不要把英文占位当成其他语言的翻译。
 
 ## 3. 架构与职责
 
@@ -134,11 +134,11 @@ flowchart LR
 
 聊天模型、TTS、听力和视觉是不同服务配置。语音试听有声音，不代表聊天播放队列、主窗口 host 或自动朗读设置正常。
 
-统一语音实现位于 `airi/packages/stage-ui/src/composables/use-desktop-pet-speech.ts`。桌面 `use-dsh-pet-speech.ts` 是薄封装。主窗口拥有实际 speech host，设置页及 workspace 预览不能再注册一个。通知与聊天共用 VoiceStore，保留 turn 身份、取消和旧回复丢弃规则。
+统一语音实现位于 `wow-companion/packages/stage-ui/src/composables/use-desktop-pet-speech.ts`。桌面 `use-dsh-pet-speech.ts` 是薄封装。主窗口拥有实际 speech host，设置页及 workspace 预览不能再注册一个。通知与聊天共用 VoiceStore，保留 turn 身份、取消和旧回复丢弃规则。
 
 DSH 使用 A/B 视频切换及透明 2D Canvas。`dsh-pet-alpha.ts` 处理透明度采样，不能恢复不兼容的旧 WebGL 路径。动画包含休息、交互、思考、说话及情绪反馈。跨屏漫游和抛掷物理尚未接入。
 
-内置资源在 `airi/apps/stage-tamagotchi/src/renderer/public/dsh-pet/builtin/`，保留随附的 MIT LICENSE。运行时不依赖原始 `F:\github_repository\dsh-pet`。第三方宠物通过 `pack.json` 和白名单 WebM 导入，复制到用户目录，使用 `dsh-pet://` 私有协议访问。导入保留路径、符号链接、数量和大小校验，不能直接加载任意本地路径。
+内置资源在 `wow-companion/apps/stage-tamagotchi/src/renderer/public/dsh-pet/builtin/`，保留随附的 MIT LICENSE。运行时不依赖原始 `F:\github_repository\dsh-pet`。第三方宠物通过 `pack.json` 和白名单 WebM 导入，复制到用户目录，使用 `dsh-pet://` 私有协议访问。导入保留路径、符号链接、数量和大小校验，不能直接加载任意本地路径。
 
 ### 4.3 插件中心和数据中台
 
@@ -154,43 +154,43 @@ CurseForge API Key 由用户在插件中心设置中配置。申请步骤已写�
 
 | 任务 | 首先读取 |
 | --- | --- |
-| Electron 注册、服务生命周期 | `airi/apps/stage-tamagotchi/src/main/index.ts` |
-| 角色状态和桥接所有权 | `airi/apps/stage-tamagotchi/src/main/services/airi/wow-companion.ts` 及同目录 `wow-companion-client.ts`、`wow-companion-runtime.ts` |
-| SQLite 物品快照 | `airi/apps/stage-tamagotchi/src/main/services/airi/wow-companion-item-storage.ts`。表为 containers、slots、bridge_cursors |
+| Electron 注册、服务生命周期 | `wow-companion/apps/stage-tamagotchi/src/main/index.ts` |
+| 角色状态和桥接所有权 | `wow-companion/apps/stage-tamagotchi/src/main/services/wow-companion/wow-companion.ts` 及同目录 `wow-companion-client.ts`、`wow-companion-runtime.ts` |
+| SQLite 物品快照 | `wow-companion/apps/stage-tamagotchi/src/main/services/wow-companion/wow-companion-item-storage.ts`。表为 containers、slots、bridge_cursors |
 | 金币、等级、装备、角色档案 | 上述 main services 目录内的 `wow-companion-*` 文件，各自持有对应状态 |
-| 记忆与关系持久化 | `airi/apps/stage-tamagotchi/src/main/services/airi/wow-companion-memory.ts` |
-| 跨进程契约 | `airi/apps/stage-tamagotchi/src/shared/` 和其中 `eventa/` |
-| 主动互动总入口 | `airi/apps/stage-tamagotchi/src/renderer/stores/wow-companion.ts`，配合 `wow-companion-idle.ts`、`wow-companion-chatter-policy.ts`、`wow-chatter-settings.ts` |
+| 记忆与关系持久化 | `wow-companion/apps/stage-tamagotchi/src/main/services/wow-companion/wow-companion-memory.ts` |
+| 跨进程契约 | `wow-companion/apps/stage-tamagotchi/src/shared/` 和其中 `eventa/` |
+| 主动互动总入口 | `wow-companion/apps/stage-tamagotchi/src/renderer/stores/wow-companion.ts`，配合 `wow-companion-idle.ts`、`wow-companion-chatter-policy.ts`、`wow-chatter-settings.ts` |
 | 记忆、称呼与地图 | 同一 stores 目录中的 `wow-companion-memories.ts`、`wow-companion-player-address.ts`、`wow-player-address-settings.ts`、`wow-companion-location-lore.ts` |
 | 截图和视觉 | 同一 stores 目录中的 `wow-screen-assist*.ts`、`wow-scenery-controller.ts`，以及主进程 `wow-screen-assist` 服务 |
-| 桌面宠物及字幕入口 | `airi/apps/stage-tamagotchi/src/renderer/pages/index.vue`、`components/dsh-pet-stage.vue`、`App.vue` |
+| 桌面宠物及字幕入口 | `wow-companion/apps/stage-tamagotchi/src/renderer/pages/index.vue`、`components/dsh-pet-stage.vue`、`App.vue` |
 | DSH 动画、资源和导入 | renderer 的 `utils/dsh-pet-animation.ts`、`utils/dsh-pet-alpha.ts`，主进程 `dsh-pet.ts`、`dsh-pet-library.ts` |
-| 聊天与声音 | `airi/packages/stage-ui/src/stores/chat/`、`stores/voice.ts`、`stores/modules/` 和 `composables/use-desktop-pet-speech.ts` |
-| 聊天输入和历史 | `airi/apps/stage-tamagotchi/src/renderer/components/InteractiveArea.vue` |
+| 聊天与声音 | `wow-companion/packages/stage-ui/src/stores/chat/`、`stores/voice.ts`、`stores/modules/` 和 `composables/use-desktop-pet-speech.ts` |
+| 聊天输入和历史 | `wow-companion/apps/stage-tamagotchi/src/renderer/components/InteractiveArea.vue` |
 | 插件下载安装 | 主进程 `wow-addons.ts`、`wow-addons-catalog.ts`、`wow-addons-install.ts`、`wow-addons-settings.ts` |
-| 统计链路 | `airi/packages/core-agent/` → `airi/packages/stage-ui/src/libs/model-usage.ts` → renderer `App.vue` → 主进程 `wow-statistics-service.ts` |
+| 统计链路 | `wow-companion/packages/core-agent/` → `wow-companion/packages/stage-ui/src/libs/model-usage.ts` → renderer `App.vue` → 主进程 `wow-statistics-service.ts` |
 | 传输码与客户端读取 | `WOWAddons/WoWMapCompanion/`、`WOWAddons/WoWForeverCompanion/`、`WOWAddons/WoWCompanionBridge/` |
 | 启动、安装包与升级清单 | 根 `Start-WoWCompanion.cmd`、`WOWAddons/Start-WoWCompanion.ps1`、desktop `electron-builder.config.ts`、`scripts/companion-release/` |
 | 静态地图与门户数据库 | `WOWAddons/data/retail-portals/`，其中 README 说明来源与生成方式 |
 
-不要根据表中简写新建同名服务。使用 `rg --files` 找到实际文件，检查同目录测试、类型和消费者。主进程相关文件名可使用 `rg --files airi/apps/stage-tamagotchi/src/main/services/airi` 查询。
+不要根据表中简写新建同名服务。使用 `rg --files` 找到实际文件，检查同目录测试、类型和消费者。主进程相关文件名可使用 `rg --files wow-companion/apps/stage-tamagotchi/src/main/services/wow-companion` 查询。
 
 ## 6. 开发环境、启动与新电脑准备
 
 ### 6.1 环境版本
 
-`airi/.tool-versions` 声明 Node.js **26.7.0**、pnpm **11.24.0** 和 dotnet **10**。本产品主要开发链路使用 Node 和 pnpm。Python 源码桥接需要 Windows Python 3.10+，数据中台按其 README 使用 Python 3.13+。安装包内桥接自带 Python。
+`wow-companion/.tool-versions` 声明 Node.js **26.7.0**、pnpm **11.24.0** 和 dotnet **10**。本产品主要开发链路使用 Node 和 pnpm。Python 源码桥接需要 Windows Python 3.10+，数据中台按其 README 使用 Python 3.13+。安装包内桥接自带 Python。
 
-新电脑先获得包含本次迁移的提交，再从 `airi/` 安装依赖。不要复制本机 `node_modules`、绝对 Junction 或生成的 `.bin` 包装器。
+新电脑先获得包含本次迁移的提交，再从 `wow-companion/` 安装依赖。不要复制本机 `node_modules`、绝对 Junction 或生成的 `.bin` 包装器。
 
 ```powershell
-Set-Location <项目根目录>\airi
+Set-Location <项目根目录>\wow-companion
 node --version
 pnpm --version
 $env:SKIP_INSTALL_SIMPLE_GIT_HOOKS = '1'
 pnpm install --frozen-lockfile
 Remove-Item Env:\SKIP_INSTALL_SIMPLE_GIT_HOOKS
-pnpm -F @proj-airi/i18n build
+pnpm -F @wow-companion/i18n build
 pnpm run dev:tamagotchi
 ```
 
@@ -198,7 +198,7 @@ pnpm run dev:tamagotchi
 
 首次安装暂时跳过 Git hooks 安装。上面的 `SKIP_INSTALL_SIMPLE_GIT_HOOKS=1` 是当前 simple-git-hooks 支持的安装开关，其他 postinstall 构建照常执行。安装结束后移除该变量。
 
-原因是原 `airi/package.json` 的 postinstall 仍调用 simple-git-hooks，其默认安装路径会在 `airi/.git/hooks` 创建目录。原钩子命令 `pnpm nano-staged` 也假定 Git 根就是 pnpm 根。合并仓库后需要单独配置产品根级 hooks，命令从产品根明确调用 `pnpm --dir airi exec nano-staged`。维护者修复安装路径并验证前，不启用原钩子，也不要用 `SKIP_SIMPLE_GIT_HOOKS` 跳过提交检查代替修复。钩子尚未配置时，提交前手动执行第 8 节的相关检查。
+原因是原 `wow-companion/package.json` 的 postinstall 仍调用 simple-git-hooks，其默认安装路径会在 `wow-companion/.git/hooks` 创建目录。原钩子命令 `pnpm nano-staged` 也假定 Git 根就是 pnpm 根。合并仓库后需要单独配置产品根级 hooks，命令从产品根明确调用 `pnpm --dir wow-companion exec nano-staged`。维护者修复安装路径并验证前，不启用原钩子，也不要用 `SKIP_SIMPLE_GIT_HOOKS` 跳过提交检查代替修复。钩子尚未配置时，提交前手动执行第 8 节的相关检查。
 
 本机迁移后曾显示 node_modules 与 stage-ui 安装元数据不一致警告。维护者临时通过下面的环境变量继续运行已迁移依赖，避免无关自动重链：
 
@@ -212,7 +212,14 @@ $env:pnpm_config_verify_deps_before_run = 'warn'
 
 用户双击产品根目录的 `Start-WoWCompanion.cmd`。入口调用仓库内脚本，选择可用的产品程序。新电脑仅 clone 源码时没有已构建 EXE，需要先构建或使用发布安装包。
 
-固定用户目录默认为 `%USERPROFILE%\.airi-wow-companion`。可通过 `APP_USER_DATA_PATH` 或启动脚本 `-UserDataPath` 指定。不要把开发 profile 与测试 profile 混用，否则会误判模型配置、角色记录或统计身份丢失。
+固定用户目录默认为 `%USERPROFILE%\.wow-companion`。可通过 `APP_USER_DATA_PATH` 或启动脚本 `-UserDataPath` 指定。不要把开发 profile 与测试 profile 混用，否则会误判模型配置、角色记录或统计身份丢失。
+
+改名前已有资料时，先从托盘正常退出程序，再在桌面源码目录执行离线迁移。用旧资料的实际完整路径替换下面的占位符。目标目录必须尚不存在，旧目录完整保留。迁移会转换副本中的应用存储标识并核对复制结果。
+
+```powershell
+Set-Location E:\PythonWorkspace\wow-companion\wow-companion
+node apps/stage-tamagotchi/scripts/migrate-profile.mjs --source '旧资料完整路径' --target "$env:USERPROFILE\.wow-companion" --source-closed
+```
 
 应用从系统托盘正常退出后再迁移个人配置。故障排查可以使用独立临时 profile，不能清空用户原始目录来验证。启动脚本参数及日志路径以 `WOWAddons/Start-WoWCompanion.ps1` 为准。
 
@@ -220,12 +227,12 @@ $env:pnpm_config_verify_deps_before_run = 'warn'
 
 ### 7.1 先构建桌面应用
 
-以下命令在 `airi/` 运行。本机迁移环境保留第 6 节的临时环境变量。
+以下命令在 `wow-companion/` 运行。本机迁移环境保留第 6 节的临时环境变量。
 
 ```powershell
-pnpm -F @proj-airi/i18n build
-pnpm -F @proj-airi/stage-tamagotchi typecheck
-pnpm -F @proj-airi/stage-tamagotchi build
+pnpm -F @wow-companion/i18n build
+pnpm -F @wow-companion/stage-tamagotchi typecheck
+pnpm -F @wow-companion/stage-tamagotchi build
 ```
 
 ### 7.2 首次准备安装包内 Python
@@ -233,17 +240,17 @@ pnpm -F @proj-airi/stage-tamagotchi build
 **Git 不包含 `resources/wow-companion-python/`。** 新电脑打包前需要运行准备脚本，否则不能交付自带桥接的安装包。
 
 ```powershell
-# 当前目录为 airi/
+# 当前目录为 wow-companion/
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File apps/stage-tamagotchi/scripts/companion-release/prepare-python.ps1
 ```
 
 脚本下载官方 CPython 3.14.10 Windows x64 嵌入包并验证固定 SHA256。输出到 `apps/stage-tamagotchi/resources/wow-companion-python/`，保留许可证和 `runtime-source.json`。重复运行会校验已有资源，不覆盖未知版本。该解释器隔离运行，不依赖 pip、Pillow 或目标电脑上的 Python。
 
-已打包程序若发现内置运行时损坏，会报前置检查错误，不静默改用系统 Python。详情见 [嵌入 Python ADR](airi/docs/ai/adr/wow-companion-embedded-python.md)。
+已打包程序若发现内置运行时损坏，会报前置检查错误，不静默改用系统 Python。详情见 [嵌入 Python ADR](wow-companion/docs/ai/adr/wow-companion-embedded-python.md)。
 
 ### 7.3 Windows x64 打包
 
-下面在 `airi/apps/stage-tamagotchi/` 运行，先确认 `files.ts` 中产品版本与输出目录一致。
+下面在 `wow-companion/apps/stage-tamagotchi/` 运行，先确认 `files.ts` 中产品版本与输出目录一致。
 
 ```powershell
 $env:CSC_IDENTITY_AUTO_DISCOVERY = 'false'
@@ -264,10 +271,10 @@ pnpm exec electron-builder --config electron-builder.config.ts --win nsis --x64 
 测试按改动范围选择。下列命令是入口，不代表本次全部执行。真实客户端、屏幕缩放和操作系统音频仍需要独立验收。
 
 ```powershell
-# 当前目录为 airi/
-pnpm -F @proj-airi/stage-ui typecheck
-pnpm -F @proj-airi/stage-pages typecheck
-pnpm -F @proj-airi/stage-tamagotchi typecheck
+# 当前目录为 wow-companion/
+pnpm -F @wow-companion/stage-ui typecheck
+pnpm -F @wow-companion/stage-pages typecheck
+pnpm -F @wow-companion/stage-tamagotchi typecheck
 pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node dsh-pet-library.test.ts dsh-pet-animation.test.ts
 pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser dsh-pet-stage.browser.test.ts dsh-pet-settings.browser.test.ts dsh-pet-alpha.browser.test.ts use-dsh-pet-speech.browser.test.ts app.browser.test.ts local-routes.browser.test.ts
 pnpm lint
@@ -314,7 +321,7 @@ python -m unittest discover -s tests -v
 
 | 数据 | 位置及处理方式 |
 | --- | --- |
-| 用户配置总目录 | `%USERPROFILE%\.airi-wow-companion`，含 Local Storage、IndexedDB 和 JSON。整体视为个人数据 |
+| 用户配置总目录 | `%USERPROFILE%\.wow-companion`，含 Local Storage、IndexedDB 和 JSON。整体视为个人数据 |
 | 服务商及模型密钥 | 配置存储内可能含明文或系统加密值。不可打印到日志、截图、文档和 Git |
 | 游戏设置 | `wow-companion-v1.json`、`wow-companion-forever-v1.json` 等用户配置文件 |
 | 结构化记忆 | `wow-companion-memory-v1.json`，主进程按人物、游戏、账号及 GUID 绑定 |
@@ -329,7 +336,7 @@ SQLite 正在写入时不能只复制主库文件。执行恢复前停止写入�
 
 应用导出的 `.wowbackup.json` 是白名单逻辑备份，按用户选择保存受支持设置、游戏历史和聊天。它不是完整 profile 克隆，不包含服务商及 API Key、任意 IndexedDB 数据、DSH 导入包和安装统计身份。恢复这些备份后，新电脑仍需配置模型服务和安装路径，单独导入自定义宠物。
 
-导出会移除已识别的结构化凭据字段，但不会清洗用户写下的全部自由文本。角色、记忆、聊天和随聊天导出的图片仍可能包含个人信息。备份文件继续私密保管，不能当作可公开提交的脱敏样本。具体边界见 `airi/apps/stage-tamagotchi/src/shared/wow-backup.ts` 和 `airi/apps/stage-tamagotchi/src/main/services/airi/wow-backup-repository.ts`。
+导出会移除已识别的结构化凭据字段，但不会清洗用户写下的全部自由文本。角色、记忆、聊天和随聊天导出的图片仍可能包含个人信息。备份文件继续私密保管，不能当作可公开提交的脱敏样本。具体边界见 `wow-companion/apps/stage-tamagotchi/src/shared/wow-backup.ts` 和 `wow-companion/apps/stage-tamagotchi/src/main/services/wow-companion/wow-backup-repository.ts`。
 
 `.gitignore` 已排除依赖、构建输出、安装包、备份、日志、缓存、嵌入 Python 和本机配置。提交前仍需检查 `git diff --cached`，必要时用 `git check-ignore -v <文件>`。不要把用户许可的“私人配置迁移包”当成公开开发交接包。
 
@@ -344,18 +351,18 @@ SQLite 正在写入时不能只复制主库文件。执行恢复前停止写入�
 7. PR 写清用户行为变化、状态所有者、协议／数据迁移、实际验证和已知限制。准备 PR 前读取本地 create-pr skill。
 8. 合并后按最终提交重新检查关键 UI／交互。完成产品根 CI 迁移后，再确认 CI 测试的是当前 HEAD。
 
-当前旧工作流位于 `airi/.github/workflows/`，产品根尚无 `.github/workflows/`。GitHub 不会自动执行嵌套目录中的这些工作流，不能据此声称产品仓库已有自动 CI。迁移工作流时需要逐项调整工作目录、缓存、路径过滤、产物路径和权限，先验证不含发布或凭据风险的检查任务。完成前由开发者运行本地检查并在 PR 中记录结果。
+当前旧工作流位于 `wow-companion/.github/workflows/`，产品根尚无 `.github/workflows/`。GitHub 不会自动执行嵌套目录中的这些工作流，不能据此声称产品仓库已有自动 CI。迁移工作流时需要逐项调整工作目录、缓存、路径过滤、产物路径和权限，先验证不含发布或凭据风险的检查任务。完成前由开发者运行本地检查并在 PR 中记录结果。
 
 不要在迁移备份里继续开发。不要恢复备份中的嵌套 `.git`。不要将本机依赖 Junction、绝对盘符、用户 profile、安装包或 API Key 提交。
 
-新库选择遵循 `airi/AGENTS.md`，先检索已有能力，再与用户确认依赖选择。TypeScript 不使用 `any`，跨进程统一 Eventa，输入统一 Valibot。测试只在数据库、网络、时钟和文件系统等外部边界做替身，不用大范围 mock 代替组件集成验证。
+新库选择遵循 `wow-companion/AGENTS.md`，先检索已有能力，再与用户确认依赖选择。TypeScript 不使用 `any`，跨进程统一 Eventa，输入统一 Valibot。测试只在数据库、网络、时钟和文件系统等外部边界做替身，不用大范围 mock 代替组件集成验证。
 
 ## 11. 后续工作与已知限制
 
 - 接手时记录包含迁移结果的准确 SHA，不能以迁移前基线代替。后续并行任务从共同基线创建各自分支。
 - 在干净的新电脑执行依赖安装、Python 准备、构建和安装包验收，记录下载及系统前提。
 - 单独处理全仓类型检查的既有缺失工具和 Responses SDK 类型问题，不在业务 PR 中静默改类型配置。
-- 将需要的 CI 工作流迁移到产品根 `.github/workflows/`，适配 `airi/` 工作目录和产品插件路径，并确认实际在当前提交运行。
+- 将需要的 CI 工作流迁移到产品根 `.github/workflows/`，适配 `wow-companion/` 工作目录和产品插件路径，并确认实际在当前提交运行。
 - 如需发布签名，另行准备证书和发布流程。当前本机包不能被描述为已签名发行版。
 - 真实游戏测试需覆盖角色切换、插件重载、银行未打开、背包大量变化、窗口缩放、桥接重连和战斗限制。
 - 统计服务器尚未部署。部署后才能配置公共 HTTPS 地址，验证首次告知、关闭、离线重试和去重。
@@ -365,14 +372,14 @@ SQLite 正在写入时不能只复制主库文件。执行恢复前停止写入�
 
 ## 12. 推荐阅读顺序与 AI 任务模板
 
-第一轮阅读根 `AGENTS.md` → 本文 → 根 `README.md` → `airi/AGENTS.md` → 对应源码与测试。以下 ADR 解释需要保留的决策：
+第一轮阅读根 `AGENTS.md` → 本文 → 根 `README.md` → `wow-companion/AGENTS.md` → 对应源码与测试。以下 ADR 解释需要保留的决策：
 
-- [桌面与插件职责](airi/docs/ai/adr/wow-companion-responsibilities.md)
-- [装备决策权](airi/docs/ai/adr/wow-equipment-authority.md) 与 [游戏提醒决策权](airi/docs/ai/adr/wow-game-reminder-authority.md)
-- [背包银行持久化](airi/docs/ai/adr/wow-item-storage.md) 与 [角色档案](airi/docs/ai/adr/wow-companion-character-archive.md)
-- [主动互动](airi/docs/ai/adr/wow-companion-proactive-speech.md)、[节奏](airi/docs/ai/adr/wow-companion-rhythm.md) 与 [用户称呼](airi/docs/ai/adr/wow-companion-player-address.md)
-- [截图辅助](airi/docs/ai/adr/wow-screen-assist.md)、[固定用户目录](airi/docs/ai/adr/wow-companion-stable-profile.md) 与 [备份](airi/docs/ai/adr/wow-companion-backup.md)
-- [CurseForge 插件中心](airi/docs/ai/adr/wow-addons-curseforge.md) 与 [安装统计](airi/docs/ai/adr/wow-installation-statistics.md)
+- [桌面与插件职责](wow-companion/docs/ai/adr/wow-companion-responsibilities.md)
+- [装备决策权](wow-companion/docs/ai/adr/wow-equipment-authority.md) 与 [游戏提醒决策权](wow-companion/docs/ai/adr/wow-game-reminder-authority.md)
+- [背包银行持久化](wow-companion/docs/ai/adr/wow-item-storage.md) 与 [角色档案](wow-companion/docs/ai/adr/wow-companion-character-archive.md)
+- [主动互动](wow-companion/docs/ai/adr/wow-companion-proactive-speech.md)、[节奏](wow-companion/docs/ai/adr/wow-companion-rhythm.md) 与 [用户称呼](wow-companion/docs/ai/adr/wow-companion-player-address.md)
+- [截图辅助](wow-companion/docs/ai/adr/wow-screen-assist.md)、[固定用户目录](wow-companion/docs/ai/adr/wow-companion-stable-profile.md) 与 [备份](wow-companion/docs/ai/adr/wow-companion-backup.md)
+- [CurseForge 插件中心](wow-companion/docs/ai/adr/wow-addons-curseforge.md) 与 [安装统计](wow-companion/docs/ai/adr/wow-installation-statistics.md)
 - [用户说明 HTML](WOWAddons/wow-companion-implementation.html) 与 [插件桥接说明](WOWAddons/WoWCompanionBridge/README.md)
 
 给另一位开发者的 AI 可以使用下面这段指令。将根路径、基线和任务替换成真实值：
@@ -380,11 +387,11 @@ SQLite 正在写入时不能只复制主库文件。执行恢复前停止写入�
 ```text
 项目：魔兽陪伴精灵。
 根目录：<本机产品仓库路径>。
-桌面源码 airi/，游戏插件和配套服务 WOWAddons/。
+桌面源码 wow-companion/，游戏插件和配套服务 WOWAddons/。
 本任务基线：<双方确认的分支和提交 SHA>。
-先读根 AGENTS.md、HANDOVER.md 和 README.md，再读 airi/AGENTS.md 及任务对应规范。
+先读根 AGENTS.md、HANDOVER.md 和 README.md，再读 wow-companion/AGENTS.md 及任务对应规范。
 先核对 Git 根和未提交文件，保留他人改动。
-所有修改都在产品仓库内，不恢复旧 I:\GameTools\airi 或外部 WOWAddons 开发副本。
+所有修改都在产品仓库内，不恢复历史桌面目录或外部 WOWAddons 开发副本。
 任务：<具体用户行为与验收条件>。
 先报告现有入口、唯一状态所有者和计划修改文件，再实施。
 保留插件游戏规则、原生数据所有者、统一语音 host 和安全 IPC 边界。

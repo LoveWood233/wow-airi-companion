@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "kind": "Original v3 eye layer artwork provenance. Not a rig validation.",
+  "reference": "../concept-v2.png",
+  "pixel_policy": "Built-in image generation output copied byte-for-byte. No crop, resize, repaint, alpha cleanup, or resave.",
+  "coordinate_policy": "left and right mean viewer left and viewer right. Per-layer PSD registration is still required.",
+  "assets": [
+    {
+      "name": "eye-white-left",
+      "side": "viewer-left",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-9f818061-f049-4436-a4dc-aa33b417ab3c.png",
+      "output_file": "layers/eye-white-left.png",
+      "prompt_file": "prompts/eye-white-left.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "1d3e487ec13e56bd32c82cf90d6f11c943c03ad4b9df86399d3b70d4c463edfc",
+      "bytes": 64517,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            66,
+            39,
+            1038,
+            1333
+          ],
+          "pixel_count": 3151
+        },
+        "16": {
+          "bbox": [
+            424,
+            460,
+            524,
+            499
+          ],
+          "pixel_count": 2559
+        },
+        "128": {
+          "bbox": [
+            426,
+            461,
+            523,
+            498
+          ],
+          "pixel_count": 2387
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "eye-white-right",
+      "side": "viewer-right",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-c1e424da-0721-49f7-b48c-a3f249825b7f.png",
+      "output_file": "layers/eye-white-right.png",
+      "prompt_file": "prompts/eye-white-right.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "e7a7353931b6a4dd451fc66ffc87d03ca1ddcf181973902c233d66e4a192bd81",
+      "bytes": 63922,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            72,
+            53,
+            959,
+            1387
+          ],
+          "pixel_count": 4023
+        },
+        "16": {
+          "bbox": [
+            583,
+            436,
+            682,
+            482
+          ],
+          "pixel_count": 2926
+        },
+        "128": {
+          "bbox": [
+            585,
+            437,
+            681,
+            481
+          ],
+          "pixel_count": 2726
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "iris-left",
+      "side": "viewer-left",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-247b8048-b103-4311-81e2-220ba6b14140.png",
+      "output_file": "layers/iris-left.png",
+      "prompt_file": "prompts/iris-left.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "2ebd63e81fcc85b8a1f0adcc46324de28a8994b346c6c35ac8b1f07204c2fdb9",
+      "bytes": 61493,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            300,
+            19,
+            1011,
+            1025
+          ],
+          "pixel_count": 2228
+        },
+        "16": {
+          "bbox": [
+            441,
+            473,
+            488,
+            523
+          ],
+          "pixel_count": 1888
+        },
+        "128": {
+          "bbox": [
+            442,
+            474,
+            488,
+            523
+          ],
+          "pixel_count": 1771
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "iris-right",
+      "side": "viewer-right",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-4f4f898a-fd78-49a0-8142-85ebe6f10c1e.png",
+      "output_file": "layers/iris-right.png",
+      "prompt_file": "prompts/iris-right.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "6e3e332fb5a6587700eaf2baaf52910d60f5b2f2be8d45aab6bb939d0157d4e2",
+      "bytes": 64671,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            405,
+            37,
+            979,
+            1349
+          ],
+          "pixel_count": 2930
+        },
+        "16": {
+          "bbox": [
+            590,
+            457,
+            644,
+            512
+          ],
+          "pixel_count": 2422
+        },
+        "128": {
+          "bbox": [
+            590,
+            457,
+            643,
+            512
+          ],
+          "pixel_count": 2286
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "eye-lash-upper-left",
+      "side": "viewer-left",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-96b5b0ef-176d-4337-b495-3566eb306652.png",
+      "output_file": "layers/eye-lash-upper-left.png",
+      "prompt_file": "prompts/eye-lash-upper-left.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "d49354f497c1893c2f54ea87a495776c366e8d1d5547926b46a72e4a74de84bd",
+      "bytes": 61291,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            57,
+            314,
+            963,
+            1220
+          ],
+          "pixel_count": 3083
+        },
+        "16": {
+          "bbox": [
+            371,
+            429,
+            519,
+            475
+          ],
+          "pixel_count": 2106
+        },
+        "128": {
+          "bbox": [
+            374,
+            431,
+            516,
+            473
+          ],
+          "pixel_count": 1721
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "eye-lash-upper-right",
+      "side": "viewer-right",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-774f8051-384c-4bd1-931f-9610740f3b73.png",
+      "output_file": "layers/eye-lash-upper-right.png",
+      "prompt_file": "prompts/eye-lash-upper-right.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "4a778fbdb82f02296d5f26a66f33ad8bcfef9bfaa4886b4030d92787067b1e8d",
+      "bytes": 64703,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            49,
+            19,
+            1058,
+            1412
+          ],
+          "pixel_count": 4313
+        },
+        "16": {
+          "bbox": [
+            571,
+            412,
+            714,
+            466
+          ],
+          "pixel_count": 2164
+        },
+        "128": {
+          "bbox": [
+            575,
+            414,
+            711,
+            464
+          ],
+          "pixel_count": 1825
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "eye-line-lower-left",
+      "side": "viewer-left",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-84498818-a87d-4a7a-8522-29258f1577e9.png",
+      "output_file": "layers/eye-line-lower-left.png",
+      "prompt_file": "prompts/eye-line-lower-left.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "c66326e0ee6fb4901e0f4ff5b783233a6f13992a069823e56772bc6cbf13268a",
+      "bytes": 59023,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            0,
+            160,
+            904,
+            1349
+          ],
+          "pixel_count": 700
+        },
+        "16": {
+          "bbox": [
+            440,
+            517,
+            514,
+            529
+          ],
+          "pixel_count": 247
+        },
+        "128": {
+          "bbox": [
+            441,
+            518,
+            510,
+            528
+          ],
+          "pixel_count": 128
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "eye-line-lower-right",
+      "side": "viewer-right",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-8747554c-9dcf-4af6-b2d6-238e5c5a13a8.png",
+      "output_file": "layers/eye-line-lower-right.png",
+      "prompt_file": "prompts/eye-line-lower-right.txt",
+      "reference_file": "../concept-v2.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "4fb2bfc6f42e207933bc49333b5aecbab4388ee7a39a621d64727406f84d7733",
+      "bytes": 59801,
+      "size": [
+        1082,
+        1454
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            0,
+            195,
+            987,
+            1301
+          ],
+          "pixel_count": 1182
+        },
+        "16": {
+          "bbox": [
+            603,
+            482,
+            691,
+            501
+          ],
+          "pixel_count": 475
+        },
+        "128": {
+          "bbox": [
+            604,
+            483,
+            690,
+            500
+          ],
+          "pixel_count": 293
+        }
+      },
+      "has_transparency": true
+    }
+  ]
+}

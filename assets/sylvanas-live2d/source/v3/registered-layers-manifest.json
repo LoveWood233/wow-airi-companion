@@ -1,0 +1,273 @@
+{
+  "version": 2,
+  "canvas_size": [
+    1143,
+    1376
+  ],
+  "scope": "Static layer registration only. No Live2D binding or runtime claim.",
+  "coordinate_policy": "PSD suffix L/R means character anatomical side. PNG left/right filenames mean viewer side. Names are mapped during this packaging stage.",
+  "source_layout": "registration/draft-layout.json",
+  "layers_bottom_to_top": [
+    {
+      "name": "CapeBack",
+      "source": "../layers/cape-back-v1.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "HairBack",
+      "source": "layers/hair-back.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "LegL",
+      "source": "layers/leg-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "LegR",
+      "source": "layers/leg-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "UpperArmL",
+      "source": "layers/upper-arm-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "UpperArmR",
+      "source": "layers/upper-arm-left-clean.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Torso",
+      "source": "layers/torso-short.png",
+      "visible": true,
+      "origin": [
+        30,
+        -60
+      ]
+    },
+    {
+      "name": "ForearmHandL",
+      "source": "layers/forearm-hand-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ForearmHandR",
+      "source": "layers/forearm-hand-left-clean.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "EarL",
+      "source": "layers/ear-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "EarR",
+      "source": "layers/ear-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "FaceSkin",
+      "source": "layers/face-skin.png",
+      "visible": true,
+      "origin": [
+        30,
+        -30
+      ]
+    },
+    {
+      "name": "EyeWhiteL",
+      "source": "layers/eye-white-right.png",
+      "visible": true,
+      "origin": [
+        26,
+        -27
+      ]
+    },
+    {
+      "name": "EyeWhiteR",
+      "source": "layers/eye-white-left.png",
+      "visible": true,
+      "origin": [
+        25,
+        -40
+      ]
+    },
+    {
+      "name": "IrisL",
+      "source": "layers/iris-right.png",
+      "visible": true,
+      "origin": [
+        42,
+        -53
+      ]
+    },
+    {
+      "name": "IrisR",
+      "source": "layers/iris-left.png",
+      "visible": true,
+      "origin": [
+        35,
+        -59
+      ]
+    },
+    {
+      "name": "EyeLineLowerL",
+      "source": "layers/eye-line-lower-right.png",
+      "visible": true,
+      "origin": [
+        11,
+        -45
+      ]
+    },
+    {
+      "name": "EyeLineLowerR",
+      "source": "layers/eye-line-lower-left.png",
+      "visible": true,
+      "origin": [
+        22,
+        -70
+      ]
+    },
+    {
+      "name": "EyeLashUpperL",
+      "source": "layers/eye-lash-upper-right.png",
+      "visible": true,
+      "origin": [
+        16,
+        -24
+      ]
+    },
+    {
+      "name": "EyeLashUpperR",
+      "source": "layers/eye-lash-upper-left.png",
+      "visible": true,
+      "origin": [
+        52,
+        -33
+      ]
+    },
+    {
+      "name": "BrowL",
+      "source": "layers/brow-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "BrowR",
+      "source": "layers/brow-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MouthInner",
+      "source": "layers/mouth-inner.png",
+      "visible": false,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "LipLower",
+      "source": "layers/lip-lower.png",
+      "visible": true,
+      "origin": [
+        2,
+        8
+      ]
+    },
+    {
+      "name": "LipUpper",
+      "source": "layers/lip-upper.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "HairSideL",
+      "source": "layers/hair-side-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "HairSideR",
+      "source": "layers/hair-side-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "HairBangs",
+      "source": "layers/hair-bangs-clean.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "HoodShell",
+      "source": "layers/hood-shell.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ]
+    }
+  ]
+}

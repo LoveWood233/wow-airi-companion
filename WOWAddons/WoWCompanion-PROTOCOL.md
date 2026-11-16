@@ -90,7 +90,7 @@ Queries bind all SQL values and return at most 100 rows. The renderer cannot cho
 Backups serialize validated logical container and slot rows in a database transaction, never SQLite binary bytes as UTF-8.
 Restore replaces the logical rows atomically and resets bridge cursors. Unknown schemas and damaged databases are not overwritten.
 The existing `inv` stream remains the separate aggregated carried-material count contract.
-See [item-storage ownership and persistence](../airi/docs/ai/adr/wow-item-storage.md) for archive fields and evaluation limits.
+See [item-storage ownership and persistence](../wow-companion/docs/ai/adr/wow-item-storage.md) for archive fields and evaluation limits.
 
 The addon publishes a bounded snapshot through a visible black-and-white grid. The desktop bridge reads the grid without accessing game process memory.
 

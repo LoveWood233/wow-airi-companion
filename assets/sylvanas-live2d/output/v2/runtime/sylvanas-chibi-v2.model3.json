@@ -9,14 +9,14 @@
     "Motions": {
       "Idle": [
         {
-          "File": "motions/airi-idle-companion.motion3.json",
+          "File": "motions/wow-companion-idle-companion.motion3.json",
           "FadeInTime": 0.3,
           "FadeOutTime": 0.3
         }
       ],
       "Yawn": [
         {
-          "File": "motions/airi-yawn.motion3.json",
+          "File": "motions/wow-companion-yawn.motion3.json",
           "FadeInTime": 0.3,
           "FadeOutTime": 0.3
         }

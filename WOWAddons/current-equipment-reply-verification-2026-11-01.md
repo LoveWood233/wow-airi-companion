@@ -25,8 +25,8 @@
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-loadout-context.test.ts wow-companion-player-address.test.ts wow-companion-loadouts.test.ts` | 最终 46 项通过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts` | 122 项通过，含提问时刷新、切换角色后移除旧装备的浏览器用例 |
 | 本次四个文件专项 ESLint | 通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi build` | 通过；输出文件含本轮请求装备优先规则 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi typecheck` | 仍被其他并行开发的天赋字段、配装模块导出和相关测试夹具不一致阻塞。本次新增用例的清理函数返回类型问题已修复 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi build` | 通过；输出文件含本轮请求装备优先规则 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi typecheck` | 仍被其他并行开发的天赋字段、配装模块导出和相关测试夹具不一致阻塞。本次新增用例的清理函数返回类型问题已修复 |
 | `pnpm --config.verify-deps-before-run=false lint` | 全仓库 102 个错误、670 个警告，集中在其他开发内容；本次四文件专项检查通过 |
 
 日志为 `logs/gear-reply-*.log`。未宣称 CI 通过或真实模型已按新规则作答。

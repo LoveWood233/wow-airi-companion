@@ -38,5 +38,5 @@ MOC SHA-256：`e12ad76dfee12a38f5e7221986d2c994936a74932807cb1016a3e66d93ae5b9e`
 [实际动作视频](gaze-and-yawn.webm) · [视频与截图查看页](motion-preview.html) · [视线九方向对照](gaze-comparison.png) · [默认预览](../preview.png)
 
 本轮是仓库模块、真实 Core 与 Chromium 的组合验收。
-它未启动完整 AIRI 桌面应用，未覆盖操作系统全局鼠标桥接、设置持久化、重启或实际语音时序。
+它未启动完整 wow-companion 桌面应用，未覆盖操作系统全局鼠标桥接、设置持久化、重启或实际语音时序。
 应用类型检查与 lint 的环境限制另见[应用验证记录](../application-validation.md)。

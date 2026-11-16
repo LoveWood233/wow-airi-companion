@@ -1,0 +1,81 @@
+{
+  "publisher": "proj-wow-companion",
+  "name": "vscode-wow-companion",
+  "displayName": "WOW_COMPANION VSCode adapter",
+  "type": "module",
+  "version": "0.12.0-beta.5",
+  "private": true,
+  "description": "Adapter that connects VSCode into Project WOW_COMPANION",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/integrations/vscode/vscode-wow-companion"
+  },
+  "categories": [
+    "Other"
+  ],
+  "preview": true,
+  "main": "./dist/extension.cjs",
+  "icon": "res/logo.jpg",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "wow-companion-vscode.enable",
+        "title": "WOW_COMPANION: Enable"
+      },
+      {
+        "command": "wow-companion-vscode.disable",
+        "title": "WOW_COMPANION: Disable"
+      },
+      {
+        "command": "wow-companion-vscode.status",
+        "title": "WOW_COMPANION: Show Status"
+      }
+    ],
+    "configuration": {
+      "title": "WOW_COMPANION",
+      "properties": {
+        "wow-companion-vscode.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable the WOW_COMPANION extension"
+        },
+        "wow-companion-vscode.contextLines": {
+          "type": "number",
+          "default": 5,
+          "description": "Number of context lines to send (before and after current line)"
+        },
+        "wow-companion-vscode.sendInterval": {
+          "type": "number",
+          "default": 3000,
+          "description": "Interval in milliseconds to send updates (0 for real-time)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "prepare": "pnpm run update",
+    "update": "tsx ./scripts/vscode-ext-gen.ts",
+    "dev": "tsdown --watch",
+    "build": "tsdown",
+    "publish": "tsx ./scripts/publish.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@guiiai/logg": "catalog:",
+    "@moeru/std": "catalog:",
+    "@types/vscode": "catalog:",
+    "@wow-companion/server-sdk": "workspace:*",
+    "es-toolkit": "catalog:",
+    "injeca": "catalog:",
+    "nanoid": "catalog:",
+    "tinyexec": "catalog:",
+    "vscode-ext-gen": "catalog:"
+  }
+}

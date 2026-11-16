@@ -88,7 +88,7 @@
 - 新导出模型的默认绘制数据与修整前逐项一致，贴图字节未变。四项参数及口型中间值重新通过 Core 检查，网格无退化或翻转三角形。
 - 含 Idle 的模型触发项目预览器异步动作启动与资源清理竞态。已关闭静态预览的自动更新和动作预加载，并将资源释放统一到 `finally`。
 - 修复后的最终 ZIP 连续三次预览均有实际像素，画布、共享 ticker 与纹理缓存计数恢复，浏览器错误为空。四项参数、闭眼、口型中间值与四秒循环呼吸检查通过。
-- SDK 默认呼吸已在浏览器检查中按项目实现关闭，确认呼吸来自本包的 Idle。原生眨眼在停止 Idle 的控制阶段通过，完整 AIRI 强制眨眼插件组合本轮未运行。
+- SDK 默认呼吸已在浏览器检查中按项目实现关闭，确认呼吸来自本包的 Idle。原生眨眼在停止 Idle 的控制阶段通过，完整 wow-companion 强制眨眼插件组合本轮未运行。
 - 项目要求的 typecheck、Vitest 与 lint 已实际执行，但受缺失工具、依赖和指定 Chromium 阻碍。命令、退出码、日志与可复跑浏览器工具见 `output/preview-fix-validation.md`。
 
 当前编辑器继续保持打开。手工调整前的临时恢复点保存在项目外任务目录，名为 `sylvanas-before-left-closed-check.cmo3`。
@@ -117,7 +117,7 @@ Java Access Bridge 通过该进程的 JVM 参数启用。未运行 `jabswitch -e
 
 ## Core 诊断
 
-已使用 AIRI 官方部署的同路径 Cubism Web Core 实际加载诊断 `.moc3`。Core 版本为 5.0.0，模型一致性检查通过。
+已使用 wow-companion 官方部署的同路径 Cubism Web Core 实际加载诊断 `.moc3`。Core 版本为 5.0.0，模型一致性检查通过。
 
 Core SHA-256：`944988f1523c9f888afe3611b630121ff503ea6246971d2eeee76f45cbfb8004`。
 

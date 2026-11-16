@@ -1,6 +1,6 @@
 # 魔兽陪伴精灵 · 宏导入
 
-实时传输与宏导入回执的关系见 [游戏插件与 AIRI 通信说明](../wow-addon-airi-communication.md)。
+实时传输与宏导入回执的关系见 [游戏插件与 wow-companion 通信说明](../wow-addon-wow-companion-communication.md)。
 
 ## 使用
 

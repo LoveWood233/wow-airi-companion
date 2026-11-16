@@ -1,6 +1,6 @@
 # 魔兽陪伴精灵数据中台
 
-独立的 Docker 服务，用于查看匿名安装数量、近期活跃安装数量，以及客户端上报的模型 Token 用量。当前版本：`1.0.0`。不需要部署 AIRI 或游戏客户端，不读取用户的聊天、角色、截图、API Key、服务商名称或模型名称。
+独立的 Docker 服务，用于查看匿名安装数量、近期活跃安装数量，以及客户端上报的模型 Token 用量。当前版本：`1.0.0`。不需要部署 wow-companion 或游戏客户端，不读取用户的聊天、角色、截图、API Key、服务商名称或模型名称。
 
 客户端首次运行时告知收集范围，告知页面默认勾选开启；用户可以关闭。已有用户升级后先显示告知，未完成告知前不发送。服务器地址尚未配置时不会发送；在陪伴精灵的统计设置中填入部署后的服务根地址，例如 `https://stats.example.com`。不需要给客户端填写管理员密钥。
 
@@ -198,7 +198,7 @@ python -m py_compile server.py store.py setup.py backup.py
 开发者可复用已有 Playwright 环境执行测试，无需给生产服务器安装 Node.js 或 Playwright。在本目录执行（Windows PowerShell 示例，请替换路径）：
 
 ```powershell
-$env:DASHBOARD_PLAYWRIGHT_MODULES='I:\GameTools\airi\node_modules'
+$env:DASHBOARD_PLAYWRIGHT_MODULES='I:\GameTools\wow-companion\node_modules'
 node --check web/dashboard.js
 node --test tests/dashboard.browser.test.mjs
 ```

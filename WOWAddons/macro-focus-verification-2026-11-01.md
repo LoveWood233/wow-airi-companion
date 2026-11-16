@@ -24,29 +24,29 @@ Windows 行为依据：[SetForegroundWindow 官方文档](https://learn.microsof
 - `I:\GameTools\WOWAddons\WoWCompanionBridge\macro_import.py`
 - `I:\GameTools\WOWAddons\WoWCompanionBridge\macro_native.py`
 - `I:\GameTools\WOWAddons\WoWCompanionBridge\test_macro_import.py`
-- `I:\GameTools\airi\apps\stage-tamagotchi\src\main\services\airi\wow-companion-runtime.ts`
-- `I:\GameTools\airi\apps\stage-tamagotchi\src\renderer\stores\tools\builtin\wow-macro-import.ts`
-- `I:\GameTools\airi\apps\stage-tamagotchi\src\renderer\stores\tools\builtin\wow-macro-import.browser.test.ts`
-- `I:\GameTools\airi\packages\i18n\src\locales\en\wow-companion.yaml`
-- `I:\GameTools\airi\packages\i18n\src\locales\zh-Hans\wow-companion.yaml`
-- `I:\GameTools\airi\docs\ai\adr\wow-macro-import.md`
+- `I:\GameTools\wow-companion\apps\stage-tamagotchi\src\main\services\wow-companion\wow-companion-runtime.ts`
+- `I:\GameTools\wow-companion\apps\stage-tamagotchi\src\renderer\stores\tools\builtin\wow-macro-import.ts`
+- `I:\GameTools\wow-companion\apps\stage-tamagotchi\src\renderer\stores\tools\builtin\wow-macro-import.browser.test.ts`
+- `I:\GameTools\wow-companion\packages\i18n\src\locales\en\wow-companion.yaml`
+- `I:\GameTools\wow-companion\packages\i18n\src\locales\zh-Hans\wow-companion.yaml`
+- `I:\GameTools\wow-companion\docs\ai\adr\wow-macro-import.md`
 
 ## 验证结果
 
 以下 pnpm 命令均使用 `--config.verify-deps-before-run=false`。
-Python 命令在桥接目录运行。其余命令在 AIRI 根目录运行。
+Python 命令在桥接目录运行。其余命令在 wow-companion 根目录运行。
 
 | 命令 | 结果 |
 | --- | --- |
 | `python -m unittest discover -q` | 274 项通过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node built-in.test.ts wow-macro-import.test.ts wow-companion-runtime.test.ts` | 34 项通过，9 项环境条件测试跳过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-macro-import.browser.test.ts` | 5 项通过 |
-| `pnpm -F @proj-airi/i18n build` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 最终运行通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi build` | 通过，已更新 `out` 构建产物 |
+| `pnpm -F @wow-companion/i18n build` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 最终运行通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi build` | 通过，已更新 `out` 构建产物 |
 | `pnpm exec eslint <本次修改的三个 TS 文件及两个 YAML 文件>` | 最终运行通过，无输出 |
 | `pnpm lint` | 0 个错误，670 个警告 |
-| `pnpm typecheck` | 未通过：`@proj-airi/scenarios-stage-tamagotchi-browser` 缺少可执行的 `vue-tsc`，退出码 127 |
+| `pnpm typecheck` | 未通过：`@wow-companion/scenarios-stage-tamagotchi-browser` 缺少可执行的 `vue-tsc`，退出码 127 |
 
 初次桌面类型检查发现新增测试没有收窄工具返回类型。修正后重新检查通过。
 新增测试覆盖延迟切回游戏、短暂焦点不能触发输入、首次超时、取消、窗口变化、中途丢焦停止，以及中英文恢复提示。

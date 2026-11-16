@@ -1,1 +1,4 @@
 *.pdf binary
+assets/dafeiyu-classic/tools/upstream/**/*.json text eol=lf
+assets/dafeiyu-classic/tools/upstream/**/*.ts text eol=lf
+assets/dafeiyu-classic/tools/upstream/airi/LICENSE -text

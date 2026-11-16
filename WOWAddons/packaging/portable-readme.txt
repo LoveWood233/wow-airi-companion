@@ -73,7 +73,7 @@ setup.py生成.env与secrets/admin-key.txt，不打印或覆盖已有密钥。�
 5. 未打开银行显示“未扫描”。旧银行数据保留原日期，未知或不完整页面保留旧行并标“当前未确认”；仅完整可信页面可确认空格并清旧行。
 6. 34格混合容器跨语言模拟为83片、约55.75秒，首次多页银行可需数分钟。遮挡或重传会更慢。
 7. 仓库装备提示最多4行×128字节，非穿戴物品2行×96字节，属性最多12项。裁剪会明确标记，不能当成完整词条；穿戴和新获取装备的独立详情规则不变。
-8. 本地路径：%USERPROFILE%\.airi-wow-companion\wow-companion-items.sqlite，自定义APP_USER_DATA_PATH时跟随该目录。
+8. 本地路径：%USERPROFILE%\.wow-companion\wow-companion-items.sqlite，自定义APP_USER_DATA_PATH时跟随该目录。
 9. 软件备份通过物品逻辑记录恢复到SQLite，不复制运行中的数据库/WAL。“删除所有数据”会清空数据库，连接开启时可再次自动采集。
 10. 物品页只查询SQLite，不发送反向游戏操作。本次自动化和模拟结果不能代替真实游戏、无限客户端或付费模型验收。
 
@@ -96,7 +96,7 @@ setup.py生成.env与secrets/admin-key.txt，不打印或覆盖已有密钥。�
 10. 新功能最终构建与验收结果见本次交付记录。实际游戏与语音服务请按“使用说明.html”核对。
 
 默认个人资料位置
-%USERPROFILE%\.airi-wow-companion
+%USERPROFILE%\.wow-companion
 程序目录与个人资料目录分开。移动程序目录不等于迁移个人资料。
 如果自行设置了 APP_USER_DATA_PATH，以该路径为准。
 

@@ -1,0 +1,5 @@
+export * from './client'
+export * from './codec'
+export * from './extension-peer'
+export type * from '@wow-companion/server-shared/types'
+export { ASSET_REF_PREFIX, ContextUpdateStrategy, WebSocketEventSource } from '@wow-companion/server-shared/types'

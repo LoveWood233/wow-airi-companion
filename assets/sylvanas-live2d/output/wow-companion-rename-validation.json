@@ -1,0 +1,36 @@
+{
+  "kind": "wow-companion namespace rename package validation",
+  "scope": "ZIP integrity, runtime byte equality, renamed model references and unchanged MOC/texture/motion bytes. Existing renderer reports were not rerun.",
+  "archives": [
+    {
+      "path": "assets/sylvanas-live2d/output/sylvanas-chibi-v1.live2d.zip",
+      "bytes": 1664117,
+      "sha256": "dc8d100ce8bcef652269f2ed9d59383505f0a10281b8c74f8ac36cc2ec712fd0",
+      "membersMatchRuntime": true
+    },
+    {
+      "path": "assets/sylvanas-live2d/output/sylvanas-chibi-v2.live2d.zip",
+      "bytes": 1666139,
+      "sha256": "188c6265d4361f412de5d088457716011a9796890c8bef79caaa3bbce7ca012f",
+      "membersMatchRuntime": true
+    }
+  ],
+  "hashReportsUpdated": [
+    {
+      "path": "assets/sylvanas-live2d/output/assembly-report.json",
+      "updatedRecords": 2
+    },
+    {
+      "path": "assets/sylvanas-live2d/output/browser-validation/report.json",
+      "updatedRecords": 1
+    },
+    {
+      "path": "assets/sylvanas-live2d/output/v2/assembly-report.json",
+      "updatedRecords": 2
+    },
+    {
+      "path": "assets/sylvanas-live2d/output/v2/browser-validation/report.json",
+      "updatedRecords": 1
+    }
+  ]
+}

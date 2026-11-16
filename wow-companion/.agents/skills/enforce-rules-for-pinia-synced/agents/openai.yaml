@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enforce Pinia Sync Rules"
+  short_description: "Apply wow-companion cross-window Pinia synchronization standards"
+  default_prompt: "Use $enforce-rules-for-pinia-synced to change or review a synchronized Pinia store under wow-companion's cross-window rules."

@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "kind": "manifest.extension.wow-companion.moeru.ai",
+  "id": "activation-planner-provider",
+  "version": "1.0.0",
+  "engines": {
+    "wowCompanion": "*",
+    "runtimes": [
+      "electron"
+    ]
+  },
+  "entrypoints": {
+    "electron": "./activation-planner-provider.mjs"
+  },
+  "permissions": {},
+  "kits": {
+    "provides": [
+      {
+        "id": "dev.wow-companion.example-activation",
+        "version": "1.0.0",
+        "exposure": "local-only"
+      }
+    ]
+  }
+}

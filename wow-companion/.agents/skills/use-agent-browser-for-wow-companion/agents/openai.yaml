@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use Agent Browser for wow-companion"
+  short_description: "Test wow-companion model imports across desktop, web, and mobile"
+  default_prompt: "Use $use-agent-browser-for-wow-companion to upload and verify a local display model in wow-companion."

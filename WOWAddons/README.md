@@ -73,7 +73,7 @@
 
 ## 数据与边界
 
-默认个人资料目录为 `%USERPROFILE%\.airi-wow-companion`。设置了 `APP_USER_DATA_PATH` 时，使用指定目录。
+默认个人资料目录为 `%USERPROFILE%\.wow-companion`。设置了 `APP_USER_DATA_PATH` 时，使用指定目录。
 
 物品数据库为该目录下的 `wow-companion-items.sqlite`。通过软件备份导出逻辑记录，不单独复制运行中的 SQLite 主文件。
 
@@ -89,15 +89,15 @@
 
 ## 源码目录与开发
 
-本机使用同级目录 `I:\GameTools\WOWAddons` 与 `I:\GameTools\airi`。本目录包含插件、桥接、启动器和说明，桌面源码位于同级 `airi`。
+本机使用同级目录 `I:\GameTools\WOWAddons` 与 `I:\GameTools\wow-companion`。本目录包含插件、桥接、启动器和说明，桌面源码位于同级 `wow-companion`。
 
 在桌面源码根目录使用仓库指定的 Node.js 和 pnpm。现有依赖环境的检查命令：
 
 ```powershell
 $env:pnpm_config_verify_deps_before_run='warn'
-pnpm -F @proj-airi/i18n build
-pnpm -F @proj-airi/stage-tamagotchi typecheck
-pnpm -F @proj-airi/stage-tamagotchi build
+pnpm -F @wow-companion/i18n build
+pnpm -F @wow-companion/stage-tamagotchi typecheck
+pnpm -F @wow-companion/stage-tamagotchi build
 ```
 
 开发模式的屏幕桥接需要 Python 3.10 或更新版本。普通便携版用户使用包内运行环境。
@@ -108,11 +108,11 @@ pnpm -F @proj-airi/stage-tamagotchi build
 - [数据中台 Docker 源码包](WoWCompanionDataHub-1.0.0-docker-source.zip)／[部署 README](WoWCompanionDataHub/README.md)
 - [软件使用说明](魔兽陪伴精灵-使用说明.html)
 - [2.25.0 功能变化、更新步骤与验证结果](wow-companion-implementation.html#companion-slim-2-25)
-- [通信链路与排查](wow-addon-airi-communication.md)
+- [通信链路与排查](wow-addon-wow-companion-communication.md)
 - [传输协议](WoWCompanion-PROTOCOL.md)
-- [插件与桌面职责说明](../airi/docs/ai/adr/wow-companion-responsibilities.md)
+- [插件与桌面职责说明](../wow-companion/docs/ai/adr/wow-companion-responsibilities.md)
 - [正式服插件](WoWMapCompanion/README.md)／[无限服插件](WoWForeverCompanion/README.md)／[桥接](WoWCompanionBridge/README.md)
 
 2.25.0 的相关 Lua、桥接、Node、浏览器与启动器检查通过，桌面类型检查和构建通过。全仓类型检查仍受独立场景包缺少 `vue-tsc` 阻断，未计为通过。真实客户端与模型效果按使用说明验收。
 
-项目仓库：[wow-airi-companion](https://github.com/LoveWood233/wow-airi-companion)。本机目录与仓库检出目录独立维护，文档修改不代表已推送 GitHub。上游及第三方组件许可见 [桌面源码许可证](../airi/LICENSE)。
+项目仓库：[wow-companion](https://github.com/LoveWood233/wow-airi-companion)。本机目录与仓库检出目录独立维护，文档修改不代表已推送 GitHub。上游及第三方组件许可见 [桌面源码许可证](../wow-companion/LICENSE)。

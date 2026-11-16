@@ -1,0 +1,450 @@
+{
+  "version": 2,
+  "canvas_size": [
+    1143,
+    1376
+  ],
+  "reference_source": "../../concept-v2.png",
+  "registration_status": "draft-needs-Cubism-adjustment-and-validation",
+  "model_transform_policy": "Preview only. Apply scale/mirror in Cubism. PSD packing uses origins only and preserves raster pixels.",
+  "expected_layer_names": [
+    "CapeBack",
+    "HairBack",
+    "LegR",
+    "LegL",
+    "UpperArmR",
+    "UpperArmL",
+    "Torso",
+    "ForearmHandR",
+    "ForearmHandL",
+    "EarR",
+    "EarL",
+    "FaceSkin",
+    "EyeWhiteR",
+    "EyeWhiteL",
+    "IrisR",
+    "IrisL",
+    "EyeLineLowerR",
+    "EyeLineLowerL",
+    "EyeLashUpperR",
+    "EyeLashUpperL",
+    "BrowR",
+    "BrowL",
+    "MouthInner",
+    "LipLower",
+    "LipUpper",
+    "HairSideR",
+    "HairSideL",
+    "HairBangs",
+    "HoodShell"
+  ],
+  "layers_bottom_to_top": [
+    {
+      "name": "CapeBack",
+      "source": "../../layers/cape-back-v1.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "复用 v1 原始披风 PNG，未修改字节。"
+    },
+    {
+      "name": "HairBack",
+      "source": "../layers/hair-back.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "LegR",
+      "source": "../layers/leg-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "LegL",
+      "source": "../layers/leg-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "UpperArmR",
+      "source": "../layers/upper-arm-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "UpperArmL",
+      "source": "../layers/upper-arm-left-clean.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "已选择修正候选，仍需目视确认位置与部件衔接。"
+    },
+    {
+      "name": "Torso",
+      "source": "../layers/torso-short.png",
+      "visible": true,
+      "origin": [
+        30,
+        -60
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "已选择修正候选，仍需目视确认位置与部件衔接。"
+    },
+    {
+      "name": "ForearmHandR",
+      "source": "../layers/forearm-hand-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "ForearmHandL",
+      "source": "../layers/forearm-hand-left-clean.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "已选择修正候选，仍需目视确认位置与部件衔接。"
+    },
+    {
+      "name": "EarR",
+      "source": "../layers/ear-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "EarL",
+      "source": "../layers/ear-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "FaceSkin",
+      "source": "../layers/face-skin.png",
+      "visible": true,
+      "origin": [
+        30,
+        -30
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "EyeWhiteR",
+      "source": "../layers/eye-white-right.png",
+      "visible": true,
+      "origin": [
+        26,
+        -27
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "EyeWhiteL",
+      "source": "../layers/eye-white-left.png",
+      "visible": true,
+      "origin": [
+        25,
+        -40
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "IrisR",
+      "source": "../layers/iris-right.png",
+      "visible": true,
+      "origin": [
+        42,
+        -53
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "静态中心注册。当前DOM未模拟剪贴遮罩，虹膜边缘需在Cubism裁剪到同侧EyeWhite，尚未绑定。"
+    },
+    {
+      "name": "IrisL",
+      "source": "../layers/iris-left.png",
+      "visible": true,
+      "origin": [
+        35,
+        -59
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "静态中心注册。当前DOM未模拟剪贴遮罩，虹膜边缘需在Cubism裁剪到同侧EyeWhite，尚未绑定。"
+    },
+    {
+      "name": "EyeLineLowerR",
+      "source": "../layers/eye-line-lower-right.png",
+      "visible": true,
+      "origin": [
+        11,
+        -45
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "静态注册起点，需目视确认眼白/虹膜/眼线轮廓。缩放仅为Cubism模型变换记录，尚未绑定。"
+    },
+    {
+      "name": "EyeLineLowerL",
+      "source": "../layers/eye-line-lower-left.png",
+      "visible": true,
+      "origin": [
+        22,
+        -70
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "静态注册起点，需目视确认眼白/虹膜/眼线轮廓。缩放仅为Cubism模型变换记录，尚未绑定。"
+    },
+    {
+      "name": "EyeLashUpperR",
+      "source": "../layers/eye-lash-upper-right.png",
+      "visible": true,
+      "origin": [
+        16,
+        -24
+      ],
+      "model_transform": {
+        "scale": 0.86,
+        "mirror_x": false
+      },
+      "note": "静态注册起点，需目视确认眼白/虹膜/眼线轮廓。缩放仅为Cubism模型变换记录，尚未绑定。"
+    },
+    {
+      "name": "EyeLashUpperL",
+      "source": "../layers/eye-lash-upper-left.png",
+      "visible": true,
+      "origin": [
+        52,
+        -33
+      ],
+      "model_transform": {
+        "scale": 0.86,
+        "mirror_x": false
+      },
+      "note": "静态注册起点，需目视确认眼白/虹膜/眼线轮廓。缩放仅为Cubism模型变换记录，尚未绑定。"
+    },
+    {
+      "name": "BrowR",
+      "source": "../layers/brow-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "BrowL",
+      "source": "../layers/brow-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "MouthInner",
+      "source": "../layers/mouth-inner.png",
+      "visible": false,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "闭嘴静态草稿默认隐藏。内口腔需Cubism开闭关键形，不能只用此页开关替代绑定。"
+    },
+    {
+      "name": "LipLower",
+      "source": "../layers/lip-lower.png",
+      "visible": true,
+      "origin": [
+        2,
+        8
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "静态闭嘴注册：下唇中心平移到上唇线中心。Inner默认隐藏。仍需Cubism变形关键形和实际口型验收。"
+    },
+    {
+      "name": "LipUpper",
+      "source": "../layers/lip-upper.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "静态闭嘴基准线，原图边界约x553–597/y487–496。需与下唇重合并检查实际渲染。"
+    },
+    {
+      "name": "HairSideR",
+      "source": "../layers/hair-side-right.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "HairSideL",
+      "source": "../layers/hair-side-left.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    },
+    {
+      "name": "HairBangs",
+      "source": "../layers/hair-bangs-clean.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "已选择修正候选，仍需目视确认位置与部件衔接。"
+    },
+    {
+      "name": "HoodShell",
+      "source": "../layers/hood-shell.png",
+      "visible": true,
+      "origin": [
+        0,
+        0
+      ],
+      "model_transform": {
+        "scale": 1,
+        "mirror_x": false
+      },
+      "note": "初始原点未经目视确认，需检查对应部件和遮挡关系。"
+    }
+  ],
+  "coordinate_policy": "left/right source files use viewer sides. Standard Cubism eye parameter mapping must be assigned explicitly during rigging."
+}

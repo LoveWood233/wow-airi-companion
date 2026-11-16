@@ -1,6 +1,6 @@
 import { ref } from 'vue'
-import { useMotionUpdatePluginAutoEyeBlink } from 'airi-eye-blink'
-import { focusLive2DModelAt } from 'airi-model-focus'
+import { useMotionUpdatePluginAutoEyeBlink } from 'wow-companion-eye-blink'
+import { focusLive2DModelAt } from 'wow-companion-model-focus'
 
 const observedParameters = ['ParamBreath', 'ParamEyeLOpen', 'ParamEyeROpen', 'ParamMouthOpenY', 'ParamEyeBallX', 'ParamEyeBallY']
 
@@ -229,7 +229,7 @@ export async function inspectCompanionV2({ model, app, raw, ids, restoreDefaults
     internal.focusController.focus(0, 0, true)
     restoreDefaults()
     internal.coreModel.saveParameters()
-    // Run AIRI's real final blink plugin after the SDK motion update.
+    // Run WOW_COMPANION's real final blink plugin after the SDK motion update.
     const blink = useMotionUpdatePluginAutoEyeBlink(ref(false))
     let previousMotionTime = 0
     originalMotionUpdate = manager.update
@@ -269,7 +269,7 @@ export async function inspectCompanionV2({ model, app, raw, ids, restoreDefaults
       return {
         scope: 'Short diagnostic for the production focus adapter and exact Yawn reset. Gaze geometry and 48-second Idle acceptance are not included.',
         sdkBreathDisabledThroughout: !('breath' in internal),
-        pointer: { source: 'AIRI utils/model-focus.ts', gazeDefaults, parametersPassed: pointerSamples.every(sample => sample.parametersPassed), samples: pointerSamples },
+        pointer: { source: 'WOW_COMPANION utils/model-focus.ts', gazeDefaults, parametersPassed: pointerSamples.every(sample => sample.parametersPassed), samples: pointerSamples },
         yawn,
         media,
         passed: pointerSamples.every(sample => sample.parametersPassed) && yawn.passed,
@@ -293,13 +293,13 @@ export async function inspectCompanionV2({ model, app, raw, ids, restoreDefaults
     return {
       sdkBreathPresentBeforeDisable,
       sdkBreathDisabledThroughout: !('breath' in internal),
-      productionBlinkPlugin: { enabled: true, expressionEnabled: false, forceAutoBlink: true, source: 'AIRI composables/live2d/eye-blink.ts' },
+      productionBlinkPlugin: { enabled: true, expressionEnabled: false, forceAutoBlink: true, source: 'WOW_COMPANION composables/live2d/eye-blink.ts' },
       pointer: { scope: 'Real Chromium mouse.move events forwarded through the production focusLive2DModelAt adapter. Eye mesh boundary vertices remain fixed. No desktop-global pointer bridge.', gazeDefaults, boundaryVertices: contours, passed: pointerSamples.every(sample => sample.passed), samples: pointerSamples },
       yawn,
       idle,
       media,
       passed: pointerSamples.every(sample => sample.passed) && yawn.passed && idle.passed,
-      limits: ['Standalone renderer and SDK playback. Full AIRI stores, speech timing, OS pointer forwarding, and model selection are not exercised.'],
+      limits: ['Standalone renderer and SDK playback. Full WOW_COMPANION stores, speech timing, OS pointer forwarding, and model selection are not exercised.'],
     }
   }
   finally {

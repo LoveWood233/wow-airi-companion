@@ -1,0 +1,336 @@
+{
+  "scope": "Actual DOM image registration controls. No Live2D mesh, model, runtime, or rig validation.",
+  "ok": true,
+  "layout": {
+    "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\registration\\draft-layout.json",
+    "sha256": "dfe0b5ec58467fea4d2d8143577f7f626409690d9316a82bf9378089087043f2"
+  },
+  "metadata": {
+    "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\registration\\alpha-bounds.json",
+    "sha256": "0cc517b35625759c95d51a498debc29ba2ecce4052db3f9a3b1883f2475db5a7"
+  },
+  "checks": [
+    {
+      "name": "Raw PNGs loaded at original dimensions",
+      "layers": [
+        {
+          "name": "CapeBack",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "HairBack",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "LegR",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "LegL",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "UpperArmR",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "UpperArmL",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "Torso",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "ForearmHandR",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "ForearmHandL",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "EarR",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "EarL",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "FaceSkin",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "EyeWhiteR",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "EyeWhiteL",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "IrisR",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "IrisL",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "EyeLineLowerR",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "EyeLineLowerL",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "EyeLashUpperR",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "EyeLashUpperL",
+          "width": 1082,
+          "height": 1454,
+          "complete": true
+        },
+        {
+          "name": "BrowR",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "BrowL",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "MouthInner",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "LipLower",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "LipUpper",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "HairSideR",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "HairSideL",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "HairBangs",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        },
+        {
+          "name": "HoodShell",
+          "width": 1143,
+          "height": 1376,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "name": "Reference overlay visibility and opacity",
+      "passed": true
+    },
+    {
+      "name": "Origin, model scale and mirror are recorded without changing raster dimensions",
+      "passed": true
+    },
+    {
+      "name": "Individual layer visibility",
+      "passed": true
+    },
+    {
+      "name": "Upper arm follow-up remains explicit",
+      "note": "已选择修正候选，仍需目视确认位置与部件衔接。"
+    },
+    {
+      "name": "Real JSON download and file-input roundtrip, original manifest unchanged",
+      "passed": true
+    },
+    {
+      "name": "Source PNG hashes unchanged",
+      "passed": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\layers\\cape-back-v1.png",
+      "sha256": "1865189fe9373d029424b51f6b563c27e676dd4c174a2aedffa1edb404748db3"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\hair-back.png",
+      "sha256": "718b65bfc4886a6f2f73af0a93253cb9abb9d17bb2818a9cbeed766ad379047f"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\leg-right.png",
+      "sha256": "d49c20e3960371ed0af783d0e8fc2bb40202c737b6fdf794fc08b5232162a7f1"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\leg-left.png",
+      "sha256": "574eaff1eb850d0e4bfa606ae39d01590296f4475c76b3b15fd7f9481b21360b"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\upper-arm-right.png",
+      "sha256": "e1c2edc0a814e07e68147418c1624586214014f028fd807887d77f80df046bc9"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\upper-arm-left-clean.png",
+      "sha256": "ee4beaa6aff39d9e7b2c2eb8c64c71b922cdcb4d746ec5fb8147e0d9b99d5e93"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\torso-short.png",
+      "sha256": "d3ed78db1cf4568505cf7f209b777612291ca67f9727b97e3e89e5b177c2dc70"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\forearm-hand-right.png",
+      "sha256": "ab164f927499d273d34217b1ec46908dfad459d37784b4feb40ef2936f119ffe"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\forearm-hand-left-clean.png",
+      "sha256": "da583ba4f6f844e2c93fdd27f1983319d8342b718bc6518ba56fe4135bd2d329"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\ear-right.png",
+      "sha256": "26eea05656b2d49ffda5c0801fe4212511a2a221992a06534d5741c80a6e6bd6"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\ear-left.png",
+      "sha256": "8a7d8d49ca90685f1c28425d77fb45b5601f2b473edd0a86ac24b768aa00976d"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\face-skin.png",
+      "sha256": "f82fe02dcda00328880dc2d9a52cc063b49477895edf8caa9bf3414bdc38c6f6"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\eye-white-right.png",
+      "sha256": "e7a7353931b6a4dd451fc66ffc87d03ca1ddcf181973902c233d66e4a192bd81"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\eye-white-left.png",
+      "sha256": "1d3e487ec13e56bd32c82cf90d6f11c943c03ad4b9df86399d3b70d4c463edfc"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\iris-right.png",
+      "sha256": "6e3e332fb5a6587700eaf2baaf52910d60f5b2f2be8d45aab6bb939d0157d4e2"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\iris-left.png",
+      "sha256": "2ebd63e81fcc85b8a1f0adcc46324de28a8994b346c6c35ac8b1f07204c2fdb9"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\eye-line-lower-right.png",
+      "sha256": "4fb2bfc6f42e207933bc49333b5aecbab4388ee7a39a621d64727406f84d7733"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\eye-line-lower-left.png",
+      "sha256": "c66326e0ee6fb4901e0f4ff5b783233a6f13992a069823e56772bc6cbf13268a"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\eye-lash-upper-right.png",
+      "sha256": "4a778fbdb82f02296d5f26a66f33ad8bcfef9bfaa4886b4030d92787067b1e8d"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\eye-lash-upper-left.png",
+      "sha256": "d49354f497c1893c2f54ea87a495776c366e8d1d5547926b46a72e4a74de84bd"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\brow-right.png",
+      "sha256": "9454aa4e3146dba8ed4debe3a4a3e6f193dd44c6d78ea0daf5ea48ca8ccbdb78"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\brow-left.png",
+      "sha256": "4bc8369af144200ea0920dd4ab5330060c421153fbcffc97d8d0ad71a6daeb3d"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\mouth-inner.png",
+      "sha256": "4ea014a6467b5e325b569028b6d59e82b064bb7621220106b7973a9fa894f73e"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\lip-lower.png",
+      "sha256": "51238491388ea08de9787b2f45315167cedd221b19b075fe1705b9aaa651dc12"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\lip-upper.png",
+      "sha256": "9d36f39158a940430aa76fcf1a9bf51d94c7ca2caf826b4dabf15ae1a61972f6"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\hair-side-right.png",
+      "sha256": "b5ce318074a6296ceac4a7eb264a0a605e33c80a1b41feb3678160ccb4c0b3ef"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\hair-side-left.png",
+      "sha256": "f14899d565dd98df7dbc9c3b7971f80d5554f005f8a1ed57725cac1421f7f6d0"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\hair-bangs-clean.png",
+      "sha256": "8427f11b77729ac6c78d3deb51c8bba78ca0cd5c077faa0996dc9d84780ba0b3"
+    },
+    {
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\source\\v3\\layers\\hood-shell.png",
+      "sha256": "441b0801b3903cd4d9a791227adda05c06b86473c5ce28059c8b6932c4126b77"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@wow-companion/scenarios-stage-tamagotchi-browser",
+  "type": "module",
+  "version": "0.12.0-beta.5",
+  "private": true,
+  "description": "Vite/Vue scene app for stage tamagotchi browser captures",
+  "author": {
+    "name": "LoveWood233",
+    "url": "https://github.com/LoveWood233"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/packages/scenarios-stage-tamagotchi-browser"
+  },
+  "scripts": {
+    "test:run": "vitest run --config vitest.config.ts",
+    "capture": "tsx scripts/capture.ts",
+    "scenario:build": "vite build",
+    "scenario:dev": "vite",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@moeru/std": "catalog:",
+    "@napi-rs/image": "catalog:",
+    "@vishot/mockup-desktop-vue": "catalog:",
+    "@vishot/renderer-browser": "catalog:",
+    "@vueuse/core": "catalog:",
+    "date-fns": "catalog:",
+    "reka-ui": "catalog:",
+    "vue": "catalog:",
+    "vue-router": "catalog:"
+  },
+  "devDependencies": {
+    "@iconify-json/line-md": "catalog:",
+    "@iconify-json/material-symbols": "catalog:",
+    "@iconify-json/mdi": "catalog:",
+    "@iconify-json/ph": "catalog:",
+    "@unocss/reset": "catalog:",
+    "@vitejs/plugin-vue": "catalog:",
+    "unplugin-vue-router": "catalog:",
+    "vue-tsc": "catalog:"
+  }
+}

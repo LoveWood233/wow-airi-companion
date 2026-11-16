@@ -23,8 +23,8 @@
 | `python -m unittest discover -s WoWMapCompanion/tests -q` | 189 项中 188 项通过，1 项被同时开发的两个 Localization.lua 内容不同阻塞；本次未修改语言文件 |
 | `python -m unittest discover -s WoWForeverCompanion/tests -q` | 196 项通过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-saved-history.test.ts wow-companion-archive.test.ts wow-companion-gold.test.ts wow-companion-level-history.test.ts wow-companion-loadouts.test.ts` | 68 项通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi build` | 通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi build` | 通过 |
 | 本次 4 个 TypeScript 文件专项 ESLint | 通过 |
 | `pnpm --config.verify-deps-before-run=false lint` | 7 个其他并行开发脚本错误、670 个警告，本次文件专项检查通过 |
 | `pnpm --config.verify-deps-before-run=false typecheck` | 被现有 scenarios-stage-tamagotchi-browser 缺少 vue-tsc 阻塞 |

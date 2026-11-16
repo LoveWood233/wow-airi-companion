@@ -49,7 +49,7 @@ class EquipmentOfferTests(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(EquipmentOfferError):
                 validate_equipment_offer(value)
         self.assertEqual(validate_equipment_offer(offer(old=0, ol=-1))["ol"], -1)
-        # Equal item level can have better attributes. Lua and AIRI require separate comparison evidence.
+        # Equal item level can have better attributes. Lua and WOW_COMPANION require separate comparison evidence.
         self.assertEqual(validate_equipment_offer(offer(il=140))["il"], 140)
 
     def test_repeated_ready_does_not_emit_events_or_refresh_heartbeat(self):

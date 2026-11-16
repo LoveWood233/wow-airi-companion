@@ -17,7 +17,7 @@
 同步更新插件、桥接和桌面后，正常退出并重新启动精灵，完整重启游戏。
 排查入口位于“设置 → 对应游戏版本 → 连接诊断与采集设置”。
 
-更多内容见 [项目 README](../README.md)、[通信说明](../wow-addon-airi-communication.md)和[协议](../WoWCompanion-PROTOCOL.md)。
+更多内容见 [项目 README](../README.md)、[通信说明](../wow-addon-wow-companion-communication.md)和[协议](../WoWCompanion-PROTOCOL.md)。
 
 ## 登录内脱战计数（2.23.0 独立 life 帧）
 
@@ -248,7 +248,7 @@ ID 仅支持正整数或 `null`；正整数必须对应副本或战场类型，�
 
 关闭设置窗口不影响连接。关闭陪伴连接或退出 魔兽陪伴精灵，会停止 魔兽陪伴精灵 自己启动的子进程；再开启连接会重新启动。子进程通过 `--managed-stdin` 监测父进程管道，魔兽陪伴精灵 崩溃或被强制关闭后也会退出。复用的外部桥接仍由原启动方式管理，不随 魔兽陪伴精灵 关闭。
 
-本次保留 **Python 3.10+** 本机依赖，没有把解码器改写为 JavaScript，也没有打包 Python 解释器。真实截图仍需 Windows。源码开发版支持 `airi` 与 `WOWAddons` 并列的目录布局；桌面打包配置通过 `extraResources` 包含桥接脚本。当前正式服插件 2.8.0 / WCP1、无限服插件 1.5.0 / WCF1，两者均使用 v3 快照。
+本次保留 **Python 3.10+** 本机依赖，没有把解码器改写为 JavaScript，也没有打包 Python 解释器。真实截图仍需 Windows。源码开发版支持 `wow-companion` 与 `WOWAddons` 并列的目录布局；桌面打包配置通过 `extraResources` 包含桥接脚本。当前正式服插件 2.8.0 / WCP1、无限服插件 1.5.0 / WCF1，两者均使用 v3 快照。
 
 更新后，先正常退出旧 魔兽陪伴精灵，再运行启动脚本。脚本提示 `already running` 时不会替换旧进程。已有模型、语音和金币账本继续使用原配置。
 
@@ -308,7 +308,7 @@ cd I:\GameTools\WOWAddons\WoWCompanionBridge
 | 现象 | 处理方式 |
 | --- | --- |
 | 找不到 Python 或版本不足 | 安装 Python 3.10+，正常退出后重新启动 魔兽陪伴精灵。当前电脑已有解释器，无需重复安装。 |
-| 找不到桥接文件 | 源码版恢复 `airi` 与 `WOWAddons` 并列布局。安装版使用包含桥接资源的完整构建。 |
+| 找不到桥接文件 | 源码版恢复 `wow-companion` 与 `WOWAddons` 并列布局。安装版使用包含桥接资源的完整构建。 |
 | 端口冲突或服务不兼容 | 核对占用 `127.0.0.1:18765` 的程序。先由其原启动方式退出，再重试。不要按端口批量结束未知进程。 |
 | 启动失败、正在重试 | 保留页面错误和日志。修复原因后等待重试，或关闭再开启陪伴连接。 |
 | 已连接但等待游戏 | 服务已启动。登录角色并保持传输码可见，再按下一节校准。 |
@@ -361,7 +361,7 @@ cd I:\GameTools\WOWAddons\WoWCompanionBridge
 | `POST /api/config` | 更新 x/y/cellSize/pollMs/paused，返回完整状态 |
 | `POST /api/demo` | `{ "enabled": true, "action": "level_up" }`，action 可省略 |
 
-所有写入仅接受 `application/json`，请求最大 4096 字节。网页来源只允许本机 HTTP(S) 与 `airi://local`；校验 Host 避免 DNS rebinding。原生 Electron main `fetch` 不带 Origin 可以使用。无需把接口暴露到局域网，也不需要 CORS 凭据。
+所有写入仅接受 `application/json`，请求最大 4096 字节。网页来源只允许本机 HTTP(S) 与 `wow-companion://local`；校验 Host 避免 DNS rebinding。原生 Electron main `fetch` 不带 Origin 可以使用。无需把接口暴露到局域网，也不需要 CORS 凭据。
 
 `GET /api/status` 结构：
 

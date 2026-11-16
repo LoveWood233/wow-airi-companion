@@ -3,84 +3,84 @@
   "ok": true,
   "mode": "final-zip",
   "limits": [
-    "This standalone harness does not test AIRI model storage, Electron selection, stage persistence, physics, or speech timing. The animation probe exercises SDK playback, not the full AIRI plugin combination.",
+    "This standalone harness does not test wow-companion model storage, Electron selection, stage persistence, physics, or speech timing. The animation probe exercises SDK playback, not the full wow-companion plugin combination.",
     "Browser distributions use the exact installed package versions. Imports share their real globals.",
     "Runtime effect checks cover requested parameter boundaries. Only explicitly supplied named states add intermediate or combined-state coverage.",
     "A non-empty render requires visual review of the saved PNGs."
   ],
   "sources": [
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\assets\\sylvanas-live2d\\output\\v2\\browser-validation\\states.json",
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\output\\v2\\browser-validation\\states.json",
       "sha256": "fdfddbabb75268f0d66fae94f6a10647c71574527a02a90ebb08ef9bbcfb7968",
       "bytes": 4174
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+constants@6.5.10\\node_modules\\@pixi\\constants\\dist\\browser\\constants.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+constants@6.5.10\\node_modules\\@pixi\\constants\\dist\\browser\\constants.js",
       "sha256": "d33455be1b998a88b6eca84c0f59b58c3e27ffc989beeb778859739723429d1e",
       "bytes": 23928
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+settings@6.5.10_@pixi+constants@6.5.10\\node_modules\\@pixi\\settings\\dist\\browser\\settings.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+settings@6.5.10_@pixi+constants@6.5.10\\node_modules\\@pixi\\settings\\dist\\browser\\settings.js",
       "sha256": "491efa2d89799bf9bd648b2d364f46bbd988022c3be8c6ee66fd58f76d92072f",
       "bytes": 16573
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+runner@6.5.10\\node_modules\\@pixi\\runner\\dist\\browser\\runner.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+runner@6.5.10\\node_modules\\@pixi\\runner\\dist\\browser\\runner.js",
       "sha256": "a1f3e8da88d76d0614e0cea98aa8972e5e765ce737e7fdcf084ec859c478f218",
       "bytes": 6203
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+math@6.5.10\\node_modules\\@pixi\\math\\dist\\browser\\math.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+math@6.5.10\\node_modules\\@pixi\\math\\dist\\browser\\math.js",
       "sha256": "df409367d72951d7173afebaaabbdde2458fcd6864300b0a994c7db6f5863d79",
       "bytes": 64625
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+extensions@6.5.10\\node_modules\\@pixi\\extensions\\dist\\browser\\extensions.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+extensions@6.5.10\\node_modules\\@pixi\\extensions\\dist\\browser\\extensions.js",
       "sha256": "20b3ef3e6f106b9c4923b2732ac66b733b27352a54266547e8f21c7abe22c5b7",
       "bytes": 18600
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+utils@6.5.10_@pixi+co_518d331c01ad55f6f6b9bf6d71479633\\node_modules\\@pixi\\utils\\dist\\browser\\utils.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+utils@6.5.10_@pixi+co_518d331c01ad55f6f6b9bf6d71479633\\node_modules\\@pixi\\utils\\dist\\browser\\utils.js",
       "sha256": "5711eb61921c1e9319ce71e0321d547b1843bd08637caaa6adcccd8afd607b9c",
       "bytes": 135009
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+ticker@6.5.10_@pixi+e_7640a10e183d5b982c332ffbdfa856bd\\node_modules\\@pixi\\ticker\\dist\\browser\\ticker.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+ticker@6.5.10_@pixi+e_7640a10e183d5b982c332ffbdfa856bd\\node_modules\\@pixi\\ticker\\dist\\browser\\ticker.js",
       "sha256": "2b44cf4763b85f3c7bdbbf55844ea80f8159e7a874fef554026702ba08c232f3",
       "bytes": 29689
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+core@6.5.10_@pixi+con_8f169bb17119c72603f2e2b153ecd34d\\node_modules\\@pixi\\core\\dist\\browser\\core.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+core@6.5.10_@pixi+con_8f169bb17119c72603f2e2b153ecd34d\\node_modules\\@pixi\\core\\dist\\browser\\core.js",
       "sha256": "60566a65adfc258b2beb6c8396fc96e4a8c5ef480c161bdbbf17dbce1f18c49f",
       "bytes": 479665
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+display@6.5.10_@pixi+_b25ff57838f6b0289e412f793418aa57\\node_modules\\@pixi\\display\\dist\\browser\\display.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+display@6.5.10_@pixi+_b25ff57838f6b0289e412f793418aa57\\node_modules\\@pixi\\display\\dist\\browser\\display.js",
       "sha256": "44401ee24bc22ccc0e9f1973cda62e4c7c0072d1303479e43d9b39d033491750",
       "bytes": 90326
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+sprite@6.5.10_@pixi+c_fdabe8e2e8ff7151b749d0fd7b08c8a0\\node_modules\\@pixi\\sprite\\dist\\browser\\sprite.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+sprite@6.5.10_@pixi+c_fdabe8e2e8ff7151b749d0fd7b08c8a0\\node_modules\\@pixi\\sprite\\dist\\browser\\sprite.js",
       "sha256": "5fb26644d679e079c18c68305dbcdc1694b0046ec32797369d44781c959019e3",
       "bytes": 29427
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+app@6.5.10_@pixi+core_81c6af1eef4e218bc7b991aa9e130120\\node_modules\\@pixi\\app\\dist\\browser\\app.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+app@6.5.10_@pixi+core_81c6af1eef4e218bc7b991aa9e130120\\node_modules\\@pixi\\app\\dist\\browser\\app.js",
       "sha256": "700603526af352f7949ef74fcf49cf632744c1626226251593b1b9b1b73a1fd7",
       "bytes": 13372
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+loaders@6.5.10_@pixi+_6a59bb6e7cb55ecbabfcf63c0c13e654\\node_modules\\@pixi\\loaders\\dist\\browser\\loaders.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+loaders@6.5.10_@pixi+_6a59bb6e7cb55ecbabfcf63c0c13e654\\node_modules\\@pixi\\loaders\\dist\\browser\\loaders.js",
       "sha256": "7c24539452bb5154e07be347d9d0ec49425fcd7a45e5f2a6a2328e65032116b8",
       "bytes": 85271
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@pixi+interaction@6.5.10_@p_e64a2c38583fb669fa278ee0d75e91cd\\node_modules\\@pixi\\interaction\\dist\\browser\\interaction.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@pixi+interaction@6.5.10_@p_e64a2c38583fb669fa278ee0d75e91cd\\node_modules\\@pixi\\interaction\\dist\\browser\\interaction.js",
       "sha256": "b61cb12c92cc7374f53f1ab931b53b3e549ea6514e093f17da23a383ecd895ca",
       "bytes": 103837
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\jszip@3.10.1\\node_modules\\jszip\\dist\\jszip.min.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\jszip@3.10.1\\node_modules\\jszip\\dist\\jszip.min.js",
       "sha256": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e",
       "bytes": 97630
     },
@@ -90,80 +90,80 @@
       "bytes": 206678
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\pixi-live2d-display@0.4.0_p_00b8c32a5e81b85122c43ad7919949ff\\node_modules\\pixi-live2d-display\\dist\\cubism4.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\pixi-live2d-display@0.4.0_p_00b8c32a5e81b85122c43ad7919949ff\\node_modules\\pixi-live2d-display\\dist\\cubism4.js",
       "sha256": "fb65789289e4471b6b70829ea3a188c97174f2ebfa840bc0f3fc6ab7ce238075",
       "bytes": 224911
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\vue@3.5.41_typescript@6.0.3\\node_modules\\vue\\dist\\vue.runtime.esm-browser.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\vue@3.5.41_typescript@6.0.3\\node_modules\\vue\\dist\\vue.runtime.esm-browser.js",
       "sha256": "3a7ae618665b2cacc25396cf81250f76c5060a2e54fcfda1dbcf9fac2e8f9bdd",
       "bytes": 388491
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\composables\\live2d\\motion-manager.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\composables\\live2d\\motion-manager.ts",
       "sha256": "7c76ba9a84de6fc85ec7ebd55c1f6ebcebb577d3a3a8c5728154c6cc4f1ebec7",
       "bytes": 23867,
-      "purpose": "SDK breath disabling behavior reference, not the full AIRI motion-plugin runtime"
+      "purpose": "SDK breath disabling behavior reference, not the full wow-companion motion-plugin runtime"
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\composables\\live2d\\eye-blink.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\composables\\live2d\\eye-blink.ts",
       "sha256": "81ddc17e75aa7e85e6d21376f7627ddb93d9c88cac6cc87ead4875e460f3e1e6",
       "bytes": 9113
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\utils\\model-focus.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\utils\\model-focus.ts",
       "sha256": "635ee0af45d21dc4bcac8013b8509c69271d099bbadce4b9b2e7d8aaaa007c40",
       "bytes": 1343
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\assets\\sylvanas-live2d\\output\\v2\\browser-validation\\tools\\v2-probes.mjs",
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\output\\v2\\browser-validation\\tools\\v2-probes.mjs",
       "sha256": "66fe870929ea7977bd31af674a9a78cba38993d9c19de45be0c34d2452f5ead2",
       "bytes": 16700
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\contexts\\expressions.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\contexts\\expressions.ts",
       "sha256": "afe4e16be9f3f2dc37f22c499c1c9f30a2f1443c8c70e74a68a56b2a78781899",
       "bytes": 11181
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\utils\\decode-zip-filename.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\utils\\decode-zip-filename.ts",
       "sha256": "2db91a13c12c43cf562dd40f22a85535a4e809aff3a3d171a390f6ef44544bd0",
       "bytes": 940
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\controls\\manifest.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\controls\\manifest.ts",
       "sha256": "8278b58d8cb41c786501aa090812707885b2d7c1e049ed81df32d0e05c49c345",
       "bytes": 8339
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\utils\\live2d-zip-loader.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\utils\\live2d-zip-loader.ts",
       "sha256": "f22ecadce705ac3dc4e518443c33acb6e79f20468619bb994cc9b16cb4fe3b0d",
       "bytes": 10088
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\utils\\live2d-validator.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\utils\\live2d-validator.ts",
       "sha256": "81a4df2b3f6f8d96060800e713f0d32c13a9347644068dcc7e7f93c53f54597f",
       "bytes": 19375
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\node_modules\\.pnpm\\@lemonneko+crop-empty-pixels@0.1.1\\node_modules\\@lemonneko\\crop-empty-pixels\\dist\\index.js",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\node_modules\\.pnpm\\@lemonneko+crop-empty-pixels@0.1.1\\node_modules\\@lemonneko\\crop-empty-pixels\\dist\\index.js",
       "sha256": "3902f3825b8244ab204c90a25e83dac893e1bca1cf245e982fbecd381c0e7d41",
       "bytes": 1219
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\airi\\packages\\stage-ui-live2d\\src\\utils\\live2d-preview.ts",
+      "path": "E:\\PythonWorkspace\\wow-companion\\wow-companion\\packages\\stage-ui-live2d\\src\\utils\\live2d-preview.ts",
       "sha256": "ebb2d2c1d82b676a8132ffe6a9344b8b5b81970ae2f8adf5b993f6021bb5ee65",
       "bytes": 3244
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\assets\\sylvanas-live2d\\output\\v2\\browser-validation\\tools\\browser-entry.mjs",
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\output\\v2\\browser-validation\\tools\\browser-entry.mjs",
       "sha256": "bb439fb38bf2dc44a1d0c044f170488abefa0f38756886e0fb8c4d2bb342a77c",
       "bytes": 9811
     },
     {
-      "path": "E:\\PythonWorkspace\\wow-airi-companion\\assets\\sylvanas-live2d\\output\\sylvanas-chibi-v2.live2d.zip",
-      "sha256": "5cfab4b16459907ac3f5f76a5745d9fe1f1ade267a29ab1c2e8e59349103bfde",
-      "bytes": 1666102
+      "path": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\output\\sylvanas-chibi-v2.live2d.zip",
+      "sha256": "188c6265d4361f412de5d088457716011a9796890c8bef79caaa3bbce7ca012f",
+      "bytes": 1666139
     }
   ],
   "errors": [],
@@ -550,7 +550,7 @@
       "height": 225,
       "nonTransparentPixels": 20155,
       "image": {
-        "file": "airi-preview.png",
+        "file": "wow-companion-preview.png",
         "bytes": 60170,
         "sha256": "80ec4088bb35f7b66e7727593abe3b04c26b7b1e6054ab245bf10f651d5b9365"
       }
@@ -2618,7 +2618,7 @@
         {
           "name": "idle-4.00s",
           "parameters": {
-            "ParamBreath": 6.749324654720112e-8,
+            "ParamBreath": 6.749324654720112e-08,
             "ParamEyeLOpen": 1,
             "ParamEyeROpen": 1,
             "ParamMouthOpenY": 0,
@@ -2637,7 +2637,7 @@
         {
           "name": "idle-20.00s",
           "parameters": {
-            "ParamBreath": 7.497499723285728e-7,
+            "ParamBreath": 7.497499723285728e-07,
             "ParamEyeLOpen": 1,
             "ParamEyeROpen": 1,
             "ParamMouthOpenY": 0,
@@ -2813,7 +2813,7 @@
           "enabled": true,
           "expressionEnabled": false,
           "forceAutoBlink": true,
-          "source": "AIRI composables/live2d/eye-blink.ts"
+          "source": "wow-companion composables/live2d/eye-blink.ts"
         },
         "pointer": {
           "scope": "Real Chromium mouse.move events forwarded through the production focusLive2DModelAt adapter. Eye mesh boundary vertices remain fixed. No desktop-global pointer bridge.",
@@ -2874,7 +2874,7 @@
                 "ParamEyeBallY": -0.90172278881073
               },
               "maximumEyeVertexDelta": 0.00763818621635437,
-              "maximumEyeContourVertexDelta": 2.9802322387695312e-8,
+              "maximumEyeContourVertexDelta": 2.9802322387695312e-08,
               "parametersPassed": true,
               "passed": true
             },
@@ -2920,7 +2920,7 @@
                 "ParamEyeBallY": -0.90172278881073
               },
               "maximumEyeVertexDelta": 0.007839232683181763,
-              "maximumEyeContourVertexDelta": 2.9802322387695312e-8,
+              "maximumEyeContourVertexDelta": 2.9802322387695312e-08,
               "parametersPassed": true,
               "passed": true
             },
@@ -2943,7 +2943,7 @@
                 "ParamEyeBallY": 1.1102230246251565e-16
               },
               "maximumEyeVertexDelta": 0.00763818621635437,
-              "maximumEyeContourVertexDelta": 3.725290298461914e-9,
+              "maximumEyeContourVertexDelta": 3.725290298461914e-09,
               "parametersPassed": true,
               "passed": true
             },
@@ -2989,7 +2989,7 @@
                 "ParamEyeBallY": 1.1102230246251565e-16
               },
               "maximumEyeVertexDelta": 0.007839187979698181,
-              "maximumEyeContourVertexDelta": 3.725290298461914e-9,
+              "maximumEyeContourVertexDelta": 3.725290298461914e-09,
               "parametersPassed": true,
               "passed": true
             },
@@ -3012,7 +3012,7 @@
                 "ParamEyeBallY": 0.9017227292060852
               },
               "maximumEyeVertexDelta": 0.00763818621635437,
-              "maximumEyeContourVertexDelta": 2.9802322387695312e-8,
+              "maximumEyeContourVertexDelta": 2.9802322387695312e-08,
               "parametersPassed": true,
               "passed": true
             },
@@ -3035,7 +3035,7 @@
                 "ParamEyeBallY": 0.9017227292060852
               },
               "maximumEyeVertexDelta": 0.0038080960512161255,
-              "maximumEyeContourVertexDelta": 1.4901161193847656e-8,
+              "maximumEyeContourVertexDelta": 1.4901161193847656e-08,
               "parametersPassed": true,
               "passed": true
             },
@@ -3058,7 +3058,7 @@
                 "ParamEyeBallY": 0.9017227292060852
               },
               "maximumEyeVertexDelta": 0.007839225232601166,
-              "maximumEyeContourVertexDelta": 1.4901161193847656e-8,
+              "maximumEyeContourVertexDelta": 1.4901161193847656e-08,
               "parametersPassed": true,
               "passed": true
             },
@@ -3080,8 +3080,8 @@
                 "ParamEyeBallX": 0.009046114049851894,
                 "ParamEyeBallY": 0.009017188102006912
               },
-              "maximumEyeVertexDelta": 0.00007839500904083252,
-              "maximumEyeContourVertexDelta": 2.9802322387695312e-8,
+              "maximumEyeVertexDelta": 7.839500904083252e-05,
+              "maximumEyeContourVertexDelta": 2.9802322387695312e-08,
               "parametersPassed": true,
               "passed": true
             },
@@ -3103,8 +3103,8 @@
                 "ParamEyeBallX": -0.009046114049851894,
                 "ParamEyeBallY": -0.009017188102006912
               },
-              "maximumEyeVertexDelta": 0.00007638335227966309,
-              "maximumEyeContourVertexDelta": 2.9802322387695312e-8,
+              "maximumEyeVertexDelta": 7.638335227966309e-05,
+              "maximumEyeContourVertexDelta": 2.9802322387695312e-08,
               "parametersPassed": true,
               "passed": true
             }
@@ -3212,8 +3212,8 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000007897615432739258,
-              "maximumMouthVertexDelta": 3.725290298461914e-9,
+              "maximumBodyVertexDelta": 7.897615432739258e-06,
+              "maximumMouthVertexDelta": 3.725290298461914e-09,
               "maximumEyeVertexDelta": 0.0005667805671691895
             },
             {
@@ -3230,7 +3230,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000019431114196777344,
+              "maximumBodyVertexDelta": 1.9431114196777344e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.0013814270496368408
             },
@@ -3248,7 +3248,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003437697887420654,
+              "maximumBodyVertexDelta": 3.437697887420654e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.0024198293685913086
             },
@@ -3266,7 +3266,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000052094459533691406,
+              "maximumBodyVertexDelta": 5.2094459533691406e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.0036261379718780518
             },
@@ -3284,7 +3284,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007177889347076416,
+              "maximumBodyVertexDelta": 7.177889347076416e-05,
               "maximumMouthVertexDelta": 0.00023628771305084229,
               "maximumEyeVertexDelta": 0.004936009645462036
             },
@@ -3302,7 +3302,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009271502494812012,
+              "maximumBodyVertexDelta": 9.271502494812012e-05,
               "maximumMouthVertexDelta": 0.0004930943250656128,
               "maximumEyeVertexDelta": 0.006292074918746948
             },
@@ -5976,8 +5976,8 @@
               "elapsedSeconds": 2.7696999999284744,
               "parameters": {
                 "ParamBreath": 0.9098774790763855,
-                "ParamEyeLOpen": 0.00008792000880930573,
-                "ParamEyeROpen": 0.00008792000880930573,
+                "ParamEyeLOpen": 8.792000880930573e-05,
+                "ParamEyeROpen": 8.792000880930573e-05,
                 "ParamMouthOpenY": 1,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
@@ -5994,8 +5994,8 @@
               "elapsedSeconds": 2.7861999999284746,
               "parameters": {
                 "ParamBreath": 0.9086053371429443,
-                "ParamEyeLOpen": 0.000022145601178635843,
-                "ParamEyeROpen": 0.000022145601178635843,
+                "ParamEyeLOpen": 2.2145601178635843e-05,
+                "ParamEyeROpen": 2.2145601178635843e-05,
                 "ParamMouthOpenY": 1,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
@@ -7842,7 +7842,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009268522262573242,
+              "maximumBodyVertexDelta": 9.268522262573242e-05,
               "maximumMouthVertexDelta": 0.010686397552490234,
               "maximumEyeVertexDelta": 0.005885809659957886
             },
@@ -7860,7 +7860,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007715821266174316,
+              "maximumBodyVertexDelta": 7.715821266174316e-05,
               "maximumMouthVertexDelta": 0.009087324142456055,
               "maximumEyeVertexDelta": 0.00496181845664978
             },
@@ -7878,7 +7878,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006289780139923096,
+              "maximumBodyVertexDelta": 6.289780139923096e-05,
               "maximumMouthVertexDelta": 0.007523849606513977,
               "maximumEyeVertexDelta": 0.004093974828720093
             },
@@ -7896,7 +7896,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000050067901611328125,
+              "maximumBodyVertexDelta": 5.0067901611328125e-05,
               "maximumMouthVertexDelta": 0.006037205457687378,
               "maximumEyeVertexDelta": 0.003298252820968628
             },
@@ -7914,7 +7914,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003857910633087158,
+              "maximumBodyVertexDelta": 3.857910633087158e-05,
               "maximumMouthVertexDelta": 0.004632174968719482,
               "maximumEyeVertexDelta": 0.0025706887245178223
             },
@@ -7932,7 +7932,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000028520822525024414,
+              "maximumBodyVertexDelta": 2.8520822525024414e-05,
               "maximumMouthVertexDelta": 0.0033407360315322876,
               "maximumEyeVertexDelta": 0.001921921968460083
             },
@@ -7950,7 +7950,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001996755599975586,
+              "maximumBodyVertexDelta": 1.996755599975586e-05,
               "maximumMouthVertexDelta": 0.0021921247243881226,
               "maximumEyeVertexDelta": 0.0013607144355773926
             },
@@ -7968,7 +7968,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000012874603271484375,
+              "maximumBodyVertexDelta": 1.2874603271484375e-05,
               "maximumMouthVertexDelta": 0.0011952370405197144,
               "maximumEyeVertexDelta": 0.0008858740329742432
             },
@@ -7986,7 +7986,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000007286667823791504,
+              "maximumBodyVertexDelta": 7.286667823791504e-06,
               "maximumMouthVertexDelta": 0.0003801584243774414,
               "maximumEyeVertexDelta": 0.0005067884922027588
             },
@@ -8023,16 +8023,16 @@
                 "nonPositiveTriangles": 0
               },
               "maximumBodyVertexDelta": 0,
-              "maximumMouthVertexDelta": 1.4901161193847656e-8,
+              "maximumMouthVertexDelta": 1.4901161193847656e-08,
               "maximumEyeVertexDelta": 0
             },
             {
               "elapsedSeconds": 4.803699999928474,
               "parameters": {
-                "ParamBreath": 8.33302493674637e-9,
+                "ParamBreath": 8.33302493674637e-09,
                 "ParamEyeLOpen": 0.9999999403953552,
                 "ParamEyeROpen": 0.9999999403953552,
-                "ParamMouthOpenY": 6.561405996308167e-8,
+                "ParamMouthOpenY": 6.561405996308167e-08,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
               },
@@ -9635,7 +9635,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00000883638858795166,
+              "maximumBodyVertexDelta": 8.83638858795166e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -9653,7 +9653,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000017404556274414062,
+              "maximumBodyVertexDelta": 1.7404556274414062e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -9671,7 +9671,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000028848648071289062,
+              "maximumBodyVertexDelta": 2.8848648071289062e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -9689,7 +9689,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004279613494873047,
+              "maximumBodyVertexDelta": 4.279613494873047e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -9707,7 +9707,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000058591365814208984,
+              "maximumBodyVertexDelta": 5.8591365814208984e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -9725,7 +9725,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007557868957519531,
+              "maximumBodyVertexDelta": 7.557868957519531e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -9743,7 +9743,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009338557720184326,
+              "maximumBodyVertexDelta": 9.338557720184326e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13542,7 +13542,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009953975677490234,
+              "maximumBodyVertexDelta": 9.953975677490234e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13560,7 +13560,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008419156074523926,
+              "maximumBodyVertexDelta": 8.419156074523926e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13578,7 +13578,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006999075412750244,
+              "maximumBodyVertexDelta": 6.999075412750244e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13596,7 +13596,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005701184272766113,
+              "maximumBodyVertexDelta": 5.701184272766113e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13614,7 +13614,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004531443119049072,
+              "maximumBodyVertexDelta": 4.531443119049072e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13632,7 +13632,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000034928321838378906,
+              "maximumBodyVertexDelta": 3.4928321838378906e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13650,7 +13650,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00002586841583251953,
+              "maximumBodyVertexDelta": 2.586841583251953e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13668,7 +13668,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001806020736694336,
+              "maximumBodyVertexDelta": 1.806020736694336e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13686,7 +13686,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011682510375976562,
+              "maximumBodyVertexDelta": 1.1682510375976562e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13704,7 +13704,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006616115570068359,
+              "maximumBodyVertexDelta": 6.616115570068359e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13747,7 +13747,7 @@
             {
               "elapsedSeconds": 4.005700000047684,
               "parameters": {
-                "ParamBreath": 6.749324654720112e-8,
+                "ParamBreath": 6.749324654720112e-08,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -13777,7 +13777,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025570392608642578,
+              "maximumBodyVertexDelta": 2.5570392608642578e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13795,7 +13795,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003463029861450195,
+              "maximumBodyVertexDelta": 3.463029861450195e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13813,7 +13813,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000044986605644226074,
+              "maximumBodyVertexDelta": 4.4986605644226074e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13831,7 +13831,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005663931369781494,
+              "maximumBodyVertexDelta": 5.663931369781494e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13849,7 +13849,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006949901580810547,
+              "maximumBodyVertexDelta": 6.949901580810547e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13867,7 +13867,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008368492126464844,
+              "maximumBodyVertexDelta": 8.368492126464844e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -13885,7 +13885,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009901821613311768,
+              "maximumBodyVertexDelta": 9.901821613311768e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17773,7 +17773,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009979307651519775,
+              "maximumBodyVertexDelta": 9.979307651519775e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17791,7 +17791,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008440017700195312,
+              "maximumBodyVertexDelta": 8.440017700195312e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17809,7 +17809,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007015466690063477,
+              "maximumBodyVertexDelta": 7.015466690063477e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17827,7 +17827,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005723536014556885,
+              "maximumBodyVertexDelta": 5.723536014556885e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17845,7 +17845,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004559755325317383,
+              "maximumBodyVertexDelta": 4.559755325317383e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17863,7 +17863,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003504753112792969,
+              "maximumBodyVertexDelta": 3.504753112792969e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17881,7 +17881,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025987625122070312,
+              "maximumBodyVertexDelta": 2.5987625122070312e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17899,7 +17899,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001817941665649414,
+              "maximumBodyVertexDelta": 1.817941665649414e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17917,7 +17917,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011742115020751953,
+              "maximumBodyVertexDelta": 1.1742115020751953e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17935,7 +17935,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00000667572021484375,
+              "maximumBodyVertexDelta": 6.67572021484375e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -17978,7 +17978,7 @@
             {
               "elapsedSeconds": 8.005299999952316,
               "parameters": {
-                "ParamBreath": 1.8746875696251664e-7,
+                "ParamBreath": 1.8746875696251664e-07,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -18043,7 +18043,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006407499313354492,
+              "maximumBodyVertexDelta": 6.407499313354492e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18061,7 +18061,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011369585990905762,
+              "maximumBodyVertexDelta": 1.1369585990905762e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18079,7 +18079,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000017762184143066406,
+              "maximumBodyVertexDelta": 1.7762184143066406e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18097,7 +18097,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025466084480285645,
+              "maximumBodyVertexDelta": 2.5466084480285645e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18115,7 +18115,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003454089164733887,
+              "maximumBodyVertexDelta": 3.454089164733887e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18133,7 +18133,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004494190216064453,
+              "maximumBodyVertexDelta": 4.494190216064453e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18151,7 +18151,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005650520324707031,
+              "maximumBodyVertexDelta": 5.650520324707031e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18169,7 +18169,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006943941116333008,
+              "maximumBodyVertexDelta": 6.943941116333008e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18187,7 +18187,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000835806131362915,
+              "maximumBodyVertexDelta": 8.35806131362915e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -18205,7 +18205,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000988394021987915,
+              "maximumBodyVertexDelta": 9.88394021987915e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22093,7 +22093,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009989738464355469,
+              "maximumBodyVertexDelta": 9.989738464355469e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22111,7 +22111,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008453428745269775,
+              "maximumBodyVertexDelta": 8.453428745269775e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22129,7 +22129,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007033348083496094,
+              "maximumBodyVertexDelta": 7.033348083496094e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22147,7 +22147,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005739927291870117,
+              "maximumBodyVertexDelta": 5.739927291870117e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22165,7 +22165,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004559755325317383,
+              "maximumBodyVertexDelta": 4.559755325317383e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22183,7 +22183,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003522634506225586,
+              "maximumBodyVertexDelta": 3.522634506225586e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22201,7 +22201,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026032328605651855,
+              "maximumBodyVertexDelta": 2.6032328605651855e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22219,7 +22219,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001823902130126953,
+              "maximumBodyVertexDelta": 1.823902130126953e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22237,7 +22237,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011801719665527344,
+              "maximumBodyVertexDelta": 1.1801719665527344e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22255,7 +22255,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006705522537231445,
+              "maximumBodyVertexDelta": 6.705522537231445e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22298,7 +22298,7 @@
             {
               "elapsedSeconds": 12.005399999976158,
               "parameters": {
-                "ParamBreath": 3.674142590170959e-7,
+                "ParamBreath": 3.674142590170959e-07,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -22363,7 +22363,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006362795829772949,
+              "maximumBodyVertexDelta": 6.362795829772949e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22381,7 +22381,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011339783668518066,
+              "maximumBodyVertexDelta": 1.1339783668518066e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22399,7 +22399,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000017702579498291016,
+              "maximumBodyVertexDelta": 1.7702579498291016e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22417,7 +22417,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00002536177635192871,
+              "maximumBodyVertexDelta": 2.536177635192871e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22435,7 +22435,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000034421682357788086,
+              "maximumBodyVertexDelta": 3.4421682357788086e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22453,7 +22453,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004477798938751221,
+              "maximumBodyVertexDelta": 4.477798938751221e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22471,7 +22471,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000056415796279907227,
+              "maximumBodyVertexDelta": 5.6415796279907227e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22489,7 +22489,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000692605972290039,
+              "maximumBodyVertexDelta": 6.92605972290039e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22507,7 +22507,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008340179920196533,
+              "maximumBodyVertexDelta": 8.340179920196533e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -22525,7 +22525,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009874999523162842,
+              "maximumBodyVertexDelta": 9.874999523162842e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26161,7 +26161,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008471310138702393,
+              "maximumBodyVertexDelta": 8.471310138702393e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26179,7 +26179,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007039308547973633,
+              "maximumBodyVertexDelta": 7.039308547973633e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26197,7 +26197,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005745887756347656,
+              "maximumBodyVertexDelta": 5.745887756347656e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26215,7 +26215,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000457763671875,
+              "maximumBodyVertexDelta": 4.57763671875e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26233,7 +26233,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003522634506225586,
+              "maximumBodyVertexDelta": 3.522634506225586e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26251,7 +26251,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026166439056396484,
+              "maximumBodyVertexDelta": 2.6166439056396484e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26269,7 +26269,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018298625946044922,
+              "maximumBodyVertexDelta": 1.8298625946044922e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26287,7 +26287,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011816620826721191,
+              "maximumBodyVertexDelta": 1.1816620826721191e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26330,7 +26330,7 @@
             {
               "elapsedSeconds": 16.010200000047682,
               "parameters": {
-                "ParamBreath": 4.798720283361035e-7,
+                "ParamBreath": 4.798720283361035e-07,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -26395,7 +26395,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006332993507385254,
+              "maximumBodyVertexDelta": 6.332993507385254e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26413,7 +26413,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011265277862548828,
+              "maximumBodyVertexDelta": 1.1265277862548828e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26431,7 +26431,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000017642974853515625,
+              "maximumBodyVertexDelta": 1.7642974853515625e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26449,7 +26449,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025331974029541016,
+              "maximumBodyVertexDelta": 2.5331974029541016e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26467,7 +26467,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000044718384742736816,
+              "maximumBodyVertexDelta": 4.4718384742736816e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26485,7 +26485,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000562816858291626,
+              "maximumBodyVertexDelta": 5.62816858291626e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26503,7 +26503,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006917119026184082,
+              "maximumBodyVertexDelta": 6.917119026184082e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26521,7 +26521,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008320808410644531,
+              "maximumBodyVertexDelta": 8.320808410644531e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -26539,7 +26539,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000985562801361084,
+              "maximumBodyVertexDelta": 9.85562801361084e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30139,7 +30139,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008481740951538086,
+              "maximumBodyVertexDelta": 8.481740951538086e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30157,7 +30157,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000705718994140625,
+              "maximumBodyVertexDelta": 7.05718994140625e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30175,7 +30175,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000057637691497802734,
+              "maximumBodyVertexDelta": 5.7637691497802734e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30193,7 +30193,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004583597183227539,
+              "maximumBodyVertexDelta": 4.583597183227539e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30211,7 +30211,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003534555435180664,
+              "maximumBodyVertexDelta": 3.534555435180664e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30229,7 +30229,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026226043701171875,
+              "maximumBodyVertexDelta": 2.6226043701171875e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30247,7 +30247,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001837313175201416,
+              "maximumBodyVertexDelta": 1.837313175201416e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30265,7 +30265,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011920928955078125,
+              "maximumBodyVertexDelta": 1.1920928955078125e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30308,7 +30308,7 @@
             {
               "elapsedSeconds": 20.011,
               "parameters": {
-                "ParamBreath": 7.497499723285728e-7,
+                "ParamBreath": 7.497499723285728e-07,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -30338,7 +30338,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025212764739990234,
+              "maximumBodyVertexDelta": 2.5212764739990234e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30356,7 +30356,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000034242868423461914,
+              "maximumBodyVertexDelta": 3.4242868423461914e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30374,7 +30374,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004450976848602295,
+              "maximumBodyVertexDelta": 4.450976848602295e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30392,7 +30392,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000056117773056030273,
+              "maximumBodyVertexDelta": 5.6117773056030273e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30410,7 +30410,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006902217864990234,
+              "maximumBodyVertexDelta": 6.902217864990234e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30428,7 +30428,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008313357830047607,
+              "maximumBodyVertexDelta": 8.313357830047607e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -30446,7 +30446,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009837746620178223,
+              "maximumBodyVertexDelta": 9.837746620178223e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34316,7 +34316,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008493661880493164,
+              "maximumBodyVertexDelta": 8.493661880493164e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34334,7 +34334,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007075071334838867,
+              "maximumBodyVertexDelta": 7.075071334838867e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34352,7 +34352,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000057756900787353516,
+              "maximumBodyVertexDelta": 5.7756900787353516e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34370,7 +34370,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004597008228302002,
+              "maximumBodyVertexDelta": 4.597008228302002e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34388,7 +34388,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003546476364135742,
+              "maximumBodyVertexDelta": 3.546476364135742e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34406,7 +34406,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00002631545066833496,
+              "maximumBodyVertexDelta": 2.631545066833496e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34424,7 +34424,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018417835235595703,
+              "maximumBodyVertexDelta": 1.8417835235595703e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34442,7 +34442,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011965632438659668,
+              "maximumBodyVertexDelta": 1.1965632438659668e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34460,7 +34460,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006854534149169922,
+              "maximumBodyVertexDelta": 6.854534149169922e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34503,7 +34503,7 @@
             {
               "elapsedSeconds": 24.371,
               "parameters": {
-                "ParamBreath": 0.0000010795680509545491,
+                "ParamBreath": 1.0795680509545491e-06,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -34550,7 +34550,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006258487701416016,
+              "maximumBodyVertexDelta": 6.258487701416016e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34568,7 +34568,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011205673217773438,
+              "maximumBodyVertexDelta": 1.1205673217773438e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34586,7 +34586,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000174790620803833,
+              "maximumBodyVertexDelta": 1.74790620803833e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34604,7 +34604,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025153160095214844,
+              "maximumBodyVertexDelta": 2.5153160095214844e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -34622,7 +34622,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000044465065002441406,
+              "maximumBodyVertexDelta": 4.4465065002441406e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.02485215663909912
             },
@@ -34640,7 +34640,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005605816841125488,
+              "maximumBodyVertexDelta": 5.605816841125488e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.0453953742980957
             },
@@ -34658,7 +34658,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006884336471557617,
+              "maximumBodyVertexDelta": 6.884336471557617e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.06018902361392975
             },
@@ -34676,7 +34676,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008296966552734375,
+              "maximumBodyVertexDelta": 8.296966552734375e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.06296375393867493
             },
@@ -34694,7 +34694,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009816884994506836,
+              "maximumBodyVertexDelta": 9.816884994506836e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0.06296375393867493
             },
@@ -38204,7 +38204,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008511543273925781,
+              "maximumBodyVertexDelta": 8.511543273925781e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38222,7 +38222,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007081031799316406,
+              "maximumBodyVertexDelta": 7.081031799316406e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38240,7 +38240,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000057831406593322754,
+              "maximumBodyVertexDelta": 5.7831406593322754e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38258,7 +38258,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004602968692779541,
+              "maximumBodyVertexDelta": 4.602968692779541e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38276,7 +38276,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003559887409210205,
+              "maximumBodyVertexDelta": 3.559887409210205e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38294,7 +38294,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026404857635498047,
+              "maximumBodyVertexDelta": 2.6404857635498047e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38312,7 +38312,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018537044525146484,
+              "maximumBodyVertexDelta": 1.8537044525146484e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38330,7 +38330,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000012040138244628906,
+              "maximumBodyVertexDelta": 1.2040138244628906e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38348,7 +38348,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000068694353103637695,
+              "maximumBodyVertexDelta": 6.8694353103637695e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38373,7 +38373,7 @@
             {
               "elapsedSeconds": 28.356299999952316,
               "parameters": {
-                "ParamBreath": 0.0000012669507896134746,
+                "ParamBreath": 1.2669507896134746e-06,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -38438,7 +38438,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006258487701416016,
+              "maximumBodyVertexDelta": 6.258487701416016e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38456,7 +38456,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000111311674118042,
+              "maximumBodyVertexDelta": 1.11311674118042e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38474,7 +38474,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000017434358596801758,
+              "maximumBodyVertexDelta": 1.7434358596801758e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38492,7 +38492,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025093555450439453,
+              "maximumBodyVertexDelta": 2.5093555450439453e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38510,7 +38510,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000044405460357666016,
+              "maximumBodyVertexDelta": 4.4405460357666016e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38528,7 +38528,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000055909156799316406,
+              "maximumBodyVertexDelta": 5.5909156799316406e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38546,7 +38546,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006878376007080078,
+              "maximumBodyVertexDelta": 6.878376007080078e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38564,7 +38564,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008276104927062988,
+              "maximumBodyVertexDelta": 8.276104927062988e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -38582,7 +38582,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009807944297790527,
+              "maximumBodyVertexDelta": 9.807944297790527e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42020,7 +42020,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008524954319000244,
+              "maximumBodyVertexDelta": 8.524954319000244e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42038,7 +42038,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007098913192749023,
+              "maximumBodyVertexDelta": 7.098913192749023e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42056,7 +42056,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005799531936645508,
+              "maximumBodyVertexDelta": 5.799531936645508e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42074,7 +42074,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004616379737854004,
+              "maximumBodyVertexDelta": 4.616379737854004e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42092,7 +42092,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000035703182220458984,
+              "maximumBodyVertexDelta": 3.5703182220458984e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42110,7 +42110,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026419758796691895,
+              "maximumBodyVertexDelta": 2.6419758796691895e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42128,7 +42128,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018581748008728027,
+              "maximumBodyVertexDelta": 1.8581748008728027e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42146,7 +42146,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000012055039405822754,
+              "maximumBodyVertexDelta": 1.2055039405822754e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42164,7 +42164,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006973743438720703,
+              "maximumBodyVertexDelta": 6.973743438720703e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42189,7 +42189,7 @@
             {
               "elapsedSeconds": 32.35729999995232,
               "parameters": {
-                "ParamBreath": 0.0000014693140428789775,
+                "ParamBreath": 1.4693140428789775e-06,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -42254,7 +42254,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006183981895446777,
+              "maximumBodyVertexDelta": 6.183981895446777e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42272,7 +42272,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011086463928222656,
+              "maximumBodyVertexDelta": 1.1086463928222656e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42290,7 +42290,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001735985279083252,
+              "maximumBodyVertexDelta": 1.735985279083252e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42308,7 +42308,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000025033950805664062,
+              "maximumBodyVertexDelta": 2.5033950805664062e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42326,7 +42326,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003395974636077881,
+              "maximumBodyVertexDelta": 3.395974636077881e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42344,7 +42344,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005576014518737793,
+              "maximumBodyVertexDelta": 5.576014518737793e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42362,7 +42362,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006860494613647461,
+              "maximumBodyVertexDelta": 6.860494613647461e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42380,7 +42380,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008273124694824219,
+              "maximumBodyVertexDelta": 8.273124694824219e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -42398,7 +42398,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009788572788238525,
+              "maximumBodyVertexDelta": 9.788572788238525e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -45173,7 +45173,7 @@
                 "nonPositiveTriangles": 0
               },
               "maximumBodyVertexDelta": 0.0014687180519104004,
-              "maximumMouthVertexDelta": 1.4901161193847656e-8,
+              "maximumMouthVertexDelta": 1.4901161193847656e-08,
               "maximumEyeVertexDelta": 0.0029556751251220703
             },
             {
@@ -45875,7 +45875,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008535385131835938,
+              "maximumBodyVertexDelta": 8.535385131835938e-05,
               "maximumMouthVertexDelta": 0.027794212102890015,
               "maximumEyeVertexDelta": 0.05696097016334534
             },
@@ -45893,7 +45893,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000711679458618164,
+              "maximumBodyVertexDelta": 7.11679458618164e-05,
               "maximumMouthVertexDelta": 0.029896259307861328,
               "maximumEyeVertexDelta": 0.05573958158493042
             },
@@ -45911,7 +45911,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005799531936645508,
+              "maximumBodyVertexDelta": 5.799531936645508e-05,
               "maximumMouthVertexDelta": 0.03205512464046478,
               "maximumEyeVertexDelta": 0.05445203185081482
             },
@@ -45929,7 +45929,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000046253204345703125,
+              "maximumBodyVertexDelta": 4.6253204345703125e-05,
               "maximumMouthVertexDelta": 0.03421175479888916,
               "maximumEyeVertexDelta": 0.053149253129959106
             },
@@ -45947,7 +45947,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000035703182220458984,
+              "maximumBodyVertexDelta": 3.5703182220458984e-05,
               "maximumMouthVertexDelta": 0.03639732301235199,
               "maximumEyeVertexDelta": 0.051828816533088684
             },
@@ -45965,7 +45965,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026524066925048828,
+              "maximumBodyVertexDelta": 2.6524066925048828e-05,
               "maximumMouthVertexDelta": 0.03857807815074921,
               "maximumEyeVertexDelta": 0.0505271852016449
             },
@@ -45983,7 +45983,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018656253814697266,
+              "maximumBodyVertexDelta": 1.8656253814697266e-05,
               "maximumMouthVertexDelta": 0.0407726913690567,
               "maximumEyeVertexDelta": 0.049249082803726196
             },
@@ -46001,7 +46001,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000012129545211791992,
+              "maximumBodyVertexDelta": 1.2129545211791992e-05,
               "maximumMouthVertexDelta": 0.04294732213020325,
               "maximumEyeVertexDelta": 0.04802951216697693
             },
@@ -46019,7 +46019,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006973743438720703,
+              "maximumBodyVertexDelta": 6.973743438720703e-06,
               "maximumMouthVertexDelta": 0.04512053728103638,
               "maximumEyeVertexDelta": 0.04772394895553589
             },
@@ -46062,7 +46062,7 @@
             {
               "elapsedSeconds": 36.82160000002384,
               "parameters": {
-                "ParamBreath": 0.000001918976067827316,
+                "ParamBreath": 1.918976067827316e-06,
                 "ParamEyeLOpen": 0.20615999400615692,
                 "ParamEyeROpen": 0.20615999400615692,
                 "ParamMouthOpenY": 0.6999315619468689,
@@ -46127,7 +46127,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006154179573059082,
+              "maximumBodyVertexDelta": 6.154179573059082e-06,
               "maximumMouthVertexDelta": 0.057414837181568146,
               "maximumEyeVertexDelta": 0.05225086212158203
             },
@@ -46145,7 +46145,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011026859283447266,
+              "maximumBodyVertexDelta": 1.1026859283447266e-05,
               "maximumMouthVertexDelta": 0.05926157534122467,
               "maximumEyeVertexDelta": 0.05298127233982086
             },
@@ -46163,7 +46163,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000017344951629638672,
+              "maximumBodyVertexDelta": 1.7344951629638672e-05,
               "maximumMouthVertexDelta": 0.06104397773742676,
               "maximumEyeVertexDelta": 0.05369770526885986
             },
@@ -46181,7 +46181,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00002491474151611328,
+              "maximumBodyVertexDelta": 2.491474151611328e-05,
               "maximumMouthVertexDelta": 0.06273314356803894,
               "maximumEyeVertexDelta": 0.05438694357872009
             },
@@ -46199,7 +46199,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000033915042877197266,
+              "maximumBodyVertexDelta": 3.3915042877197266e-05,
               "maximumMouthVertexDelta": 0.06434182077646255,
               "maximumEyeVertexDelta": 0.05505254864692688
             },
@@ -46217,7 +46217,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000044226646423339844,
+              "maximumBodyVertexDelta": 4.4226646423339844e-05,
               "maximumMouthVertexDelta": 0.06585191190242767,
               "maximumEyeVertexDelta": 0.05568559467792511
             },
@@ -46235,7 +46235,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005570054054260254,
+              "maximumBodyVertexDelta": 5.570054054260254e-05,
               "maximumMouthVertexDelta": 0.06724768131971359,
               "maximumEyeVertexDelta": 0.05627790093421936
             },
@@ -46253,7 +46253,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006851553916931152,
+              "maximumBodyVertexDelta": 6.851553916931152e-05,
               "maximumMouthVertexDelta": 0.06853833794593811,
               "maximumEyeVertexDelta": 0.056831926107406616
             },
@@ -46271,7 +46271,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000826120376586914,
+              "maximumBodyVertexDelta": 8.26120376586914e-05,
               "maximumMouthVertexDelta": 0.06970749795436859,
               "maximumEyeVertexDelta": 0.057339221239089966
             },
@@ -46289,7 +46289,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009788572788238525,
+              "maximumBodyVertexDelta": 9.788572788238525e-05,
               "maximumMouthVertexDelta": 0.0707475021481514,
               "maximumEyeVertexDelta": 0.05779509246349335
             },
@@ -47918,8 +47918,8 @@
               "elapsedSeconds": 38.58789999997616,
               "parameters": {
                 "ParamBreath": 0.9618257284164429,
-                "ParamEyeLOpen": 0.00009647555270930752,
-                "ParamEyeROpen": 0.00009647555270930752,
+                "ParamEyeLOpen": 9.647555270930752e-05,
+                "ParamEyeROpen": 9.647555270930752e-05,
                 "ParamMouthOpenY": 1,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
@@ -47936,8 +47936,8 @@
               "elapsedSeconds": 38.60479999995231,
               "parameters": {
                 "ParamBreath": 0.9668595790863037,
-                "ParamEyeLOpen": 0.000026573297873255797,
-                "ParamEyeROpen": 0.000026573297873255797,
+                "ParamEyeLOpen": 2.6573297873255797e-05,
+                "ParamEyeROpen": 2.6573297873255797e-05,
                 "ParamMouthOpenY": 1,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
@@ -47954,8 +47954,8 @@
               "elapsedSeconds": 38.62089999997616,
               "parameters": {
                 "ParamBreath": 0.9715392589569092,
-                "ParamEyeLOpen": 2.3102531088170508e-7,
-                "ParamEyeROpen": 2.3102531088170508e-7,
+                "ParamEyeLOpen": 2.3102531088170508e-07,
+                "ParamEyeROpen": 2.3102531088170508e-07,
                 "ParamMouthOpenY": 1,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
@@ -49983,8 +49983,8 @@
                 "nonPositiveTriangles": 0
               },
               "maximumBodyVertexDelta": 0.0001176595687866211,
-              "maximumMouthVertexDelta": 3.725290298461914e-9,
-              "maximumEyeVertexDelta": 0.00007051229476928711
+              "maximumMouthVertexDelta": 3.725290298461914e-09,
+              "maximumEyeVertexDelta": 7.051229476928711e-05
             },
             {
               "elapsedSeconds": 40.621,
@@ -49992,7 +49992,7 @@
                 "ParamBreath": 0.028460733592510223,
                 "ParamEyeLOpen": 0.9999902844429016,
                 "ParamEyeROpen": 0.9999902844429016,
-                "ParamMouthOpenY": 0.00001891188912850339,
+                "ParamMouthOpenY": 1.891188912850339e-05,
                 "ParamEyeBallX": 0,
                 "ParamEyeBallY": 0
               },
@@ -50018,7 +50018,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008547306060791016,
+              "maximumBodyVertexDelta": 8.547306060791016e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50036,7 +50036,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007121264934539795,
+              "maximumBodyVertexDelta": 7.121264934539795e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50054,7 +50054,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000581890344619751,
+              "maximumBodyVertexDelta": 5.81890344619751e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50072,7 +50072,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000046372413635253906,
+              "maximumBodyVertexDelta": 4.6372413635253906e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50090,7 +50090,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000035822391510009766,
+              "maximumBodyVertexDelta": 3.5822391510009766e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50108,7 +50108,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00002658367156982422,
+              "maximumBodyVertexDelta": 2.658367156982422e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50126,7 +50126,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018715858459472656,
+              "maximumBodyVertexDelta": 1.8715858459472656e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50144,7 +50144,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000012159347534179688,
+              "maximumBodyVertexDelta": 1.2159347534179688e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50162,7 +50162,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000007033348083496094,
+              "maximumBodyVertexDelta": 7.033348083496094e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50205,7 +50205,7 @@
             {
               "elapsedSeconds": 40.82139999997616,
               "parameters": {
-                "ParamBreath": 0.000002166271769965533,
+                "ParamBreath": 2.166271769965533e-06,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -50270,7 +50270,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006109476089477539,
+              "maximumBodyVertexDelta": 6.109476089477539e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50288,7 +50288,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000011026859283447266,
+              "maximumBodyVertexDelta": 1.1026859283447266e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50306,7 +50306,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001728534698486328,
+              "maximumBodyVertexDelta": 1.728534698486328e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50324,7 +50324,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000024870038032531738,
+              "maximumBodyVertexDelta": 2.4870038032531738e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50342,7 +50342,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000033795833587646484,
+              "maximumBodyVertexDelta": 3.3795833587646484e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50360,7 +50360,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004404783248901367,
+              "maximumBodyVertexDelta": 4.404783248901367e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50378,7 +50378,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005561113357543945,
+              "maximumBodyVertexDelta": 5.561113357543945e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50396,7 +50396,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006848573684692383,
+              "maximumBodyVertexDelta": 6.848573684692383e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50414,7 +50414,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008243322372436523,
+              "maximumBodyVertexDelta": 8.243322372436523e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -50432,7 +50432,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009760260581970215,
+              "maximumBodyVertexDelta": 9.760260581970215e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54249,7 +54249,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008562207221984863,
+              "maximumBodyVertexDelta": 8.562207221984863e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54267,7 +54267,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00007128715515136719,
+              "maximumBodyVertexDelta": 7.128715515136719e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54285,7 +54285,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000058263540267944336,
+              "maximumBodyVertexDelta": 5.8263540267944336e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54303,7 +54303,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000046446919441223145,
+              "maximumBodyVertexDelta": 4.6446919441223145e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54321,7 +54321,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00003594160079956055,
+              "maximumBodyVertexDelta": 3.594160079956055e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54339,7 +54339,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000026702880859375,
+              "maximumBodyVertexDelta": 2.6702880859375e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54357,7 +54357,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000018775463104248047,
+              "maximumBodyVertexDelta": 1.8775463104248047e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54375,7 +54375,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000012278556823730469,
+              "maximumBodyVertexDelta": 1.2278556823730469e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54393,7 +54393,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000007048249244689941,
+              "maximumBodyVertexDelta": 7.048249244689941e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54436,7 +54436,7 @@
             {
               "elapsedSeconds": 44.921,
               "parameters": {
-                "ParamBreath": 0.0000027057851639256114,
+                "ParamBreath": 2.7057851639256114e-06,
                 "ParamEyeLOpen": 1,
                 "ParamEyeROpen": 1,
                 "ParamMouthOpenY": 0,
@@ -54501,7 +54501,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000006079673767089844,
+              "maximumBodyVertexDelta": 6.079673767089844e-06,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54519,7 +54519,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00001093745231628418,
+              "maximumBodyVertexDelta": 1.093745231628418e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54537,7 +54537,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000171661376953125,
+              "maximumBodyVertexDelta": 1.71661376953125e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54555,7 +54555,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.0000247955322265625,
+              "maximumBodyVertexDelta": 2.47955322265625e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54573,7 +54573,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.000033736228942871094,
+              "maximumBodyVertexDelta": 3.3736228942871094e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54591,7 +54591,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00004398822784423828,
+              "maximumBodyVertexDelta": 4.398822784423828e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54609,7 +54609,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00005549192428588867,
+              "maximumBodyVertexDelta": 5.549192428588867e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54627,7 +54627,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00006829202175140381,
+              "maximumBodyVertexDelta": 6.829202175140381e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54645,7 +54645,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00008225440979003906,
+              "maximumBodyVertexDelta": 8.225440979003906e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -54663,7 +54663,7 @@
                 "finite": true,
                 "nonPositiveTriangles": 0
               },
-              "maximumBodyVertexDelta": 0.00009751319885253906,
+              "maximumBodyVertexDelta": 9.751319885253906e-05,
               "maximumMouthVertexDelta": 0,
               "maximumEyeVertexDelta": 0
             },
@@ -58160,7 +58160,7 @@
         ],
         "passed": true,
         "limits": [
-          "Standalone renderer and SDK playback. Full AIRI stores, speech timing, OS pointer forwarding, and model selection are not exercised."
+          "Standalone renderer and SDK playback. Full wow-companion stores, speech timing, OS pointer forwarding, and model selection are not exercised."
         ]
       },
       "defaultImage": {

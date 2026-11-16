@@ -2,7 +2,7 @@
 
 日期：2026-11-01。
 
-实际桌面项目：`I:\GameTools\wow-airi-companion\airi`。
+实际桌面项目：`I:\GameTools\wow-companion\wow-companion`。
 插件、桥接开发源码同时同步到 `I:\GameTools\WOWAddons`。
 
 ## 使用
@@ -22,9 +22,9 @@
 
 ## 数据结构
 
-正式服归档文件：`C:\Users\10413\.airi-wow-companion\wow-companion-items-v1.json`。
+正式服归档文件：`C:\Users\10413\.wow-companion\wow-companion-items-v1.json`。
 无限服对应：`wow-companion-forever-items-v1.json`。文件在收到有效容器后产生。
-路径由 AIRI 的用户数据目录决定，其他安装环境以应用配置为准。
+路径由 wow-companion 的用户数据目录决定，其他安装环境以应用配置为准。
 
 JSON 顶层为 `version:1`、`entries`。每条保留账号分组、角色名、服务器、接收时间、容器记录和必要的 `lastComplete`。
 容器记录保留角色 GUID、会话、采集时间、位置范围、容器 ID、容量、完整性及缓存标记。
@@ -55,8 +55,8 @@ JSON 顶层为 `version:1`、`entries`。每条保留账号分组、角色名、
 | 桌面：`pnpm typecheck` | 通过 |
 | i18n：`pnpm build` | 通过，更新了实际 workspace 链接指向的共享翻译产物 |
 | 桌面：`pnpm build` | 通过，实际使用副本的 `out` 已更新 |
-| AIRI 根目录：`pnpm lint` | 0 错误、670 个现有警告 |
-| AIRI 根目录：`pnpm typecheck` | 未通过：既有 `scenarios-stage-tamagotchi-browser` 工作区缺少可执行的 `vue-tsc` |
+| wow-companion 根目录：`pnpm lint` | 0 错误、670 个现有警告 |
+| wow-companion 根目录：`pnpm typecheck` | 未通过：既有 `scenarios-stage-tamagotchi-browser` 工作区缺少可执行的 `vue-tsc` |
 
 共 960 项通过，11 项条件跳过。新增覆盖真实 Lua 到 Python、Lua 到 TypeScript 的完整实例详情契约。
 还验证了实例变体、非装备物品、银行关闭与未就绪、缓存重播、分片乱序与冲突、持续拾取、共享银行去重、角色隔离、原子存储、损坏文件保留及频率持久化。
@@ -67,7 +67,7 @@ JSON 顶层为 `version:1`、`entries`。每条保留账号分组、角色名、
 
 通过项目已有 `Install-WoWCompanion.ps1` 更新正式服插件，共 18 个运行文件，安装后逐字节核对与验证源码一致。
 目录为 `I:\Game\World of Warcraft\_retail_\Interface\AddOns\WoWMapCompanion`。
-原文件备份于 `I:\GameTools\wow-airi-companion\WOWAddons\backups\WoWMapCompanion-20261101-224714-253`。
+原文件备份于 `I:\GameTools\wow-companion\WOWAddons\backups\WoWMapCompanion-20261101-224714-253`。
 没有修改游戏 SavedVariables 或陪伴精灵已有角色记录，没有重启正在运行的游戏或桌面进程。
 
-相关设计：[对话频率](../airi/docs/ai/adr/wow-conversation-frequency.md)、[全物品档案](../airi/docs/ai/adr/wow-item-storage.md)。
+相关设计：[对话频率](../wow-companion/docs/ai/adr/wow-conversation-frequency.md)、[全物品档案](../wow-companion/docs/ai/adr/wow-item-storage.md)。

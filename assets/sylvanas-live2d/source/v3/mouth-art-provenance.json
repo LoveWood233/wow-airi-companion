@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "kind": "Original v3 mouth layer artwork provenance. Not a rig or animation validation.",
+  "pixel_policy": "Built-in image generation output copied byte-for-byte. No crop, resize, repaint, alpha cleanup, or resave.",
+  "coordinate_policy": "Per-layer PSD registration and actual Cubism keyforms are still required.",
+  "first_attempt": {
+    "prompt_files": [
+      "prompts/mouth-inner.txt",
+      "prompts/lip-upper.txt"
+    ],
+    "reference_file": "../concept-v2.png",
+    "result": "Generation batch failed at output moderation. No outputs from this batch were selected. The technical cartoon-component request was clarified using existing isolated mouth PNG edit targets. No CLI fallback was used."
+  },
+  "visual_notes": [
+    "MouthInner is a complete small mouth cavity with a muted tongue patch.",
+    "Upper and lower contour assets are delicate dark curved strokes. The requested opaque gray-blue skin rims were not reliably generated, so these assets cannot serve as skin occlusion masks.",
+    "Low-alpha noise outside the significant component is present, especially around LipUpper. Pixels with alpha > 16 remain confined to each measured component. Use an appropriate mesh alpha threshold and verify actual rendering.",
+    "Raw images alone do not establish natural mouth interpolation. MouthInner width is about 36 pixels, narrower than the 44-pixel upper contour. Initial ArtMesh shape and keyforms need adjustment."
+  ],
+  "assets": [
+    {
+      "name": "mouth-inner",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-f84df25c-fdb5-4969-9b92-5e61766c60aa.png",
+      "output_file": "layers/mouth-inner.png",
+      "prompt_file": "prompts/mouth-inner.retry-1.txt",
+      "reference_file": "../layers/mouth-open-v1.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "4ea014a6467b5e325b569028b6d59e82b064bb7621220106b7973a9fa894f73e",
+      "bytes": 60667,
+      "size": [
+        1143,
+        1376
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            98,
+            167,
+            630,
+            1240
+          ],
+          "pixel_count": 768
+        },
+        "16": {
+          "bbox": [
+            557,
+            495,
+            593,
+            515
+          ],
+          "pixel_count": 559
+        },
+        "128": {
+          "bbox": [
+            558,
+            496,
+            593,
+            515
+          ],
+          "pixel_count": 498
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "lip-upper",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-83ba98f6-bf92-4b81-9327-7428af1f2218.png",
+      "output_file": "layers/lip-upper.png",
+      "prompt_file": "prompts/lip-upper.retry-1.txt",
+      "reference_file": "../layers/mouth-closed-v1.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "9d36f39158a940430aa76fcf1a9bf51d94c7ca2caf826b4dabf15ae1a61972f6",
+      "bytes": 74049,
+      "size": [
+        1143,
+        1376
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            403,
+            301,
+            1067,
+            670
+          ],
+          "pixel_count": 23902
+        },
+        "16": {
+          "bbox": [
+            553,
+            487,
+            597,
+            496
+          ],
+          "pixel_count": 165
+        },
+        "128": {
+          "bbox": [
+            555,
+            487,
+            596,
+            495
+          ],
+          "pixel_count": 91
+        }
+      },
+      "has_transparency": true
+    },
+    {
+      "name": "lip-lower",
+      "generated_file": "D:\\CodexData\\generated_images\\01a1a657-e226-71a1-b17b-418635a64d7b\\exec-643a3471-49d1-4db5-a4bd-c1d6c46a6f56.png",
+      "output_file": "layers/lip-lower.png",
+      "prompt_file": "prompts/lip-lower.retry-1.txt",
+      "reference_file": "../layers/mouth-closed-v1.png",
+      "tool": "built-in image_gen",
+      "transparent_background": true,
+      "registered": false,
+      "png_sha256": "51238491388ea08de9787b2f45315167cedd221b19b075fe1705b9aaa651dc12",
+      "bytes": 65780,
+      "size": [
+        1143,
+        1376
+      ],
+      "alpha_bounds": {
+        "0": {
+          "bbox": [
+            0,
+            21,
+            1129,
+            1376
+          ],
+          "pixel_count": 5667
+        },
+        "16": {
+          "bbox": [
+            552,
+            479,
+            594,
+            488
+          ],
+          "pixel_count": 137
+        },
+        "128": {
+          "bbox": [
+            553,
+            480,
+            592,
+            487
+          ],
+          "pixel_count": 60
+        }
+      },
+      "has_transparency": true
+    }
+  ]
+}

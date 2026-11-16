@@ -10,9 +10,9 @@ import zipfile
 
 
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
-IDLE_PATH = "motions/airi-idle-breath.motion3.json"
-COMPANION_IDLE_PATH = "motions/airi-idle-companion.motion3.json"
-YAWN_PATH = "motions/airi-yawn.motion3.json"
+IDLE_PATH = "motions/wow-companion-idle-breath.motion3.json"
+COMPANION_IDLE_PATH = "motions/wow-companion-idle-companion.motion3.json"
+YAWN_PATH = "motions/wow-companion-yawn.motion3.json"
 COMPANION_IDLE_DURATION = 48.0
 YAWN_START = 35.0
 YAWN_DURATION = 5.2
@@ -161,7 +161,7 @@ def generated_motions(profile):
     ]
 
 
-def assemble(model_path, output_directory, archive_path, report_path, profile="basic-v1"):
+def assemble(model_path, output_directory, archive_path, report_path, profile="basic-v1", *, motion_definitions=None):
     model_path = model_path.resolve(strict=True)
     source_directory = model_path.parent
     original_model_bytes = model_path.read_bytes()
@@ -206,12 +206,24 @@ def assemble(model_path, output_directory, archive_path, report_path, profile="b
         raise ValueError("FileReferences.Motions must be an object")
     if model_path.name.casefold() in canonical_names:
         raise ValueError("A generated file path conflicts with a source resource")
-    generated = generated_motions(profile)
+    canonical_names[model_path.name.casefold()] = model_path.name
+    generated = generated_motions(profile) if motion_definitions is None else list(motion_definitions)
+    if not generated:
+        raise ValueError("At least one generated motion is required")
     for group, name, motion in generated:
+        portable_path = PurePosixPath(name.replace("\\", "/"))
+        if portable_path.is_absolute() or ":" in name or ".." in portable_path.parts or "\0" in name:
+            raise ValueError(f"Expected a package-relative generated motion path: {name}")
+        name = portable_path.as_posix()
+        if not group or not name or name == ".":
+            raise ValueError("A generated motion needs a group and file path")
         if motions.get(group):
             raise ValueError(f"Source already defines {group} motions. Review them before adding generated motions.")
         if name.casefold() in canonical_names:
             raise ValueError(f"A generated file path conflicts with a source resource: {name}")
+        if not isinstance(motion, dict) or motion.get("Version") != 3 or not motion.get("Curves"):
+            raise ValueError(f"Expected a non-empty Version 3 motion: {name}")
+        canonical_names[name.casefold()] = name
         motions[group] = [{"File": name, "FadeInTime": motion["FadeInTime"], "FadeOutTime": motion["FadeOutTime"]}]
         files[name] = encode_json(motion)
     files[model_path.name] = encode_json(packaged_settings)

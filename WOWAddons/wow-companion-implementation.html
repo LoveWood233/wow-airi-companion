@@ -19,8 +19,8 @@
 
 
 <section id="repository-consolidation-2-27-1"><div class="section-title"><small>UPDATE / 2.27.1 · 2026-11-08</small><h2>统一开发目录与开发交接</h2></div>
-<p>唯一开发目录为 <code>I:\GameTools\wow-airi-companion</code>。桌面源码位于 <code>airi/</code>，插件、桥接和数据中台位于 <code>WOWAddons/</code>。原 <code>I:\GameTools\airi</code> 已迁入本仓库，旧 WOWAddons 启动入口会转发到新位置。</p>
-<p>双击仓库根目录的 <code>Start-WoWCompanion.cmd</code> 启动。默认个人资料目录继续使用 <code>%USERPROFILE%\.airi-wow-companion</code>。</p>
+<p>唯一开发目录为 <code>I:\GameTools\wow-companion</code>。桌面源码位于 <code>wow-companion/</code>，插件、桥接和数据中台位于 <code>WOWAddons/</code>。原 <code>I:\GameTools\wow-companion</code> 已迁入本仓库，旧 WOWAddons 启动入口会转发到新位置。</p>
+<p>双击仓库根目录的 <code>Start-WoWCompanion.cmd</code> 启动。默认个人资料目录继续使用 <code>%USERPROFILE%\.wow-companion</code>。</p>
 <p><a href="../HANDOVER.md">开发交接文档：供协作者及其 AI 阅读</a> · <a href="../AGENTS.md">项目开发规范</a> · <a href="WoWCompanion-2.27.1-windows-x64-setup.exe">2.27.1 Windows x64 安装程序</a> · <a href="WoWCompanion-2.27.1-windows-x64-setup.exe.sha256">SHA-256</a></p>
 <p>迁移保留新旧目录中的有效改动，保留自定义称呼和通知历史。旧的桌面二次换装确认继续关闭，实际换装在游戏内确认。依赖链接已改为新仓库内目标。</p>
 <p>新程序已用独立测试资料启动，透明动画、右键睡醒及设置预览通过，页面脚本错误0。发行目录338项、配套资源87项及安装包内嵌339文件完整性检查通过。未调用模型服务，未进行新电脑安装或真实游戏验收。安装包未签名。</p>
@@ -41,7 +41,7 @@
 <h3>需要你完成的操作</h3>
 <ol><li>从系统托盘正常退出旧版陪伴精灵。双击本节的 <code>WoWCompanion-2.27.0-windows-x64-setup.exe</code>，按安装向导选择目录，再从桌面或开始菜单启动“魔兽陪伴精灵”。</li><li>首次启动检查蓝发小女仆是否出现在桌面。左键点按查看回应，按住移动窗口，再右键尝试睡觉、醒来、翻转及随机动作。</li><li>打开<strong>设置 → 桌宠形象</strong>，选择动作并预览，将尺寸从100%调整到其他数值。已打开的显示窗口会同步更新。</li><li>继续在对应游戏版本中开启陪伴连接。通过已有语音配置进行对话，核对思考动作、说话动作和字幕气泡；游戏升级或装备等事件继续从现有流程触发。</li><li>有自定义素材时，在桌宠形象页选择“导入动画包”，选中包含 <code>pack.json</code> 与素材的文件夹。导入后选择该宠物，并先在设置预览中检查动作与透明背景。</li></ol>
 <h3>自定义动画包格式</h3>
-<p>动画使用透明WebM素材。清单中的动画名称省略扩展名，<code>files</code> 列出实际文件。每包最多256个媒体文件，单个文件最多32 MiB，所有素材合计最多512 MiB。目录和文件路径必须能通过本地资源校验，导入成功后复制到 <code>%USERPROFILE%\.airi-wow-companion\dsh-pet-packs</code>；设置了 <code>APP_USER_DATA_PATH</code> 时跟随该目录。</p>
+<p>动画使用透明WebM素材。清单中的动画名称省略扩展名，<code>files</code> 列出实际文件。每包最多256个媒体文件，单个文件最多32 MiB，所有素材合计最多512 MiB。目录和文件路径必须能通过本地资源校验，导入成功后复制到 <code>%USERPROFILE%\.wow-companion\dsh-pet-packs</code>；设置了 <code>APP_USER_DATA_PATH</code> 时跟随该目录。</p>
 <pre class="code">{
   "version": 1,
   "id": "my-pet",
@@ -63,7 +63,7 @@
 <p><a href="logs/dsh-pet-20261108/validation.json">验证汇总</a> · <a href="logs/dsh-pet-20261108/desktop-live-verification.json">打包EXE启动验证</a> · <a href="logs/dsh-pet-20261108/portable-package-verification.json">发行目录核验</a> · <a href="logs/dsh-pet-20261108/installer-verification.json">安装EXE核验</a></p>
 </section>
 <p class="note" id="expanded-menu-width"><strong>展开菜单显示修复 · 2.12.4：</strong>桌面角色窗口的最小宽度调整为 300 逻辑像素。重启时，之前保存的过窄窗口会自动加宽，让“魔兽世界信息卡”和三列按钮完整显示；已有更宽的窗口保留原宽度。</p>
-<p class="note" id="window-icon"><img src="../airi/apps/stage-tamagotchi/resources/icon.png" alt="魔兽世界 W 图标" width="34" height="31" style="vertical-align:middle;margin-right:10px">窗口图标已换成你提供的这张 W 图标。设置等桌面窗口共用此图标资源，正常重启魔兽陪伴精灵后生效。</p>
+<p class="note" id="window-icon"><img src="../wow-companion/apps/stage-tamagotchi/resources/icon.png" alt="魔兽世界 W 图标" width="34" height="31" style="vertical-align:middle;margin-right:10px">窗口图标已换成你提供的这张 W 图标。设置等桌面窗口共用此图标资源，正常重启魔兽陪伴精灵后生效。</p>
 <p class="caption" id="module-name">正式服与无限服设置模块的显示文案已统一使用“魔兽陪伴精灵”，包括连接说明、等级记录、装备记录、换装提示及可见的桥接与存储错误提示。74 项界面测试和 112 项相关服务测试通过。</p>
 <section id="datahub-2-26"><h2>2.26.0 · 安装与 Token 用量数据中台</h2>
 <p>新增可独立部署的 <strong>魔兽陪伴精灵数据中台 1.0.0</strong>，与桌面端可选统计配套。桌面升级为 <strong>2.26.0</strong>；正式服插件和桥接继续使用 <strong>2.25.0</strong>，无限服插件继续使用 <strong>1.21.0</strong>。本轮不向游戏传输码添加统计数据，下面的 2.25.0 职责精简继续保留。</p>
@@ -127,7 +127,7 @@ DATAHUB_COOKIE_SECURE=1</pre>
 }
 
 # 在桌面源码根目录构建，随后重新执行发行打包流程
-pnpm -F @proj-airi/stage-tamagotchi build</pre>
+pnpm -F @wow-companion/stage-tamagotchi build</pre>
 <p class="note"><strong>尚未配置域名也能使用精灵：</strong>服务器地址默认留空，不发任何统计网络请求。聊天、游戏连接和已有陪伴功能仍可正常使用。服务器就绪后再填地址即可；未开启期间的历史调用不会被倒推补算。</p>
 <p id="datahub-validation">本轮共 <strong>180项定向测试通过</strong>：服务端 Python 23项、管理页面真实 HTTP 浏览器1项、核心用量28项、共享聊天用量48项、原生持久化9项及真实客户端→HTTP→SQLite集成1项、客户端协议与界面50项、发行清单6项、启动脚本14项。真实集成覆盖重复记录、重启、丢失回执后重试和关闭统计。测试只使用临时数据库及合成凭据，未读取你的个人配置，也未调用付费模型。</p>
 <p>桌面与 i18n 类型检查、语言包构建、桌面完整构建及 Windows 发行打包通过。全仓 lint 退出0，0错误、670条既有警告。全仓类型检查仍被独立场景包缺少 <code>vue-tsc</code> 阻断；core-agent 类型检查仍有既有 Responses SDK 的4处类型不匹配，两者均不计为通过。<strong>本机没有 Docker，未实际构建或启动容器</strong>，只完成 Compose YAML 与部署配置静态检查，部署服务器上仍需执行构建及健康检查。</p>
@@ -153,16 +153,16 @@ pnpm -F @proj-airi/stage-tamagotchi build</pre>
 </ol><p class="notice">本次没有替你关闭正在运行的精灵或游戏，也没有发送真实聊天、语音或截图请求。升级耗时口径、金币统计口径和物品来源未确认标记均保留。</p>
 <p id="slim-validation">验证通过：正式服 Lua 246 项、无限服 Lua 253 项、桥接 317 项；装备 Node 94 项、任务 Node 60 项、档案与数据库 Node 66 项、工具按需初始化 Node 5 项；设置与工具等浏览器 151 项、任务浏览器 16 项、固定通知与记忆闲聊浏览器 26 项；启动器 14 项。桌面类型检查、语言包构建和桌面完整构建通过。全仓 lint 退出 0，0 错误、670 条既有警告。全仓类型检查仍被独立场景包缺少 vue-tsc 阻断，退出 127，不计为通过。自动化使用合成游戏数据和服务边界，未调用真实模型或代替客户端验收。</p>
 <p>最终发行目录338个文件、87项资源已逐项核对大小与SHA-256。压缩包339项通过全部CRC检查。本机正式服18个部署文件与源码哈希一致，更新前备份位于 <code>backups/WoWMapCompanion-20261104-180708-976</code>。程序包不包含个人资料目录；本次没有替你退出正在运行的程序。</p>
-<details id="slim-commands"><summary>主要验证命令与结果</summary><p>桌面命令工作目录为 <code>I:\GameTools\airi</code>。每次 pnpm 调用均设置 <code>pnpm_config_verify_deps_before_run=warn</code>，不执行依赖重装。</p>
-<div class="code">pnpm -F @proj-airi/stage-tamagotchi typecheck → 退出0
-pnpm -F @proj-airi/stage-tamagotchi build → 退出0
+<details id="slim-commands"><summary>主要验证命令与结果</summary><p>桌面命令工作目录为 <code>I:\GameTools\wow-companion</code>。每次 pnpm 调用均设置 <code>pnpm_config_verify_deps_before_run=warn</code>，不执行依赖重装。</p>
+<div class="code">pnpm -F @wow-companion/stage-tamagotchi typecheck → 退出0
+pnpm -F @wow-companion/stage-tamagotchi build → 退出0
 pnpm lint → 退出0，0错误、670条既有警告
 pnpm typecheck → 退出127，独立scenarios-stage-tamagotchi-browser缺少vue-tsc
-pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project browser src/renderer/stores/wow-companion-chatter.browser.test.ts → 26项通过
-pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/main/services/airi/wow-companion-client.test.ts src/main/services/airi/wow-companion-profiles.test.ts src/main/services/airi/wow-backup-repository.test.ts src/main/services/airi/wow-companion-item-storage.test.ts → 66项通过
+pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project browser src/renderer/stores/wow-companion-chatter.browser.test.ts → 26项通过
+pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/main/services/wow-companion/wow-companion-client.test.ts src/main/services/wow-companion/wow-companion-profiles.test.ts src/main/services/wow-companion/wow-backup-repository.test.ts src/main/services/wow-companion/wow-companion-item-storage.test.ts → 66项通过
 Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <p>其余插件、协议、装备、任务、界面及工具用例的结果见本节验证计数。完整日志保存在 <code>logs/slim-companion-20261104</code>、<code>logs/slim-tools-20261104</code> 及 <code>logs/slim-*.log</code>。界面截图使用390像素宽的浏览器合成数据，未控制用户正在运行的程序或游戏。</p></details>
-<p><a href="WoWCompanion-2.25.0-windows-x64-portable.zip">2.25.0便携包</a> · <a href="WoWCompanion-2.25.0-windows-x64-portable.zip.sha256">SHA-256</a> · <a href="../airi/docs/ai/adr/wow-companion-responsibilities.md">职责说明</a> · <a href="logs/slim-companion-20261104/portable-package-verification.json">发行包核验</a></p>
+<p><a href="WoWCompanion-2.25.0-windows-x64-portable.zip">2.25.0便携包</a> · <a href="WoWCompanion-2.25.0-windows-x64-portable.zip.sha256">SHA-256</a> · <a href="../wow-companion/docs/ai/adr/wow-companion-responsibilities.md">职责说明</a> · <a href="logs/slim-companion-20261104/portable-package-verification.json">发行包核验</a></p>
 </section>
 <section id="item-storage-sqlite-2-24"><div class="section-title"><small>UPDATE / 2.24.0 · 2026-11-04</small><h2>背包与银行物品，保存为可查询的本地档案</h2></div>
 <p>桌面、桥接及正式服插件升级为 <strong>2.24.0</strong>，无限服插件为 <strong>1.20.0</strong>。容器数据格式为 v2，原角色快照仍为 v3，<strong>64×64 像素传输码保持原尺寸</strong>。不需要单独启动桥接。</p>
@@ -182,11 +182,11 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <li>打开<strong>设置 → 魔兽世界正式服（或无限服）→ 背包与银行物品仓库 → 查看物品</strong>。选择角色与范围，按装备、专业物品或成品候选筛选。先确认采集日期和状态，再使用记录。</li>
 <li>无限服插件仍为独立文件夹，待客户端就绪后手动复制 <code>WoWForeverCompanion</code>。该服银行 API 与界面权限还需要真实客户端验收。</li>
 </ol><p class="done">先看背包记录，再打开银行核对一件装备、一组材料和一种食物或药水；关闭银行后确认旧记录保留日期。</p></article>
-<h3>数据位置与备份</h3><div class="code">%USERPROFILE%\.airi-wow-companion\wow-companion-items.sqlite</div>
+<h3>数据位置与备份</h3><div class="code">%USERPROFILE%\.wow-companion\wow-companion-items.sqlite</div>
 <p>如自行设置 <code>APP_USER_DATA_PATH</code>，跟随该目录。数据库使用 <code>containers</code>、<code>slots</code>、<code>bridge_cursors</code> 三张表及 WAL 事务；运行中请通过软件备份导出逻辑记录，不单独复制 SQLite 主文件。备份勾选历史数据时会包含物品仓库，恢复时验证后写回 SQLite。“删除所有数据”也会清空仓库；连接继续开启时，后续游戏观测可以再次写入。</p>
 <p class="caption" id="item-storage-validation">验证通过：正式服 Lua 243 项、无限服 Lua 250 项、桥接 314 项、真实 SQLite 23 项、客户端与资料备份 43 项、界面浏览器 140 项、启动器 14 项。Lua → 像素解码 → HTTP → SQLite 合成链路覆盖两服，每服 8 页、8 个物品格；包内 Electron 43.4.1 / Node 24.18.1 / SQLite 3.53.1 实际执行存储，独立 Python SQLite 读取再次核对分类。其中药水正确保留 classID=0 并标来源未确认。发行目录 338 个文件、87 项配套资源逐项核对大小与 SHA-256，通过实际 ASAR 的主进程导入和 12 语言仓库文案检查，未发现个人配置路径。桌面类型检查、语言包构建、桌面完整构建通过；12 语言各 46 个新增仓库键及占位符一致。全仓 lint 退出 0，0 错误、670 条既有警告；全仓类型检查仍受独立场景包缺少 vue-tsc 阻断（退出 127），不计为通过。真实客户端银行、无限服 API 与游戏画面仍需手动验收；本轮未发送聊天、截图或付费模型请求。</p>
 <p class="caption">最终压缩包已完成全部文件 CRC 检查及清单哈希核对，校验和见随包 SHA-256 文件。本机正式服 18 个部署文件与源码逐项哈希一致；更新前备份保存在 <code>backups/WoWMapCompanion-20261104-122420-787</code>。</p>
-<p><a href="WoWCompanion-2.24.0-windows-x64-portable.zip">下载 2.24.0 Windows x64 便携包</a> · <a href="WoWCompanion-2.24.0-windows-x64-portable.zip.sha256">SHA-256</a> · <a href="../airi/docs/ai/adr/wow-item-storage.md">实现与数据边界</a> · <a href="logs/item-storage-sqlite-20261104/pipeline-sqlite-node.json">跨语言存储核验</a> · <a href="logs/item-storage-sqlite-20261104/portable-package-verification.json">发行包核验</a></p>
+<p><a href="WoWCompanion-2.24.0-windows-x64-portable.zip">下载 2.24.0 Windows x64 便携包</a> · <a href="WoWCompanion-2.24.0-windows-x64-portable.zip.sha256">SHA-256</a> · <a href="../wow-companion/docs/ai/adr/wow-item-storage.md">实现与数据边界</a> · <a href="logs/item-storage-sqlite-20261104/pipeline-sqlite-node.json">跨语言存储核验</a> · <a href="logs/item-storage-sqlite-20261104/portable-package-verification.json">发行包核验</a></p>
 </section>
 <section id="startup-repair-2-23-2"><div class="section-title"><small>FIX / 2.23.2 · 2026-11-04</small><h2>修复双击启动后没有窗口</h2></div>
 <p>2.23.1 发行包在加载主进程时，引用了一个尚未编译的工作区 TypeScript 模块。Electron 拒绝从 <code>node_modules</code> 直接执行该源码，产生 <code>ERR_UNSUPPORTED_NODE_MODULES_TYPE_STRIPPING</code>。此前启动器又把主程序设为隐藏窗口，使原生错误框也不可见，于是出现“有进程、没有界面、日志为空”。</p>
@@ -210,15 +210,15 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <h3 id="memory-limits-validation">2.23.1 最终验证与交付</h3>
 <p>本轮 <strong>326 项定向测试通过</strong>：上下文与通知控制器 Node 81 项，主进程仓库、资料与备份 53 项，聊天记忆工具 34 项，设置与通知浏览器 148 项，记忆管理 UI 浏览器 10 项。浏览器测试包括真实用户输入 → 本轮相关记忆裁剪 → 通知申请 → 聊天空闲后显示，以及申请拒绝、战斗延期、切角色、语音与文字回退、晚返回取消。模型、IPC 和音频设备边界使用模拟，不读取你的个人配置，不调用付费模型，也未替你操作游戏。</p>
 <div class="table-wrap"><table><thead><tr><th>执行的检查</th><th>结果</th></tr></thead><tbody>
-<tr><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node …</code> / <code>--project browser …</code></td><td>上述 326 项通过；完整文件与命令记录在本轮测试日志。</td></tr>
-<tr><td><code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code></td><td>最终源码类型检查通过。</td></tr>
-<tr><td><code>pnpm -F @proj-airi/i18n typecheck</code> / <code>build</code>；桌面 <code>pnpm run build</code></td><td>均通过；12 种语言的新增记忆键与占位符一致。</td></tr>
+<tr><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node …</code> / <code>--project browser …</code></td><td>上述 326 项通过；完整文件与命令记录在本轮测试日志。</td></tr>
+<tr><td><code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code></td><td>最终源码类型检查通过。</td></tr>
+<tr><td><code>pnpm -F @wow-companion/i18n typecheck</code> / <code>build</code>；桌面 <code>pnpm run build</code></td><td>均通过；12 种语言的新增记忆键与占位符一致。</td></tr>
 <tr><td><code>pnpm lint</code></td><td>退出 0；0 错误、670 条既有警告。</td></tr>
 <tr><td><code>pnpm typecheck</code></td><td>全仓仍因独立场景包缺少 <code>vue-tsc</code> 等环境依赖退出 127，不计通过。</td></tr>
 <tr><td>全量 i18n 测试</td><td>64 项通过、20 项失败，涉及其他既有插件推荐翻译缺项；未计为全量通过。本次 memory 文本已单独通过 12 语言检查。</td></tr>
 <tr><td><code>tests/test-launcher.ps1</code>；<code>electron-builder --dir --win --x64 --publish never</code></td><td>启动器 13 项隔离模拟通过；Windows x64 发行组装退出 0。</td></tr>
 </tbody></table></div>
-<p>新发行目录为 <code>I:\GameTools\airi\apps\stage-tamagotchi\dist-portable-2.23.1\win-unpacked</code>。<a href="WoWCompanion-2.23.1-windows-x64-portable.zip">2.23.1 便携包</a>（约 733 MiB）；<a href="WoWCompanion-2.23.1-windows-x64-portable.zip.sha256">SHA-256 校验文件</a>；<a href="logs/memory-limits/portable-archive-verification.json">ZIP 校验记录</a>；<a href="logs/memory-limits/portable-package-verification.json">包内容与 ASAR 校验记录</a>。338 项发行库存与 87 项配套资源哈希全通过，ZIP 的 339 个文件 CRC 全通过。ASAR 内主程序与最终构建逐字节一致，新通知模块、记忆页面和 12 语言提示文案均已入包。包内不包含你的私人配置与服务密钥。真实游戏和所选语音服务的声音表现，请按上文步骤自行验收。</p>
+<p>新发行目录为 <code>I:\GameTools\wow-companion\apps\stage-tamagotchi\dist-portable-2.23.1\win-unpacked</code>。<a href="WoWCompanion-2.23.1-windows-x64-portable.zip">2.23.1 便携包</a>（约 733 MiB）；<a href="WoWCompanion-2.23.1-windows-x64-portable.zip.sha256">SHA-256 校验文件</a>；<a href="logs/memory-limits/portable-archive-verification.json">ZIP 校验记录</a>；<a href="logs/memory-limits/portable-package-verification.json">包内容与 ASAR 校验记录</a>。338 项发行库存与 87 项配套资源哈希全通过，ZIP 的 339 个文件 CRC 全通过。ASAR 内主程序与最终构建逐字节一致，新通知模块、记忆页面和 12 语言提示文案均已入包。包内不包含你的私人配置与服务密钥。真实游戏和所选语音服务的声音表现，请按上文步骤自行验收。</p>
 </section>
 <section id="memory-chatter-2-23"><div class="section-title"><small>UPDATE / 2.23.0 · 2026-11-02</small><h2>基于共同经历的闲聊、记忆与关系成长</h2></div>
 <p>本节说明本次 2.23.0 的最新行为；下方带旧版本号的验证记录保留作历史参考。正式服插件与桥接为 <strong>2.23.0</strong>，无限服插件独立为 <strong>1.19.0</strong>，传输协议仍为 v3。桌面上游包版本号与产品发行版本分别维护。</p>
@@ -245,14 +245,14 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 </tbody></table></div>
 <p>当前成长参数：亲历一次升级 <strong>+10</strong>，首次共同到访地图 <strong>+5</strong>，每位精灵每天最多 <strong>30</strong> 点。重复事件去重，离线不扣分；发消息数量和模型调用次数不加分。关系只改变熟悉程度，不降低事实准确性，不解锁未经确认的游戏操作。冒险日记按本地记录整理，不额外调用模型。</p>
 <h3>本次更新后，你需要做什么</h3>
-<ol><li>先从系统托盘正常退出旧程序。保留个人资料目录 <code>%USERPROFILE%\.airi-wow-companion</code>；自行设置 <code>APP_USER_DATA_PATH</code> 时继续使用原路径，不用重新填密钥。</li><li>本机 <code>WOWAddons/Start-WoWCompanion.cmd</code> 现在直接调用同目录 PS1，默认使用 <code>I:\GameTools\airi</code>。非开发模式优先启动此目录中已构建的 <code>apps/stage-tamagotchi/dist-portable-2.23.0/win-unpacked/wow-companion.exe</code>，不再跳转落后的源码仓库。启动日志在 <code>WOWAddons/logs/launcher.log</code>，进程输出在同目录的 <code>companion-*.log</code>。</li><li>通过对应游戏版本使用向导的“安装／更新配套插件”，或将本次完整 <code>WoWMapCompanion</code>／<code>WoWForeverCompanion</code> 文件夹复制到目标客户端 <code>Interface/AddOns</code>，更新前自行保留旧文件。不要删除 SavedVariables。</li><li>完整退出并重新启动游戏，登录角色一次，让插件建立本次真实游戏登录标识。首次在已登录角色中更新后只用 <code>/reload</code>，可能尚无可靠登录标识；请实际退回并重新登录角色。后续同次登录的 /reload 会保留计数。</li><li>启动新版精灵，在对应正式服／无限服页面确认真实角色在线，开启陪伴，再到“闲聊设置”检查 5 分钟、5 次与静音配置。桥接由桌面自动管理；源码调试仍可用 <code>-Dev</code> 或 <code>-BridgeOnly -Game forever</code>。</li><li>正常游玩，累计足够脱战并等待稳定 10 秒。打开“记忆与关系”核对新记录、收藏和关系数值。不要用演示数据证明真实游戏链路已完成验收。</li></ol>
+<ol><li>先从系统托盘正常退出旧程序。保留个人资料目录 <code>%USERPROFILE%\.wow-companion</code>；自行设置 <code>APP_USER_DATA_PATH</code> 时继续使用原路径，不用重新填密钥。</li><li>本机 <code>WOWAddons/Start-WoWCompanion.cmd</code> 现在直接调用同目录 PS1，默认使用 <code>I:\GameTools\wow-companion</code>。非开发模式优先启动此目录中已构建的 <code>apps/stage-tamagotchi/dist-portable-2.23.0/win-unpacked/wow-companion.exe</code>，不再跳转落后的源码仓库。启动日志在 <code>WOWAddons/logs/launcher.log</code>，进程输出在同目录的 <code>companion-*.log</code>。</li><li>通过对应游戏版本使用向导的“安装／更新配套插件”，或将本次完整 <code>WoWMapCompanion</code>／<code>WoWForeverCompanion</code> 文件夹复制到目标客户端 <code>Interface/AddOns</code>，更新前自行保留旧文件。不要删除 SavedVariables。</li><li>完整退出并重新启动游戏，登录角色一次，让插件建立本次真实游戏登录标识。首次在已登录角色中更新后只用 <code>/reload</code>，可能尚无可靠登录标识；请实际退回并重新登录角色。后续同次登录的 /reload 会保留计数。</li><li>启动新版精灵，在对应正式服／无限服页面确认真实角色在线，开启陪伴，再到“闲聊设置”检查 5 分钟、5 次与静音配置。桥接由桌面自动管理；源码调试仍可用 <code>-Dev</code> 或 <code>-BridgeOnly -Game forever</code>。</li><li>正常游玩，累计足够脱战并等待稳定 10 秒。打开“记忆与关系”核对新记录、收藏和关系数值。不要用演示数据证明真实游戏链路已完成验收。</li></ol>
 <h3>费用与已完成的验证</h3>
 <p>计时、脱战计数、话题筛选、保存记忆、羁绊计算和日记都在本地执行，不调用模型。只有选出有效话题才请求聊天模型；配置了语音时再请求 TTS 并显示字幕气泡，未配置语音则显示文字气泡。截图闲聊会另外使用视觉与聊天模型；各模型和语音服务按其价格消耗额度。</p>
 <p id="memory-chatter-validation">本轮真实 Pinia／Vue／浏览器存储／语音所有权的集成测试 <strong>13 项通过</strong>，覆盖时间与次数同时达标、跨战斗计时、漏采短战斗的稳定期、晚回复取消、无话题零请求、不重复提问、语音与无语音文字回退、主动消息不变成用户偏好授权。独立 life 帧与旧登录兼容的桥接测试 31 项通过（含两服各 18 组中文资料的真实 Lua 像素跨语言传输）；正式服完整 Lua 234 项、无限服完整 Lua 241 项通过。桌面工作区类型检查与该测试文件 ESLint 通过。模型、系统 IPC 和音频设备边界使用模拟，不读取个人配置，不调用真实付费模型，也未替你重启游戏或运行中的软件。发行包的最终生产构建、哈希与实机验收结果以本次交付记录为准。</p>
 <h3>2.23.0 最终交付记录</h3>
 <p>最终针对性回归共 <strong>270 项通过</strong>：记忆、话题与计时 Node 测试 155 项，记忆与闲聊浏览器测试 90 项，共享用户输入与记忆工具测试 25 项；其中已包含前述 13 项闲聊集成，不重复累计。先前旧设置页面 128 项回归、主进程资料与备份 28 项亦通过。桌面工作区类型检查、语言包与桌面生产构建、Windows x64 发行组装均通过；全仓 lint 退出 0，0 错误、670 条既有警告。全仓类型检查仍受独立场景包缺少 <code>vue-tsc</code> 等既有环境依赖阻断，退出 127，未计为通过。</p>
 <p>本机正式服插件已安装至 <code>I:\Game\World of Warcraft\_retail_\Interface\AddOns\WoWMapCompanion</code>，18 个文件与当前源码哈希一致。更新前备份位于 <code>WOWAddons/backups/WoWMapCompanion-20261102-232208-610</code>。你仍需从托盘退出旧精灵、用原 <code>Start-WoWCompanion.cmd</code> 启动新版本，并完整重启游戏、登录角色一次。无限服插件保留在项目中，日后按实际客户端目录手动安装。</p>
-<p>发行目录：<code>I:\GameTools\airi\apps\stage-tamagotchi\dist-portable-2.23.0\win-unpacked</code>。<a href="WoWCompanion-2.23.0-windows-x64-portable.zip">下载 2.23.0 便携包</a>（约 733 MiB）；<a href="WoWCompanion-2.23.0-windows-x64-portable.zip.sha256">SHA-256 校验文件</a>。338 项发行库存哈希、87 项配套资源哈希与 ZIP 内 339 个文件的 CRC 均通过；<a href="logs/chatter-redesign/portable-archive-verification.json">查看归档校验记录</a>。发布包不包含你的私人模型服务凭据或用户资料。自动化边界与实际游戏、模型及音频设备的验收区别仍按上文说明。</p>
+<p>发行目录：<code>I:\GameTools\wow-companion\apps\stage-tamagotchi\dist-portable-2.23.0\win-unpacked</code>。<a href="WoWCompanion-2.23.0-windows-x64-portable.zip">下载 2.23.0 便携包</a>（约 733 MiB）；<a href="WoWCompanion-2.23.0-windows-x64-portable.zip.sha256">SHA-256 校验文件</a>。338 项发行库存哈希、87 项配套资源哈希与 ZIP 内 339 个文件的 CRC 均通过；<a href="logs/chatter-redesign/portable-archive-verification.json">查看归档校验记录</a>。发布包不包含你的私人模型服务凭据或用户资料。自动化边界与实际游戏、模型及音频设备的验收区别仍按上文说明。</p>
 </section>
 <section id="natural-screen-shot"><div class="section-title"><small>UPDATE / 2.20.0</small><h2>说“看看这个”“看看我的装备”，把游戏截图传入本轮对话</h2></div>
 <p>在聊天中键入，或通过语音说出<strong>“看看这个……”</strong>、<strong>“看看我的……”</strong>、<strong>“帮我看看我的装备怎么样”</strong>、<strong>“看一下这个”</strong>等当前观察请求，自动触发一次新的游戏截图。不再要求每次明确说“游戏画面”或使用 /look。地形和任务问题仍按相应观察任务处理。</p>
@@ -274,13 +274,13 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <li>移动镜头或换页面后再次提出观察请求，会截取新图；无需更新游戏插件或重载游戏。本功能沿用现有声音及字幕设置。</li>
 </ol></article>
 <p class="caption" id="natural-screen-shot-checks">最终验证：桌面截图策略、控制器与运行时 207 项 Node 测试；共享请求上下文、图片投影与聊天契约 88 项 Node 测试；设置页浏览器 4 项；多语言 84 项，合计 383 项通过。167 项意图识别检查已包含在 207 项内，不重复累加。桌面、共享界面与语言包类型检查通过，语言包和桌面构建通过。全仓 ESLint 退出 0，0 错误、670 条既有警告。全仓类型检查仍因独立场景包缺少 vue-tsc 退出 127，并报告既有 MediaPipe 依赖缺失，不计为通过。</p>
-<details><summary>2.20.0 验证命令与日志</summary><p>工作目录 <code>I:\GameTools\airi</code>，根验证日志位于 <code>WOWAddons/logs/natural-screen-shot-2.20.0/</code>。共享与设置测试日志为 <code>logs/look-context-tests.log</code>、<code>logs/look-settings-browser.log</code>、<code>logs/look-settings-i18n.log</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
-<tr><td>截图与读取</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-screen-assist-policy.test.ts src/renderer/stores/wow-screen-assist-controller.test.ts src/main/services/airi/wow-screen-assist-runtime.test.ts src/renderer/stores/wow-scenery-controller.test.ts</code></td><td>4 文件，207 项通过</td></tr>
-<tr><td>共享聊天</td><td><code>pnpm -F @proj-airi/stage-ui exec vitest run --project node src/stores/chat/request-context.test.ts src/stores/chat/image-projection.test.ts src/stores/chat.contract.test.ts</code></td><td>3 文件，88 项通过</td></tr>
-<tr><td>截图设置页</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-screen-assist.browser.test.ts</code></td><td>1 文件，4 项通过</td></tr>
-<tr><td>语言包</td><td><code>pnpm -F @proj-airi/i18n test:run</code>、<code>pnpm -F @proj-airi/i18n typecheck</code>、<code>pnpm -F @proj-airi/i18n build</code></td><td>84 项通过，类型与构建退出 0</td></tr>
-<tr><td>共享界面类型</td><td><code>pnpm -F @proj-airi/stage-ui typecheck</code></td><td>退出 0</td></tr>
-<tr><td>桌面类型与构建</td><td><code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code>、<code>pnpm -F @proj-airi/stage-tamagotchi build</code></td><td>退出 0，已生成本机启动入口使用的 out/</td></tr>
+<details><summary>2.20.0 验证命令与日志</summary><p>工作目录 <code>I:\GameTools\wow-companion</code>，根验证日志位于 <code>WOWAddons/logs/natural-screen-shot-2.20.0/</code>。共享与设置测试日志为 <code>logs/look-context-tests.log</code>、<code>logs/look-settings-browser.log</code>、<code>logs/look-settings-i18n.log</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
+<tr><td>截图与读取</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-screen-assist-policy.test.ts src/renderer/stores/wow-screen-assist-controller.test.ts src/main/services/wow-companion/wow-screen-assist-runtime.test.ts src/renderer/stores/wow-scenery-controller.test.ts</code></td><td>4 文件，207 项通过</td></tr>
+<tr><td>共享聊天</td><td><code>pnpm -F @wow-companion/stage-ui exec vitest run --project node src/stores/chat/request-context.test.ts src/stores/chat/image-projection.test.ts src/stores/chat.contract.test.ts</code></td><td>3 文件，88 项通过</td></tr>
+<tr><td>截图设置页</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-screen-assist.browser.test.ts</code></td><td>1 文件，4 项通过</td></tr>
+<tr><td>语言包</td><td><code>pnpm -F @wow-companion/i18n test:run</code>、<code>pnpm -F @wow-companion/i18n typecheck</code>、<code>pnpm -F @wow-companion/i18n build</code></td><td>84 项通过，类型与构建退出 0</td></tr>
+<tr><td>共享界面类型</td><td><code>pnpm -F @wow-companion/stage-ui typecheck</code></td><td>退出 0</td></tr>
+<tr><td>桌面类型与构建</td><td><code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code>、<code>pnpm -F @wow-companion/stage-tamagotchi build</code></td><td>退出 0，已生成本机启动入口使用的 out/</td></tr>
 <tr><td>全仓</td><td><code>pnpm lint</code>；<code>pnpm typecheck</code></td><td>lint 退出 0；全仓类型检查受既有依赖问题阻断，退出 127</td></tr>
 </tbody></table></div><p>验证覆盖原生图片聊天收到当前 user image、纯文本复用视觉描述而不重复请求、语音转写后触发、手动附件优先、取消与移除观察者、并发会话隔离，以及历史/下一轮/重试不携带旧图。</p></details>
 <p class="caption">自动化测试使用模拟截图与模型边界，未调用你的真实视觉、聊天或语音服务。真实画面识别准确性及语音效果由你按上述步骤验收。<a href="WoWCompanion-2.20.0-source.zip">完整源码 2.20.0</a>。</p></section>
@@ -304,17 +304,17 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <li>从当前地图走到另一地图，非战斗状态停留 3 秒以上，等待模型响应。再进入副本或战场核对；同一副本楼层变更不会再讲一遍。</li>
 <li>分别测试静音、进入战斗、连续切图、关闭逸闻开关，确认停止旧播报且普通闲聊和截图闲聊仍由各自设置控制。</li>
 </ol></article><p class="caption" id="location-chatter-checks">最终验证：正式服 Lua 176 项、无限服 Lua 175 项、Python 桥接 192 项、桌面协议与客户端 Node 42 项通过；桌面策略与逸闻 Node 151 项、浏览器 143 项、多语言 84 项通过。38 项新位置策略与 7 项资料查找包含在 151 项内，设置与存储检查包含在 143 项内，不重复累加。桌面类型检查、语言包类型与构建、桌面构建通过。全仓 ESLint 退出 0，0 错误、670 条既有警告。全仓类型检查仍因 scenarios-stage-tamagotchi-browser 缺少 vue-tsc 退出 127，不计为通过。</p>
-<details><summary>2.19.0 验证命令</summary><p>桌面工作目录为 <code>I:\GameTools\airi</code>。主要日志：<code>WOWAddons/logs/location-chatter-2.19.0/</code>、<code>logs/arrival-telemetry-*.log</code>、<code>logs/location-i18n-tests.log</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
+<details><summary>2.19.0 验证命令</summary><p>桌面工作目录为 <code>I:\GameTools\wow-companion</code>。主要日志：<code>WOWAddons/logs/location-chatter-2.19.0/</code>、<code>logs/arrival-telemetry-*.log</code>、<code>logs/location-i18n-tests.log</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
 <tr><td>正式服 / 无限服 Lua</td><td><code>python -m unittest discover -s WoWMapCompanion/tests -v</code>；<code>python -m unittest discover -s WoWForeverCompanion/tests -v</code>（使用已有 Lua 测试依赖）</td><td>176 / 175 项通过</td></tr>
 <tr><td>桥接</td><td><code>python -m unittest discover -s WoWCompanionBridge -v</code></td><td>192 项通过</td></tr>
-<tr><td>桌面协议</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/shared/wow-companion-instance.test.ts src/main/services/airi/wow-companion-client.test.ts</code></td><td>42 项通过</td></tr>
-<tr><td>桌面策略与资料</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-location-policy.test.ts src/renderer/stores/wow-companion-location-lore.test.ts src/renderer/stores/wow-companion-idle.test.ts src/renderer/stores/wow-companion-policy.test.ts src/renderer/stores/wow-scenery-controller.test.ts</code></td><td>151 项通过</td></tr>
-<tr><td>桌面浏览器</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-companion.browser.test.ts src/renderer/pages/settings/wow-chatter.browser.test.ts src/renderer/stores/wow-chatter-settings.browser.test.ts</code></td><td>143 项通过</td></tr>
-<tr><td>语言包</td><td><code>pnpm -F @proj-airi/i18n test:run</code>、<code>pnpm -F @proj-airi/i18n typecheck</code>、<code>pnpm -F @proj-airi/i18n build</code></td><td>84 项通过；类型与构建退出 0</td></tr>
-<tr><td>桌面</td><td><code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code>、<code>pnpm -F @proj-airi/stage-tamagotchi build</code></td><td>退出 0，已生成启动入口使用的 out/</td></tr>
+<tr><td>桌面协议</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/shared/wow-companion-instance.test.ts src/main/services/wow-companion/wow-companion-client.test.ts</code></td><td>42 项通过</td></tr>
+<tr><td>桌面策略与资料</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-location-policy.test.ts src/renderer/stores/wow-companion-location-lore.test.ts src/renderer/stores/wow-companion-idle.test.ts src/renderer/stores/wow-companion-policy.test.ts src/renderer/stores/wow-scenery-controller.test.ts</code></td><td>151 项通过</td></tr>
+<tr><td>桌面浏览器</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-companion.browser.test.ts src/renderer/pages/settings/wow-chatter.browser.test.ts src/renderer/stores/wow-chatter-settings.browser.test.ts</code></td><td>143 项通过</td></tr>
+<tr><td>语言包</td><td><code>pnpm -F @wow-companion/i18n test:run</code>、<code>pnpm -F @wow-companion/i18n typecheck</code>、<code>pnpm -F @wow-companion/i18n build</code></td><td>84 项通过；类型与构建退出 0</td></tr>
+<tr><td>桌面</td><td><code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code>、<code>pnpm -F @wow-companion/stage-tamagotchi build</code></td><td>退出 0，已生成启动入口使用的 out/</td></tr>
 <tr><td>全仓</td><td><code>pnpm lint</code>；<code>pnpm typecheck</code></td><td>lint 退出 0；全仓类型检查因既有依赖问题退出 127</td></tr>
 </tbody></table></div></details>
-<p class="caption">24 个本地地点的英文事实与官方来源供模型按当前语言转述，不直接向用户播报英文资料。<a href="../airi/docs/ai/adr/wow-companion-location-lore.md">资料清单、来源与地图匹配说明</a>。简繁中文、英、西、法、意、葡、日、韩、俄、泰、越 12 种界面语言均覆盖新开关与提示。</p>
+<p class="caption">24 个本地地点的英文事实与官方来源供模型按当前语言转述，不直接向用户播报英文资料。<a href="../wow-companion/docs/ai/adr/wow-companion-location-lore.md">资料清单、来源与地图匹配说明</a>。简繁中文、英、西、法、意、葡、日、韩、俄、泰、越 12 种界面语言均覆盖新开关与提示。</p>
 <p class="caption">正式服 12 个部署文件已与源码逐项 SHA256 核对。更新前备份：<code>backups/WoWMapCompanion-20261029-115644-059/</code>。插件包 CRC 与内容哈希通过；保留现有日历、宏导入等模块。本次未控制游戏、重启桌面或调用真实模型。</p>
 <p class="caption">真实游戏切图、模型生成与语音效果仍需上述手动验收。自动化仅模拟外部模型与音频边界，不发送你的密钥、聊天或游戏画面。<a href="WoWCompanion-2.19.0-source.zip">完整源码 2.19.0</a>。</p></section>
 <section id="scenery-chatter"><div class="section-title"><small>UPDATE / 2.17.0</small><h2>普通闲聊与截图风景闲聊，分别设置</h2></div>
@@ -335,13 +335,13 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <li>核对语音和字幕是否贴合当前所见风景。进入战斗检查停止；将截图开关关闭后，普通闲聊应仍按自己的设置运行。首次可用 1 分钟测试，测试后按自己的模型额度调整。</li>
 </ol></article>
 <p class="caption" id="scenery-chatter-checks">本轮验证：桌面 Node 157 项、浏览器 126 项、多语言 84 项全部通过；包含独立定时、持久化与跨窗口同步、滑条颜色及条件提示、单次截图链路、战斗/静音/切换上下文取消、装备和用户输入优先。语言包与桌面构建通过。全仓 ESLint 为 0 错误、670 条既有警告；全仓类型检查仍因独立场景包缺少 vue-tsc 退出 127，未计为通过。</p>
-<details><summary>2.17.0 验证命令与边界</summary><p>工作目录：<code>I:\GameTools\airi</code>。完整日志位于 <code>WOWAddons/logs/scenery-chatter-2.17.0/</code>，多语言测试日志为 <code>WOWAddons/logs/chatter-i18n-tests.log</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
-<tr><td>桌面调度、取消与读屏控制</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-idle.test.ts src/renderer/stores/wow-scenery-controller.test.ts src/renderer/stores/wow-screen-assist-controller.test.ts src/renderer/stores/wow-screen-assist-policy.test.ts src/main/services/airi/wow-screen-assist-runtime.test.ts</code></td><td>5 文件，157 项通过</td></tr>
-<tr><td>设置与运行时浏览器集成</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-companion.browser.test.ts src/renderer/pages/settings/wow-chatter.browser.test.ts src/renderer/stores/wow-chatter-settings.browser.test.ts</code></td><td>3 文件，126 项通过</td></tr>
-<tr><td>多语言</td><td><code>pnpm -F @proj-airi/i18n test:run</code></td><td>4 文件，84 项通过</td></tr>
-<tr><td>语言包构建</td><td><code>pnpm -F @proj-airi/i18n build</code></td><td>通过</td></tr>
-<tr><td>桌面类型</td><td><code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code></td><td id="scenery-final-typecheck">通过，退出 0</td></tr>
-<tr><td>桌面构建</td><td><code>pnpm -F @proj-airi/stage-tamagotchi build</code></td><td>通过，已生成本机启动入口使用的 out 目录</td></tr>
+<details><summary>2.17.0 验证命令与边界</summary><p>工作目录：<code>I:\GameTools\wow-companion</code>。完整日志位于 <code>WOWAddons/logs/scenery-chatter-2.17.0/</code>，多语言测试日志为 <code>WOWAddons/logs/chatter-i18n-tests.log</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
+<tr><td>桌面调度、取消与读屏控制</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-idle.test.ts src/renderer/stores/wow-scenery-controller.test.ts src/renderer/stores/wow-screen-assist-controller.test.ts src/renderer/stores/wow-screen-assist-policy.test.ts src/main/services/wow-companion/wow-screen-assist-runtime.test.ts</code></td><td>5 文件，157 项通过</td></tr>
+<tr><td>设置与运行时浏览器集成</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-companion.browser.test.ts src/renderer/pages/settings/wow-chatter.browser.test.ts src/renderer/stores/wow-chatter-settings.browser.test.ts</code></td><td>3 文件，126 项通过</td></tr>
+<tr><td>多语言</td><td><code>pnpm -F @wow-companion/i18n test:run</code></td><td>4 文件，84 项通过</td></tr>
+<tr><td>语言包构建</td><td><code>pnpm -F @wow-companion/i18n build</code></td><td>通过</td></tr>
+<tr><td>桌面类型</td><td><code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code></td><td id="scenery-final-typecheck">通过，退出 0</td></tr>
+<tr><td>桌面构建</td><td><code>pnpm -F @wow-companion/stage-tamagotchi build</code></td><td>通过，已生成本机启动入口使用的 out 目录</td></tr>
 <tr><td>全仓检查</td><td><code>pnpm lint</code></td><td>退出 0，0 错误、670 条既有警告</td></tr>
 <tr><td>全仓类型</td><td><code>pnpm typecheck</code></td><td>未通过：scenarios-stage-tamagotchi-browser 缺少 vue-tsc，退出 127</td></tr>
 </tbody></table></div><p>浏览器覆盖浅色/深色和 375 像素窄窗口。截图、视觉分析与聊天模型在自动化测试边界使用模拟响应；未发送你的模型请求、未启用本机截图闲聊设置。</p></details>
@@ -365,7 +365,7 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <p>副本、传送中或接口受限时可能无法获取地图位置。此时显示“未知”，不会借用上一次地图的坐标。若一直未知，请先确认角色在线、传输码可读取、插件已重载，并确认本机桥接为 2.12.0 或更高版本。独立启动的旧桥接也需要退出后重新启动。</p>
 <p class="caption">本次按 Lua 模拟客户端、真实编码帧、桥接解码、桌面校验和界面测试验收；真实客户端移动对照需在进入魔兽世界后完成。接口依据：<a href="https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_APIDocumentationGenerated/MapDocumentation.lua">Blizzard 生成的地图 API 定义</a>。</p>
 <p class="caption" id="player-position-checks">正式服 Lua 165 项、无限服 Lua 164 项、Python 桥接 157 项通过；桌面坐标与现有设置浏览器测试 81 项、多语言测试 84 项通过。语言包和桌面构建、桌面与共享界面类型检查通过；全仓 ESLint 为 0 错误、670 条既有警告。全仓 pnpm typecheck 因独立场景测试包缺少 vue-tsc 退出，未计为通过。已重启桌面端，实际 /health 返回桥接 2.12.0；尚未在真实游戏内重载并走动对照坐标。</p>
-<details><summary>2.16.0 桌面验证命令</summary><p>工作目录：<code>I:\GameTools\airi</code>。日志见 <code>WOWAddons/logs/coordinates/</code> 与 <code>WOWAddons/logs/coordinates-2.16.0/</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody><tr><td>桌面 Node</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-policy.test.ts src/main/services/airi/wow-companion-client.test.ts src/main/services/airi/wow-companion-profiles.test.ts</code></td><td>66 项通过</td></tr><tr><td>闲聊与策略</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-idle.test.ts src/renderer/stores/wow-companion-policy.test.ts</code></td><td>77 项通过，与上一组有重复覆盖，不累加</td></tr><tr><td>桌面界面</td><td><code>pnpm -F @proj-airi/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-companion.browser.test.ts</code></td><td>81 项通过</td></tr><tr><td>多语言</td><td><code>pnpm -F @proj-airi/i18n test:run</code></td><td>84 项通过</td></tr><tr><td>语言包构建</td><td><code>pnpm -F @proj-airi/i18n build</code></td><td>通过</td></tr><tr><td>桌面构建及类型检查</td><td><code>pnpm -F @proj-airi/stage-tamagotchi build</code></td><td>通过，包含桌面 typecheck</td></tr><tr><td>共享界面类型</td><td><code>pnpm -F @proj-airi/stage-ui typecheck</code></td><td>通过</td></tr><tr><td>全仓检查</td><td><code>pnpm lint</code></td><td>0 错误、670 条既有警告</td></tr><tr><td>全仓类型</td><td><code>pnpm typecheck</code></td><td>未通过：scenarios-stage-tamagotchi-browser 缺少 vue-tsc</td></tr></tbody></table></div></details>
+<details><summary>2.16.0 桌面验证命令</summary><p>工作目录：<code>I:\GameTools\wow-companion</code>。日志见 <code>WOWAddons/logs/coordinates/</code> 与 <code>WOWAddons/logs/coordinates-2.16.0/</code>。</p><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody><tr><td>桌面 Node</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-policy.test.ts src/main/services/wow-companion/wow-companion-client.test.ts src/main/services/wow-companion/wow-companion-profiles.test.ts</code></td><td>66 项通过</td></tr><tr><td>闲聊与策略</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project node src/renderer/stores/wow-companion-idle.test.ts src/renderer/stores/wow-companion-policy.test.ts</code></td><td>77 项通过，与上一组有重复覆盖，不累加</td></tr><tr><td>桌面界面</td><td><code>pnpm -F @wow-companion/stage-tamagotchi exec vitest run --project browser src/renderer/pages/settings/wow-companion.browser.test.ts</code></td><td>81 项通过</td></tr><tr><td>多语言</td><td><code>pnpm -F @wow-companion/i18n test:run</code></td><td>84 项通过</td></tr><tr><td>语言包构建</td><td><code>pnpm -F @wow-companion/i18n build</code></td><td>通过</td></tr><tr><td>桌面构建及类型检查</td><td><code>pnpm -F @wow-companion/stage-tamagotchi build</code></td><td>通过，包含桌面 typecheck</td></tr><tr><td>共享界面类型</td><td><code>pnpm -F @wow-companion/stage-ui typecheck</code></td><td>通过</td></tr><tr><td>全仓检查</td><td><code>pnpm lint</code></td><td>0 错误、670 条既有警告</td></tr><tr><td>全仓类型</td><td><code>pnpm typecheck</code></td><td>未通过：scenarios-stage-tamagotchi-browser 缺少 vue-tsc</td></tr></tbody></table></div></details>
 <p class="caption">交付：<a href="WoWMapCompanion-2.12.0.zip">正式服插件 2.12.0</a> · <a href="WoWForeverCompanion-1.9.0.zip">无限服插件 1.9.0</a> · <a href="WoWCompanion-2.17.0-source.zip">二开源码 2.17.0</a>。包含已拉取的 <code>61da31e</code> 新功能及本机国际化更新。</p></section>
 <section id="internationalization"><div class="section-title"><small>UPDATE / 2.15.0</small><h2>国际化：界面、语音文本与游戏提示</h2></div>
 <p>在桌面端打开 <strong>设置 → 系统 → 通用 → 语言</strong> 选择界面语言。支持简体中文、繁体中文、英语、西班牙语、法语、意大利语、葡萄牙语、日语、韩语、俄语、泰语、越南语。窗口、托盘、插件中心、正式服和无限服角色页、装备比较与换装询问、主动闲聊和状态提示均使用语言包。</p>
@@ -389,7 +389,7 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <article class="card"><span class="label">SETTINGS</span><h3>三个版本独立配置</h3><ul><li>每个大版本分别选择游戏客户端目录和 CurseForge 游戏分支。</li><li>支持手动输入目录，也可点“浏览”选择文件夹。</li><li>密钥由系统加密后保存在本机，界面只显示是否已配置。</li><li>不会将正式服、怀旧服文件作为无限服兼容文件安装。</li></ul></article></div>
 <article class="task"><span class="task-label">需要你完成</span><h3>申请并填写 CurseForge API Key</h3><ol>
 <li>打开 <a href="https://support.curseforge.com/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key">CurseForge 官方 API 申请说明</a>，进入其中的“如何申请 API Key”及申请表链接。</li>
-<li>自行填写开发者联系方式、项目用途、预期请求量和项目地址。可填写本项目仓库 <a href="https://github.com/LoveWood233/wow-airi-companion">wow-airi-companion</a>，说明用于个人桌面端浏览和安装魔兽世界插件。</li>
+<li>自行填写开发者联系方式、项目用途、预期请求量和项目地址。可填写本项目仓库 <a href="https://github.com/LoveWood233/wow-airi-companion">wow-companion</a>，说明用于个人桌面端浏览和安装魔兽世界插件。</li>
 <li>自行阅读申请条款并提交，等待 Overwolf 审核邮件。审核通过后获取分配的密钥；本软件无法代替审核或生成密钥。</li>
 <li>打开“魔兽插件中心”，点击右上角齿轮，将密钥填入密码框并保存。密钥不需要发到聊天或提交到 GitHub。</li>
 <li>读取到游戏分支后，为正式服、怀旧服、无限服分别选择需要使用的分支与客户端目录，再保存。只配置已安装的版本即可。</li>
@@ -398,7 +398,7 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <li>客户端目录是含 <code>Wow*.exe</code> 的文件夹，例如正式服 <code>I:\Game\World of Warcraft\_retail_</code>。怀旧服选择对应的 <code>_classic_</code>、<code>_classic_era_</code> 等分支目录，无限服选择实际的 <code>_forever_</code> 目录。</li>
 <li>回到插件中心，点击对应版本标签，再选择分类或输入插件名称。查看插件的兼容文件，选择需要的版本后点击“安装”。</li>
 <li>等待完成提示。在游戏角色选择界面启用插件；游戏已运行时使用 <code>/reload</code>，未加载的新插件可重新进入游戏后检查。</li>
-<li>更新已有插件前先正常退出游戏。备份位于用户目录下 <code>.airi-wow-companion/wow-addons-backups</code>；如需恢复，退出游戏后手动恢复对应插件文件夹。</li>
+<li>更新已有插件前先正常退出游戏。备份位于用户目录下 <code>.wow-companion/wow-addons-backups</code>；如需恢复，退出游戏后手动恢复对应插件文件夹。</li>
 </ol></article>
 <p class="note"><strong>当前需要你的协助：</strong>你尚无 API Key，因此本轮没有使用真实账号执行线上目录查询或下载。拿到 Key 后，请依上述步骤验证一次真实下载。缺少密钥、作者禁止第三方分发、无兼容文件、网络错误或校验失败时，界面会显示原因，不会伪造成功。必需依赖逐个安装，后续插件失败时，已完成的依赖保留在“已安装”中。游戏目录和密钥配置不会包含在源码包里。</p>
 <p class="note" id="addon-center-checks"><strong>本轮验证：</strong>新增插件中心 Node / 文件系统 / RPC 测试 116 项、界面测试 7 项通过。连同原有陪伴功能回归共 584 项通过、15 项跳过。桌面 <code>typecheck</code>、<code>build</code> 和中英文资源构建通过；<code>pnpm lint</code> 为 0 错误、671 条既有警告。全仓 <code>pnpm typecheck</code> 仍因既有场景包缺少 <code>vue-tsc</code> 而退出，未标记通过。真实 CurseForge 查询与下载需要获批 API Key 后验收。历史文件超过 400 条时，使用 API 提供的最新文件列表，继续校验分支，不扫描全部历史。</p>
@@ -408,18 +408,18 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <div class="cards"><article class="card"><span class="label">装备祝贺</span><h3>恭喜你获得新装备，又能变强了</h3><p>新装备满足既有提升规则、比较资料收齐后，称呼最新登录的角色名，播报祝贺并显示字幕气泡。仍保留属性差值、取舍说明及换装询问；有主属性提升但副属性下降时，不保证综合收益更高。选择“好”后仍需在游戏内点击“确认换装”。</p></article><article class="card"><span class="label">默认每 1 分钟，可独立设置</span><h3>平静时聊上两句</h3><p>连续在线、存活、非战斗满设定间隔后，用当前角色名进行一次简短语音互动。默认 1 分钟，可在新“闲聊设置”页面单独关闭或调到 1～60 分钟。轮换询问下一段旅途、休息、装备目标和喜爱的风景。直接使用当前魔兽陪伴精灵角色的语音服务，不额外调用聊天大模型；字幕跟随实际播放，结束 3 秒后隐藏。</p></article><article class="card"><span class="label">提醒优先级</span><h3>让游戏和聊天优先</h3><p>已有聊天、语音或装备询问时，定时互动等待空闲。新的有效装备询问会先停止闲聊，再开始播报。战斗、死亡、离线、切换角色、静音或画面过期会重置计时，并取消仍在等待的闲聊；不会积攒离线播报。</p></article></div>
 <article class="task"><span class="task-label">如何启用</span><h3>重启魔兽陪伴精灵后开始使用</h3><ol><li>从系统托盘正常退出魔兽陪伴精灵，再双击 <a href="Start-WoWCompanion.cmd">Start-WoWCompanion.cmd</a>，加载本轮已构建的桌面代码。</li><li>在当前魔兽陪伴精灵角色的“机体模块 → 发声”选择已配置的服务、模型及音色；不要静音，输出音量需大于零。</li><li>在“设置 → 魔兽世界正式服”或“魔兽世界无限服”开启陪伴，并关闭陪伴静音。保持数据传输码可见、显示真实角色在线。</li><li>正常获得符合提升规则的新装备，检查角色名、祝贺语音和气泡。随后保持连续非战斗 1 分钟，等待一次简短互动；进入战斗后重新计时。</li></ol></article>
 <p class="note">本轮不修改插件和桥接协议，也无需重新安装插件。未配置语音时，装备询问仍显示文字；定时语音互动不触发。真实聊天实测一次 MiMo 合成耗时约 58.82 秒，播放约 2.28 秒且无追踪错误。声音可能晚于文字；新提醒最长等待 120 秒，装备提醒还受游戏内提议有效期限制。该次成功不代表所有请求都能及时返回。</p>
-<p class="caption">本轮一分钟间隔验证：计时策略 Node 测试 30 项通过，界面集成测试 74 项通过。<code>pnpm lint</code> 零错误（保留 671 条既有警告）。桌面 <code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code> 与 <code>pnpm -F @proj-airi/stage-tamagotchi build</code> 均通过。全仓 <code>pnpm typecheck</code> 仍被场景包缺少 <code>vue-tsc</code> 的既有依赖问题阻断（退出 127）。真实装备获取后的现场播报仍由游戏内操作验收。</p>
+<p class="caption">本轮一分钟间隔验证：计时策略 Node 测试 30 项通过，界面集成测试 74 项通过。<code>pnpm lint</code> 零错误（保留 671 条既有警告）。桌面 <code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code> 与 <code>pnpm -F @wow-companion/stage-tamagotchi build</code> 均通过。全仓 <code>pnpm typecheck</code> 仍被场景包缺少 <code>vue-tsc</code> 的既有依赖问题阻断（退出 127）。真实装备获取后的现场播报仍由游戏内操作验收。</p>
 </section>
 
 <section id="compact-grid"><div class="section-title"><small>NEW / 2.11.1</small><h2>传输码默认缩至 64×64 物理像素</h2></div>
 <p>正式服插件 <strong>2.10.1</strong>、无限服插件 <strong>1.7.1</strong> 默认每格只有 1 个物理像素。网格总大小为 <strong>64×64</strong>；相对每格 2 像素的 128×128 网格，面积减少 <strong>75%</strong>。这是现有 4096 位黑白帧保持每位一个物理像素时的最小面积。</p>
 <div class="cards"><article class="card"><span class="label">ADDON</span><h3>已有配置也缩小</h3><p>首次加载新版会将格子大小切换为 1；保留原来的位置和传输开关。迁移只执行一次，此后主动调大格子不会在每次重载时被覆盖。传输码不接收鼠标操作，没有额外边框或提示文字。</p></article><article class="card"><span class="label">BRIDGE</span><h3>自动适应小网格</h3><p>桥接默认按 1 像素采集。保存过较大格距时，会在原位置附近尝试识别紧凑网格；仍需通过原有 CRC 和资料校验，不放宽灰色像素判定，也不改写保存坐标。</p></article><article class="card"><span class="label">DATA</span><h3>装备资料继续完整传输</h3><p>仅缩小每个格子的显示尺寸。角色、金币、装备获取、穿戴快照与换装询问仍使用原有帧和分片，不减少装备槽位、字段或传输频率。</p></article></div>
 <article class="task"><span class="task-label">加载新版</span><h3>需要你完成的操作</h3><ol><li>在正式服游戏里输入 <code>/reload</code>，新版会自动缩小已有传输码。随时可用 <code>/wowc compact</code> 再次切到最小尺寸；无限服对应 <code>/wowf compact</code>。</li><li>正常退出魔兽陪伴精灵，再双击 <a href="Start-WoWCompanion.cmd">Start-WoWCompanion.cmd</a>，加载新桥接。保持传输码可见，检查设置页是否恢复“真实角色在线”。</li><li>若 1 像素在当前显示链路中模糊，先检查游戏原生分辨率、窗口拉伸、遮挡和 HDR。仍无法读取时使用 <code>/wowc cell 2</code>，并将屏幕校准的“每格像素”设为 <code>2</code>；该选择会保留。无限服用 <code>/wowf cell 2</code>。</li><li>移动窗口或更换显示器后仍需匹配桌面物理坐标。自动识别只搜索原校准位置附近，不会扫描整个屏幕。</li></ol></article>
-<p id="compact-grid-validation" class="caption">验证完成：正式服 Lua 151 项、无限服 Lua 155 项、桥接 146 项、魔兽陪伴精灵 Node 286 项和设置页浏览器 62 项通过，零跳过。覆盖默认布局、一次性设置迁移、后续自选尺寸保留、两服最小网格、旧大格距校准恢复、分数格距、缓存新帧、CRC/模糊像素拒绝及游戏隔离。<br>桌面 <code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code>、语言包 <code>pnpm -F @proj-airi/i18n build</code>、桌面 <code>pnpm -F @proj-airi/stage-tamagotchi build</code> 均退出 0。<code>pnpm lint</code> 退出 0，无错误，保留 671 条已有警告。全仓 <code>pnpm typecheck</code> 仍因独立场景包缺少 <code>vue-tsc</code> 退出 127，不能计为通过。<br>本机正式服 10 个插件文件已安装并与源码逐项核对；备份位于 <code>backups/WoWMapCompanion-20261025-234244-104/</code>。本轮未重载游戏、重启魔兽陪伴精灵或进行实机读码；需按上方步骤加载新版后验证实际显示链路。自动化图像样例不等同于当前游戏实测。无限服仍需客户端下载后验证。</p>
+<p id="compact-grid-validation" class="caption">验证完成：正式服 Lua 151 项、无限服 Lua 155 项、桥接 146 项、魔兽陪伴精灵 Node 286 项和设置页浏览器 62 项通过，零跳过。覆盖默认布局、一次性设置迁移、后续自选尺寸保留、两服最小网格、旧大格距校准恢复、分数格距、缓存新帧、CRC/模糊像素拒绝及游戏隔离。<br>桌面 <code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code>、语言包 <code>pnpm -F @wow-companion/i18n build</code>、桌面 <code>pnpm -F @wow-companion/stage-tamagotchi build</code> 均退出 0。<code>pnpm lint</code> 退出 0，无错误，保留 671 条已有警告。全仓 <code>pnpm typecheck</code> 仍因独立场景包缺少 <code>vue-tsc</code> 退出 127，不能计为通过。<br>本机正式服 10 个插件文件已安装并与源码逐项核对；备份位于 <code>backups/WoWMapCompanion-20261025-234244-104/</code>。本轮未重载游戏、重启魔兽陪伴精灵或进行实机读码；需按上方步骤加载新版后验证实际显示链路。自动化图像样例不等同于当前游戏实测。无限服仍需客户端下载后验证。</p>
 <p class="caption">交付：<a href="WoWMapCompanion-2.12.0.zip">正式服插件 2.12.0</a> · <a href="WoWForeverCompanion-1.9.0.zip">无限服插件 1.9.0</a> · <a href="WoWCompanion-2.17.0-source.zip">完整二开源码 2.17.0</a></p></section>
 <section id="model-persistence"><div class="section-title"><small>STARTUP FIX</small><h2>模型配置固定保存，避免不同启动环境读到不同记录</h2></div>
 <p>本机确认存在普通 Windows 环境与 MSIX 应用环境的 AppData 重定向。同一个逻辑路径可能显示来自两份物理目录的文件，造成模型配置恢复到另一份记录的现象。该行为不能仅凭合并文件清单判断为数据库损坏。</p>
-<p>启动脚本现在默认使用 <code>%USERPROFILE%\.airi-wow-companion</code>，本机为 <code>C:\Users\10413\.airi-wow-companion</code>。目录位于 AppData 和代码仓库之外。普通启动与开发模式传入相同路径；魔兽陪伴精灵主进程在启动前明确将 <code>userData</code> 与 <code>sessionData</code> 都指向该目录。</p>
+<p>启动脚本现在默认使用 <code>%USERPROFILE%\.wow-companion</code>，本机为 <code>C:\Users\10413\.wow-companion</code>。目录位于 AppData 和代码仓库之外。普通启动与开发模式传入相同路径；魔兽陪伴精灵主进程在启动前明确将 <code>userData</code> 与 <code>sessionData</code> 都指向该目录。</p>
 <p>已有 <code>APP_USER_DATA_PATH</code> 或显式 <code>-UserDataPath</code> 可覆盖默认选择。首次使用新目录时，需要先迁移已有资料；启动脚本不会自动复制可能混合显示的旧 AppData 文件；若默认新目录还没有资料、旧目录已有资料，会明确停止并提示先迁移，避免误开空配置。本机这次迁移已经完成。原目录与诊断备份保留，迁移资料不进入源码压缩包。</p>
 <p id="model-persistence-validation" class="caption">本机最近保存的 3 组服务商配置已用原始匹配的索引、数据和日志组成一致副本，没有重写服务商内容。在独立测试目录完成两次无包身份启动和一次 Codex 环境启动，均恢复服务商、非空凭据及已选模型；仅加载空白本地页并拦截网络请求。正式目录已完成迁移，现运行魔兽陪伴精灵的 GPU、utility 与 renderer 进程均使用固定目录；重启后确认 3 组服务商及已选模型存在。恢复时保留原记录字节，另选用时间较新的金币、等级记录，原始来源及备份均保留。启动脚本 11 个隔离场景在 PowerShell 7 与 5.1 均通过；桌面构建（含类型检查）、286 项相关 Node 测试及全仓 lint 均通过。lint 无错误，保留 671 条已有警告。未发送测试聊天；网络阻断仅用于独立存储验证。</p>
 <p class="caption">背景资料：<a href="https://learn.microsoft.com/en-us/windows/msix/desktop/desktop-to-uwp-behind-the-scenes#appdata-operations-on-windows-10-version-1903-and-later">Microsoft：AppData 重定向与合并视图</a> · <a href="https://www.electronjs.org/docs/latest/api/app#appgetpathname">Electron：用户与浏览器会话路径</a>。</p></section>
@@ -459,7 +459,7 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <p>角色选择按游戏版本、账号、角色 GUID 与登录会话区分。只在新登录身份首次出现时更新优先级，心跳、设置保存和采集恢复不会让旧角色抢回称呼。两个版本同时在线时，匹配的首次连接事件提供排序依据；连接历史缺失时采用首次观察顺序。</p>
 <p>最新角色下线、画面过期、读取失败、关闭陪伴或名字不可用时，动态指令改为中性称呼，不自动退回另一个版本的旧角色名。演示角色不作为真实用户称呼。切换角色也会撤下旧角色的装备询问，并阻止旧角色的新事件回应。</p>
 <p class="note"><strong>你需要做：</strong>从 Windows 系统托盘正常退出魔兽陪伴精灵，再双击 <a href="Start-WoWCompanion.cmd">启动脚本</a> 加载本次桌面构建。进入游戏并保持传输码可见，在信息卡确认角色名与在线状态。之后切换角色会自动更新，无需手动改角色卡或对话提示词。该功能适用于新的对话请求和事件；过去的聊天记录及已经播放的声音保留原内容。</p>
-<p id="player-address-validation" class="caption">验证：Node 71 项、浏览器 56 项通过，共 127 项（无重复累加、零跳过）。覆盖换角、同序号更新名字、两服首次连接排序、旧角色心跳/恢复不抢称呼、空名与失效、读取错误、事件模型指令，以及真实中英文语言包下的无语音装备气泡和“好”之后的游戏确认提示。同步修复装备气泡翻译键的根命名空间，防止显示内部键名。<br>检查命令：<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node src/renderer/stores/wow-companion-equipment-prompt.test.ts src/renderer/stores/wow-companion-player-address.test.ts</code>；<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts</code>。<code>pnpm -F @proj-airi/i18n typecheck</code> 与 <code>pnpm -F @proj-airi/i18n build</code> 通过。最终 <code>pnpm -F @proj-airi/stage-tamagotchi build</code>（含 tsc/vue-tsc）通过，新版 out/ 已生成。<code>pnpm lint</code> 0 错误、671 条既有警告。<br>全仓 <code>pnpm typecheck</code> 仍因无关场景包缺少 <code>vue-tsc</code>，以及 MediaPipe 模块缺少依赖而退出 127，不能计为通过。日志位于 logs/player-name-*.log 与 logs/player-address-browser.log。本轮没有调用真实模型服务，模型最终措辞仍需用你配置的服务实测。<a href="WoWCompanion-2.9.3-source.zip">下载本轮源码包</a>。</p>
+<p id="player-address-validation" class="caption">验证：Node 71 项、浏览器 56 项通过，共 127 项（无重复累加、零跳过）。覆盖换角、同序号更新名字、两服首次连接排序、旧角色心跳/恢复不抢称呼、空名与失效、读取错误、事件模型指令，以及真实中英文语言包下的无语音装备气泡和“好”之后的游戏确认提示。同步修复装备气泡翻译键的根命名空间，防止显示内部键名。<br>检查命令：<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node src/renderer/stores/wow-companion-equipment-prompt.test.ts src/renderer/stores/wow-companion-player-address.test.ts</code>；<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts</code>。<code>pnpm -F @wow-companion/i18n typecheck</code> 与 <code>pnpm -F @wow-companion/i18n build</code> 通过。最终 <code>pnpm -F @wow-companion/stage-tamagotchi build</code>（含 tsc/vue-tsc）通过，新版 out/ 已生成。<code>pnpm lint</code> 0 错误、671 条既有警告。<br>全仓 <code>pnpm typecheck</code> 仍因无关场景包缺少 <code>vue-tsc</code>，以及 MediaPipe 模块缺少依赖而退出 127，不能计为通过。日志位于 logs/player-name-*.log 与 logs/player-address-browser.log。本轮没有调用真实模型服务，模型最终措辞仍需用你配置的服务实测。<a href="WoWCompanion-2.9.3-source.zip">下载本轮源码包</a>。</p>
 </section>
 <section id="equipment-prompt-fix"><div class="section-title"><small>FIX / ADDON 2.8.1 · FOREVER 1.5.1</small><h2>已读取新装备，却没有换装询问</h2></div>
 <p>本机最新的“淬血胫甲”（装等 174）对比“誓言使者战靴”（装等 133），力量 22 → 32、耐力 178 → 401、护甲 49 → 83、爆击 25 → 27、急速 17 → 27，专精匹配。此前没有询问，是插件错误要求物品通过 <code>C_Item.IsUsableItem</code>，将它标为不可用；同时把普通“脚部”“点护甲”“爆击”、品质和制造者文字当作复杂效果。魔兽陪伴精灵因收不到明确提升的有效提议而保持安静。</p>
@@ -471,7 +471,7 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 <p class="intro">桌面二开 2.9.1 将角色边缘展开菜单顶部的“登录”按钮替换为“魔兽世界信息卡”。点击后直接打开设置中的“魔兽世界正式服”页面，可查看角色状态、金币、等级历史与装备记录。</p>
 <p>入口使用游戏手柄图标，沿用原有半透明按钮样式。设置窗口已经打开时也会显示并切换到正式服页面；窗口最小化时先恢复，再聚焦。</p>
 <article class="task"><span class="task-label">需要你完成 · 重启魔兽陪伴精灵</span><h3>怎样使用</h3><ol><li>从系统托盘正常退出魔兽陪伴精灵，再双击 <a href="Start-WoWCompanion.cmd">启动脚本</a> 加载本次构建。此项界面更新只需重启魔兽陪伴精灵。</li><li>点击角色边缘选项卡的“展开”，再点击顶部“魔兽世界信息卡”。</li><li>确认出现“魔兽世界正式服”信息页面。若设置已经在其他页面打开，再点击入口，应切换到正式服页面并保持可见。</li></ol></article>
-<div class="note"><strong>2.9.1 验证结果：</strong><span id="wow-info-entry-validation">菜单浏览器 41 项、原生窗口行为 9 项通过，共 50 项。覆盖中英文、未登录与已登录、入口位于顶部、点击路由正确、不发起登录，以及窄窗口、四角停靠与滚动可达性。已核实设置窗口原有实现会恢复、显示、聚焦，不会被入口点击隐藏。<br>桌面构建（含 tsc/vue-tsc）、i18n 构建和类型检查通过；全仓 lint 0 错误、671 条既有警告。全仓 <code>pnpm typecheck</code> 仍在独立场景包缺少 <code>vue-tsc</code> 时退出 127，不能计为通过。截图用于检查文字和布局，入场动画阶段的图标外观未作为完整视觉验收。<br>命令：<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser controls-island</code>；<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node src/main/windows/shared/window.test.ts</code>；<code>pnpm -F @proj-airi/i18n build</code>；<code>pnpm -F @proj-airi/i18n typecheck</code>；<code>pnpm -F @proj-airi/stage-tamagotchi build</code>；<code>pnpm lint</code>；<code>pnpm typecheck</code>。日志使用 logs/wow-entry 前缀。</span></div></section>
+<div class="note"><strong>2.9.1 验证结果：</strong><span id="wow-info-entry-validation">菜单浏览器 41 项、原生窗口行为 9 项通过，共 50 项。覆盖中英文、未登录与已登录、入口位于顶部、点击路由正确、不发起登录，以及窄窗口、四角停靠与滚动可达性。已核实设置窗口原有实现会恢复、显示、聚焦，不会被入口点击隐藏。<br>桌面构建（含 tsc/vue-tsc）、i18n 构建和类型检查通过；全仓 lint 0 错误、671 条既有警告。全仓 <code>pnpm typecheck</code> 仍在独立场景包缺少 <code>vue-tsc</code> 时退出 127，不能计为通过。截图用于检查文字和布局，入场动画阶段的图标外观未作为完整视觉验收。<br>命令：<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser controls-island</code>；<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node src/main/windows/shared/window.test.ts</code>；<code>pnpm -F @wow-companion/i18n build</code>；<code>pnpm -F @wow-companion/i18n typecheck</code>；<code>pnpm -F @wow-companion/stage-tamagotchi build</code>；<code>pnpm lint</code>；<code>pnpm typecheck</code>。日志使用 logs/wow-entry 前缀。</span></div></section>
 <section id="equipment-comparison"><div class="section-title"><small>NEW / EQUIPMENT COMPARISON</small><h2>先比较当前装备，再询问是否换上</h2></div>
 <p class="intro">比较分片首次加入于正式服插件 2.8.0、无限服插件 1.5.0、桥接与魔兽陪伴精灵二开 2.9.0。当前配套版本与提速改动见上方 2.10.0 说明。角色快照仍为 v3。</p>
 <div class="cards"><article class="card"><span class="label">CAPTURE</span><h3>读取两件装备</h3><p>获得新装备时，插件读取对应槽位当时穿戴的装备，包括名称、类型、装等和量化属性，同时采集当前专精、主属性与物品适用信息。比较资料通过独立分片传输，并与获取记录对应保留。</p></article><article class="card"><span class="label">ASSESS</span><h3>区分提升与取舍</h3><p>可使用、适合专精、同类可比，且当前专精相关量化属性没有下降、至少一项上升、装等不降低时，标为明确提升。装等和当前主属性都提高、仅副属性下降时，标明取舍后询问。资料不足或特效复杂时仍需人工比较。</p></article><article class="card"><span class="label">ASK</span><h3>符合条件后询问</h3><p>魔兽陪伴精灵复核比较结果与游戏当前有效提议一致后，使用语音和气泡询问，并说明属性取舍。无语音时保留文字。播完后显示“好”“不用”，10 秒不选择则关闭；选择“好”后回到游戏内点击确认换装。</p></article></div>
@@ -494,11 +494,11 @@ Windows PowerShell 5.1 -File tests/test-launcher.ps1 → 14项通过</div>
 </ol><p class="done">换装询问不新增聊天模型请求，继续使用游戏内确认。2.10.0 将传输轮播改为每 0.25 秒，常见 8 片比较资料加提议约需 7 秒。这是传输估算，实际时间取决于资料长度、采集质量、物品加载与排队。持续突发可能丢弃旧的在途记录或使提议过期。没有完整证据时不会按装等兜底发出询问。</p></article>
 <div class="note"><strong>数据与记录：</strong>魔兽陪伴精灵分别为两服保存最近 10 条比较记录，按账号、角色 GUID、登录会话和获取记录 ID 对应原装备历史。查看的是“当时比较的装备”；换装、重启或之后的角色状态不能反过来改写过去记录。原有等级、金币与装备历史继续保留。</div>
 <div class="note" id="equipment-comparison-validation"><strong>2.9.0 验证结果：</strong><span id="equipment-comparison-validation-result">正式服 Lua 116 项、无限服 Lua 121 项、Python 桥接 108 项、魔兽陪伴精灵 Node 230 项、设置浏览器 47 项全部通过，共 622 项（无重复累加、无跳过）。包含两服真实 Lua 比较分片 → 像素 → Python 重组、两服各 16 组 Lua 与 TypeScript 判断一致性、真实 Python HTTP/子进程，以及同装等升级、惩戒单手锤反例、混合属性、复杂物品、专精/角色切换、传输丢失、语音缺失与确认超时。<br>桌面构建（包含 tsc/vue-tsc）、i18n 类型检查和语言包构建通过；全仓 lint 0 错误、671 条既有警告。已查看 375 / 1024 像素的比较界面截图，窄屏表格在自身区域滚动。<br>全仓 <code>pnpm typecheck</code> 本轮仍被无关的 <code>model-driver-mediapipe</code> 依赖缺失阻断：<code>@mediapipe/tasks-vision</code>、<code>es-toolkit</code>、<code>three</code>、<code>@pixiv/three-vrm</code> 等，退出码 2，不能计为通过。本轮未调用真实模型服务，也没有执行真实游戏换装；请按上方步骤完成实机验收。无限服仍待客户端下载后验证。</span></div>
-<details><summary>2.9.0 检查命令与日志</summary><p>两服插件在各自目录运行 <code>C:\Program Files\Python313\python.exe -m unittest discover -s tests -q</code>，当前进程 <code>PYTHONPATH</code> 指向已有 <code>WoWMapCompanion/tests/.deps</code>。桥接在其目录用同一 Python 执行 <code>python -m unittest -q</code>，108 项无跳过。</p><p>魔兽陪伴精灵命令在 <code>I:\GameTools\airi</code> 执行。Node 联测设置 <code>AIRI_WOW_RUNTIME_TEST_PYTHON</code> 为已有 Python 路径，<code>WOW_COMPANION_BRIDGE_DIR</code> 为桥接目录，并将 Python 目录加入当前进程 PATH。</p><pre class="code">pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion
+<details><summary>2.9.0 检查命令与日志</summary><p>两服插件在各自目录运行 <code>C:\Program Files\Python313\python.exe -m unittest discover -s tests -q</code>，当前进程 <code>PYTHONPATH</code> 指向已有 <code>WoWMapCompanion/tests/.deps</code>。桥接在其目录用同一 Python 执行 <code>python -m unittest -q</code>，108 项无跳过。</p><p>魔兽陪伴精灵命令在 <code>I:\GameTools\wow-companion</code> 执行。Node 联测设置 <code>WOW_COMPANION_WOW_RUNTIME_TEST_PYTHON</code> 为已有 Python 路径，<code>WOW_COMPANION_BRIDGE_DIR</code> 为桥接目录，并将 Python 目录加入当前进程 PATH。</p><pre class="code">pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion
 pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts
-pnpm -F @proj-airi/i18n typecheck
-pnpm -F @proj-airi/i18n build
-pnpm -F @proj-airi/stage-tamagotchi build
+pnpm -F @wow-companion/i18n typecheck
+pnpm -F @wow-companion/i18n build
+pnpm -F @wow-companion/stage-tamagotchi build
 pnpm lint
 pnpm typecheck</pre><p class="caption">前六项通过，最后一项有上述无关依赖错误。Node 与浏览器最终日志为 logs/compare-node-final.log、logs/compare-browser-last.log；构建与全仓检查日志使用 gear-comparison 前缀。本页仍使用静态结构、锚点与文件链接校验，未完成 HTML 浏览器渲染验收。</p></details><div class="note"><strong>本机部署：</strong><span id="equipment-comparison-deployment-result">正式服插件 2.8.0 已安装到本机游戏目录，10 个部署文件逐一与最终源码核对一致，旧版已备份。魔兽陪伴精灵新版 out/ 构建已生成。请完整退出并重新启动游戏，再从系统托盘正常退出魔兽陪伴精灵并双击 <a href="Start-WoWCompanion.cmd">启动脚本</a> 加载全部新版；启动脚本不会替换仍在运行的旧进程。无限服 1.5.0 ZIP 已准备好，尚未安装到任何无限客户端。</span></div></section>
 <section id="level-history"><div class="section-title"><small>NEW / LEVEL HISTORY</small><h2>每个角色的升级，按现实时间记录</h2></div>
@@ -522,12 +522,12 @@ pnpm typecheck</pre><p class="caption">前六项通过，最后一项有上述�
 <li>切换同名角色或另一个游戏版本，核对账号、服务器和角色记录相互独立。无限服须在客户端开放后完成真实游戏验收。</li>
 </ol><p class="done">等级历史不依赖聊天或语音模型，也不新增播报。关闭升级语音提醒、静音或战斗免打扰不会清空已保存记录；关闭陪伴连接后暂停读取新的游戏数据。</p></article>
 <div class="note"><strong>保存在哪里：</strong>魔兽陪伴精灵在自己的用户数据目录分别保存 <code>wow-companion-level-history-v1.json</code> 与 <code>wow-companion-forever-level-history-v1.json</code>。等级记录保留全部历史，不沿用装备记录的 10 条限制。时间使用本机 <code>Date.now()</code> 的 Unix 毫秒值，界面按当前本地时间显示。系统时钟不准确会影响记录时间。损坏的历史文件会保留并显示错误，不会直接覆盖。</div>
-<div class="note" id="level-history-validation"><strong>2.8.0 验证结果：</strong><span id="level-history-validation-result">魔兽陪伴精灵 Node 198 项、设置浏览器 43 项通过，共 241 项，无跳过。覆盖含离线两天与重启的计时、漏级和跨级、首次部分时长、重复/乱序、角色/账号/两服隔离、时钟回拨、坏文件保护与保存重试；静音或关闭升级提醒仍记录。桌面构建（含 tsc/vue-tsc）、i18n 类型检查和语言包构建通过；全仓 lint 0 错误、671 条既有警告。已查看 375 / 1024 像素界面测试截图，长表在自身区域滚动。<br>全仓 <code>pnpm typecheck</code> 仍被独立场景包 <code>@proj-airi/scenarios-stage-tamagotchi-browser</code> 缺少 <code>vue-tsc</code> 阻断，退出码 127，不能计为通过。本轮没有修改 Lua 插件或 Python 桥接，未重复它们上一轮的检查。没有调用真实聊天或语音模型。真实升级仍需按上方步骤验收。</span></div>
-<details><summary>2.8.0 检查命令</summary><p>以下命令在 <code>I:\GameTools\airi</code> 运行。Node 联测使用现有 Python：<code>AIRI_WOW_RUNTIME_TEST_PYTHON</code> 指向其可执行文件，<code>WOW_COMPANION_BRIDGE_DIR</code> 指向 <code>I:\GameTools\WOWAddons\WoWCompanionBridge</code>，并将 Python 目录加入当前进程 PATH。</p><pre class="code">pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion
+<div class="note" id="level-history-validation"><strong>2.8.0 验证结果：</strong><span id="level-history-validation-result">魔兽陪伴精灵 Node 198 项、设置浏览器 43 项通过，共 241 项，无跳过。覆盖含离线两天与重启的计时、漏级和跨级、首次部分时长、重复/乱序、角色/账号/两服隔离、时钟回拨、坏文件保护与保存重试；静音或关闭升级提醒仍记录。桌面构建（含 tsc/vue-tsc）、i18n 类型检查和语言包构建通过；全仓 lint 0 错误、671 条既有警告。已查看 375 / 1024 像素界面测试截图，长表在自身区域滚动。<br>全仓 <code>pnpm typecheck</code> 仍被独立场景包 <code>@wow-companion/scenarios-stage-tamagotchi-browser</code> 缺少 <code>vue-tsc</code> 阻断，退出码 127，不能计为通过。本轮没有修改 Lua 插件或 Python 桥接，未重复它们上一轮的检查。没有调用真实聊天或语音模型。真实升级仍需按上方步骤验收。</span></div>
+<details><summary>2.8.0 检查命令</summary><p>以下命令在 <code>I:\GameTools\wow-companion</code> 运行。Node 联测使用现有 Python：<code>WOW_COMPANION_WOW_RUNTIME_TEST_PYTHON</code> 指向其可执行文件，<code>WOW_COMPANION_BRIDGE_DIR</code> 指向 <code>I:\GameTools\WOWAddons\WoWCompanionBridge</code>，并将 Python 目录加入当前进程 PATH。</p><pre class="code">pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion
 pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts
-pnpm -F @proj-airi/i18n typecheck
-pnpm -F @proj-airi/i18n build
-pnpm -F @proj-airi/stage-tamagotchi build
+pnpm -F @wow-companion/i18n typecheck
+pnpm -F @wow-companion/i18n build
+pnpm -F @wow-companion/stage-tamagotchi build
 pnpm lint
 pnpm typecheck</pre><p class="caption">前六项通过。最后一项存在上述独立依赖错误。HTML 使用结构、锚点与本地文件链接检查，未完成本页的浏览器渲染检查。</p></details><div class="note" id="level-history-deployment"><strong>本机部署：</strong><span id="level-history-deployment-result">本机新版桌面构建已更新到魔兽陪伴精灵的 out/ 目录。自动重启未完成：运行中的角色窗口未响应设置和退出按钮操作。请在 Windows 右下角系统托盘找到魔兽陪伴精灵图标，右键选择“退出 / Quit”，确认程序退出后，双击 <a href="Start-WoWCompanion.cmd">Start-WoWCompanion.cmd</a>。不要只关闭角色窗口，那会将窗口隐藏。重新启动后，在对应版本的魔兽设置中查看“角色等级历史”；无需为本轮更新重载游戏插件。旧模型、人设、金币和装备记录继续沿用。</span></div>
 </section>
@@ -542,18 +542,18 @@ pnpm typecheck</pre><p class="caption">前六项通过。最后一项存在上�
 <li>在魔兽陪伴精灵聊天中问“我现在属于什么阵营、是什么种族？”确认回答使用当前角色的数据。切换其他阵营角色后再问一次，确认不会沿用旧角色身份。</li>
 <li>如需检查事件语气，打开死亡提醒，在正常游戏过程中观察一次实际死亡事件。提醒仍受静音、战斗免打扰和冷却限制。无需为了测试故意让角色阵亡，也不保证每次都说同一句调侃。</li>
 <li>无限服开放后，把 <a href="WoWForeverCompanion-1.5.1.zip">1.4.0 无限服插件</a> 解压到对应 AddOns 目录，在魔兽陪伴精灵的“魔兽世界：无限”页面重复验收。此版本目前只有接口与自动化验证，尚无本机客户端实测。</li>
-</ol><p class="done">其他电脑要使用同样口吻：打开魔兽陪伴精灵当前角色卡的“卡片编辑 → 设置”，将 <a href="research/airi-personas/sylvanas-tone.json">希尔瓦娜斯提示词模板</a> 中 systemPrompt 的内容粘贴到系统提示词并保存。该 JSON 是提示词备份，不是可直接导入的完整魔兽陪伴精灵角色卡，也不包含模型密钥。</p></article>
+</ol><p class="done">其他电脑要使用同样口吻：打开魔兽陪伴精灵当前角色卡的“卡片编辑 → 设置”，将 <a href="research/wow-companion-personas/sylvanas-tone.json">希尔瓦娜斯提示词模板</a> 中 systemPrompt 的内容粘贴到系统提示词并保存。该 JSON 是提示词备份，不是可直接导入的完整魔兽陪伴精灵角色卡，也不包含模型密钥。</p></article>
 <div class="note"><strong>传输边界：</strong>仍为 64×64 网格、512 字节帧、504 字节 JSON。超长快照先缩短已有显示名称，必要时将整个种族字段设为未知，绝不传半个种族名。极端标识组合仍超限时拒绝编码，保留金币精度和标识，旧帧随后按心跳规则过期。</div>
-<div class="note" id="faction-race-validation"><strong>2.7.0 验证结果：</strong>正式服 Lua 94 项、无限服 Lua 99 项、Python 桥接 87 项、魔兽陪伴精灵 Node 167 项、设置浏览器 36 项全部通过，合计 483 项（无重复计数）。包括实际 Lua → 像素 → Python 解码、真实 Python HTTP、角色切换与未知身份、两服设置显示和死亡事件上下文。桌面 tsc/vue-tsc、i18n 类型检查、语言包和桌面构建通过。全仓 lint 最终结果见下表。<br><strong>检查限制：</strong>全仓 <code>pnpm typecheck</code> 仍因独立场景包 <code>@proj-airi/scenarios-stage-tamagotchi-browser</code> 缺少 <code>vue-tsc</code> 退出，不能计为通过。本轮未调用真实聊天或语音服务；无限服仍待客户端开放后实测。HTML 已做结构、锚点和本地文件链接检查，未做浏览器渲染验收。<br><strong>本机部署：</strong>正式服文件已安装并与源码逐文件核对；魔兽陪伴精灵已正常退出并重启，自动桥接健康检查返回 2.7.0。请在游戏内执行 <code>/reload</code>，保持网格无遮挡后核对身份字段。</div><details><summary>2.7.0 检查命令与结果</summary><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
+<div class="note" id="faction-race-validation"><strong>2.7.0 验证结果：</strong>正式服 Lua 94 项、无限服 Lua 99 项、Python 桥接 87 项、魔兽陪伴精灵 Node 167 项、设置浏览器 36 项全部通过，合计 483 项（无重复计数）。包括实际 Lua → 像素 → Python 解码、真实 Python HTTP、角色切换与未知身份、两服设置显示和死亡事件上下文。桌面 tsc/vue-tsc、i18n 类型检查、语言包和桌面构建通过。全仓 lint 最终结果见下表。<br><strong>检查限制：</strong>全仓 <code>pnpm typecheck</code> 仍因独立场景包 <code>@wow-companion/scenarios-stage-tamagotchi-browser</code> 缺少 <code>vue-tsc</code> 退出，不能计为通过。本轮未调用真实聊天或语音服务；无限服仍待客户端开放后实测。HTML 已做结构、锚点和本地文件链接检查，未做浏览器渲染验收。<br><strong>本机部署：</strong>正式服文件已安装并与源码逐文件核对；魔兽陪伴精灵已正常退出并重启，自动桥接健康检查返回 2.7.0。请在游戏内执行 <code>/reload</code>，保持网格无遮挡后核对身份字段。</div><details><summary>2.7.0 检查命令与结果</summary><div class="table-wrap"><table><thead><tr><th>范围</th><th>命令</th><th>结果</th></tr></thead><tbody>
 <tr><td>正式服 / 无限服插件</td><td>在各插件目录，设置 <code>PYTHONPATH</code> 指向 <code>WoWMapCompanion/tests/.deps</code>，用 Python 3.13 执行 <code>python -m unittest discover -s tests -q</code></td><td>94 / 99 项通过；完整种族与无法编码边界复核通过。</td></tr>
 <tr><td>Python 桥接</td><td>在 WoWCompanionBridge：<code>python -m unittest -v</code>；使用已有 Python 3.13/Lupa 补跑 <code>python -m unittest test_cross_language -v</code></td><td>全套 85 项通过、2 项可选联测跳过；另用 Python 3.13 补跑该 2 项通过，共 87 项。</td></tr>
-<tr><td>魔兽陪伴精灵 Node</td><td>设置 <code>AIRI_WOW_RUNTIME_TEST_PYTHON</code> 为本机 Python 路径、<code>WOW_COMPANION_BRIDGE_DIR</code> 为桥接目录并把 Python 加入当前进程 PATH 后：<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion</code></td><td>167 项通过，零跳过。</td></tr>
+<tr><td>魔兽陪伴精灵 Node</td><td>设置 <code>WOW_COMPANION_WOW_RUNTIME_TEST_PYTHON</code> 为本机 Python 路径、<code>WOW_COMPANION_BRIDGE_DIR</code> 为桥接目录并把 Python 加入当前进程 PATH 后：<code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion</code></td><td>167 项通过，零跳过。</td></tr>
 <tr><td>设置与对话浏览器测试</td><td><code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts</code></td><td>36 项通过。</td></tr>
-<tr><td>语言包</td><td><code>pnpm -F @proj-airi/i18n typecheck</code><br><code>pnpm -F @proj-airi/i18n build</code></td><td>均通过。</td></tr>
-<tr><td>桌面构建及类型检查</td><td><code>pnpm -F @proj-airi/stage-tamagotchi build</code></td><td>通过，包含 tsc/vue-tsc；已加载本机新版构建。</td></tr>
+<tr><td>语言包</td><td><code>pnpm -F @wow-companion/i18n typecheck</code><br><code>pnpm -F @wow-companion/i18n build</code></td><td>均通过。</td></tr>
+<tr><td>桌面构建及类型检查</td><td><code>pnpm -F @wow-companion/stage-tamagotchi build</code></td><td>通过，包含 tsc/vue-tsc；已加载本机新版构建。</td></tr>
 <tr><td>全仓 lint</td><td><code>pnpm lint</code></td><td id="faction-lint-result">通过：0 错误，671 条既有警告。</td></tr>
 <tr><td>全仓类型检查</td><td><code>pnpm typecheck</code></td><td>独立场景测试包缺少 vue-tsc，退出码 127；未通过。</td></tr>
-</tbody></table></div><p class="caption">魔兽陪伴精灵命令在 I:\GameTools\airi 执行。配置模板已保存到当前默认角色卡 v1.0.2。测试使用模拟模型依赖；未消耗你的模型调用额度。</p></details></section>
+</tbody></table></div><p class="caption">魔兽陪伴精灵命令在 I:\GameTools\wow-companion 执行。配置模板已保存到当前默认角色卡 v1.0.2。测试使用模拟模型依赖；未消耗你的模型调用额度。</p></details></section>
 <section id="equipment-upgrade"><div class="section-title"><small>NEW / EQUIPMENT PROMPT</small><h2>新装备升级提醒与选择（2.6.0 历史流程）</h2></div>
 <p class="intro">正式服插件 2.6.0、无限服插件 1.3.0、桥接与魔兽陪伴精灵二开 2.6.0。按你选择的方案，最终换装仍在游戏内点击确认。</p>
 <div class="cards"><article class="card"><span class="label">COMPARE</span><h3>由游戏插件筛选</h3><p>新装备资料完整、可以使用，且装等严格高于目标槽或目标槽为空时，生成候选。比较的是装等，不等于伤害或治疗收益一定提高；套装、特效、附魔和属性搭配需自行核对。</p></article><article class="card"><span class="label">SPEAK / TEXT</span><h3>语音可用就朗读</h3><p>魔兽陪伴精灵直接朗读固定提示，不调用聊天大模型。无语音配置、静音或合成失败时，保留文字气泡。已有聊天或播报时等待其结束，候选失效则关闭。</p></article><article class="card"><span class="label">CHOOSE</span><h3>播完后选择</h3><p>语音结束后才出现“好”“不用”，并开始 10 秒选择计时。纯文字提示立即显示选项。“不用”或超时关闭桌面气泡；“好”提示你在游戏内点击“确认换装”。</p></article></div>
@@ -567,7 +567,7 @@ pnpm typecheck</pre><p class="caption">前六项通过。最后一项存在上�
 <li>点击“好”后，回游戏核对候选物品，点击游戏弹窗的“确认换装”。若出现游戏原生绑定、退款或交易确认，由你手动处理。只有插件核对穿戴槽中已是指定装备，才报告换装成功。</li>
 <li>如果装备被移走、当前装备已改变、进入战斗、死亡、离线或候选到期，提示可能关闭。不要把候选关闭当作换装成功，以穿戴栏和换装结果为准。</li>
 </ol><p class="done">普通语音字幕仍在播完 3 秒后隐藏；装备选择气泡使用独立的 10 秒选择流程，不会被普通字幕的隐藏计时关掉。</p></article>
-<div class="note" id="equipment-upgrade-validation"><strong>2.6.0 验证结果：</strong>正式服 Lua 87 项、无限服 Lua 92 项、Python 桥接 83 项通过；魔兽陪伴精灵陪伴 Node 测试合计 150 项通过（包含单独启用的 7 项真实 Python 子进程测试），气泡与设置浏览器测试 49 项通过。聊天及独立语音生命周期回归 65 项通过。桌面与共享界面类型检查、语言包和桌面构建通过，ESLint 无错误。全仓类型检查仍被独立场景测试包缺少依赖阻断：<code>@proj-airi/scenarios-stage-tamagotchi-browser</code> 缺少 <code>vue-tsc</code>，不把它计为通过。<br><strong>仍需你验收：</strong>本轮没有调用你的模型服务、播放真实语音或替你点击游戏换装。请按上方步骤检查真实语音、气泡按钮、原生确认和穿戴栏。无限服尚无本机客户端，开放后需要另行实测。传输码尺寸与现有采集配置保持不变。</div></section>
+<div class="note" id="equipment-upgrade-validation"><strong>2.6.0 验证结果：</strong>正式服 Lua 87 项、无限服 Lua 92 项、Python 桥接 83 项通过；魔兽陪伴精灵陪伴 Node 测试合计 150 项通过（包含单独启用的 7 项真实 Python 子进程测试），气泡与设置浏览器测试 49 项通过。聊天及独立语音生命周期回归 65 项通过。桌面与共享界面类型检查、语言包和桌面构建通过，ESLint 无错误。全仓类型检查仍被独立场景测试包缺少依赖阻断：<code>@wow-companion/scenarios-stage-tamagotchi-browser</code> 缺少 <code>vue-tsc</code>，不把它计为通过。<br><strong>仍需你验收：</strong>本轮没有调用你的模型服务、播放真实语音或替你点击游戏换装。请按上方步骤检查真实语音、气泡按钮、原生确认和穿戴栏。无限服尚无本机客户端，开放后需要另行实测。传输码尺寸与现有采集配置保持不变。</div></section>
 <section id="speech-bubble"><div class="section-title"><small>NEW / SPEECH CAPTIONS</small><h2>角色旁显示语音字幕</h2></div>
 <p class="intro">桌面二开 2.5.2 增加字幕气泡。魔兽陪伴精灵实际开始播放语音时显示对应文字，整段语音播放结束 3 秒后自动隐藏。</p>
 <div class="cards"><article class="card"><span class="label">PLAY</span><h3>随实际语音显示</h3><p>普通聊天和魔兽陪伴提醒共用语音播放链路。每段音频开始播放时，气泡更新为这一段的字幕。</p></article><article class="card"><span class="label">WAIT</span><h3>播完保留 3 秒</h3><p>句子间停顿时继续显示。整段回应和最后一段音频都结束后，才开始计算 3 秒。</p></article><article class="card"><span class="label">REPLACE</span><h3>连续播报更新字幕</h3><p>新的语音开始时显示新字幕，并取消旧的隐藏计时。旧回应延后结束时，不会清掉新字幕。</p></article></div>
@@ -584,11 +584,11 @@ pnpm typecheck</pre><p class="caption">前六项通过。最后一项存在上�
 <tr><td>字幕时序</td><td><code>pnpm exec vitest run --config packages/stage-ui/vitest.config.ts --project node src/libs/speech/playback-caption.test.ts</code></td><td>19 项通过，包括正常结束、取消、静音、句间停顿与新旧播报交替。</td></tr>
 <tr><td>气泡界面</td><td><code>pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/components/stage-islands/speech-caption-bubble.browser.test.ts</code></td><td>9 项通过，已检查测试截图。</td></tr>
 <tr><td>语音回归</td><td><code>pnpm exec vitest run --config packages/stage-ui/vitest.config.ts --project node src/libs/speech/playback-speaking-state.test.ts src/libs/speech/streaming-session.test.ts src/libs/speech/streaming-pipeline.test.ts</code></td><td>11 项通过。</td></tr>
-<tr><td>相关类型检查</td><td><code>pnpm -F @proj-airi/stage-ui typecheck</code><br><code>pnpm -F @proj-airi/stage-tamagotchi typecheck</code></td><td>两项均通过。</td></tr>
+<tr><td>相关类型检查</td><td><code>pnpm -F @wow-companion/stage-ui typecheck</code><br><code>pnpm -F @wow-companion/stage-tamagotchi typecheck</code></td><td>两项均通过。</td></tr>
 <tr><td>全仓 lint</td><td><code>pnpm lint</code></td><td>独立重试通过，0 错误、671 条警告。首次进程异常退出。</td></tr>
-<tr><td>桌面构建</td><td><code>pnpm -F @proj-airi/stage-tamagotchi build</code></td><td>通过，已更新本机 out/ 构建产物。正常退出并重启魔兽陪伴精灵后加载。</td></tr>
+<tr><td>桌面构建</td><td><code>pnpm -F @wow-companion/stage-tamagotchi build</code></td><td>通过，已更新本机 out/ 构建产物。正常退出并重启魔兽陪伴精灵后加载。</td></tr>
 <tr><td>全仓类型检查</td><td><code>pnpm typecheck</code></td><td>未通过：其他模块 model-driver-mediapipe 缺少 @mediapipe/tasks-vision 等依赖及类型。桌面与共享界面的独立检查已通过。</td></tr>
-</tbody></table></div><p class="caption">命令在 <code>I:\GameTools\airi</code> 执行，Windows 使用 <code>pnpm.cmd</code>。本轮没有连接模型或语音服务进行实机播报。</p></details></section>
+</tbody></table></div><p class="caption">命令在 <code>I:\GameTools\wow-companion</code> 执行，Windows 使用 <code>pnpm.cmd</code>。本轮没有连接模型或语音服务进行实机播报。</p></details></section>
 <section id="equipment-history"><div class="section-title"><small>NEW / LOCAL HISTORY</small><h2>魔兽陪伴精灵保存最近 10 条装备记录</h2></div>
 <p class="intro">桌面二开 2.5.1 新增本地历史。正式服与无限服各自合计保留最近 10 条，按魔兽陪伴精灵首次收到完整记录的顺序保存，最新一条显示在最上方。</p>
 <div class="cards"><article class="card"><span class="label">STORE</span><h3>收到后保存</h3><p>保存装备名称、类型、装等、属性、提示文字，以及所属角色、服务器和接收时间。重复传输不会生成重复记录。</p></article><article class="card"><span class="label">LIMIT</span><h3>第 11 条替换最早一条</h3><p>每个版本最多保存 10 条完整记录。多个角色共用该版本的 10 条额度；被淘汰的完整记录不再保留。</p></article><article class="card"><span class="label">REOPEN</span><h3>重启后仍可查看</h3><p>关闭魔兽陪伴精灵、断开连接或切换角色，都不会清空已保存历史。列表注明历史记录，不把它当成当前背包或当前穿戴。</p></article></div>
@@ -600,10 +600,10 @@ pnpm typecheck</pre><p class="caption">前六项通过。最后一项存在上�
 <li>正常游玩累计收到第 11 条记录后，确认列表只有 10 条，最早一条已淘汰。无需专门购买物品来测试。</li>
 </ol><p class="done">演示数据不写入历史。旧版本已清空、或从未成功传入魔兽陪伴精灵的记录无法补回。此次保存不会新增装备语音播报。</p></article>
 <p class="caption">记录保存在魔兽陪伴精灵的本机用户数据目录，文件名为 <code>wow-companion-equipment-history-v1.json</code>（正式服）和 <code>wow-companion-forever-equipment-history-v1.json</code>（无限服）。写入异常会显示错误；损坏的历史文件不会被自动覆盖。实时聊天继续使用当前角色会话的桥接记录，离线历史不会冒充实时状态。</p>
-<div id="history-validation" class="note"><strong>2.5.1 本轮验证：</strong>魔兽陪伴精灵相关 Node 测试 105 项、浏览器测试 33 项通过。覆盖第 11 条淘汰、重复记录、重启恢复、跨角色与版本隔离、存储异常及离线展示。桌面类型检查、i18n 构建、全仓 lint 和桌面生产构建通过。375 像素中文截图已检查。<br><strong>全仓检查限制：</strong>根目录 typecheck 在 model-driver-mediapipe 缺少本地依赖时失败，涉及 @mediapipe/tasks-vision 等模块；桌面项目的单独类型检查通过。完整日志保存在本工作目录的 airi-equipment-history-*.log 中。</div>
-<details><summary>本轮检查命令与结果</summary><pre class="code">pnpm -F @proj-airi/i18n build — 通过
-pnpm -F @proj-airi/stage-tamagotchi typecheck — 通过
-pnpm -F @proj-airi/stage-tamagotchi build — 通过
+<div id="history-validation" class="note"><strong>2.5.1 本轮验证：</strong>魔兽陪伴精灵相关 Node 测试 105 项、浏览器测试 33 项通过。覆盖第 11 条淘汰、重复记录、重启恢复、跨角色与版本隔离、存储异常及离线展示。桌面类型检查、i18n 构建、全仓 lint 和桌面生产构建通过。375 像素中文截图已检查。<br><strong>全仓检查限制：</strong>根目录 typecheck 在 model-driver-mediapipe 缺少本地依赖时失败，涉及 @mediapipe/tasks-vision 等模块；桌面项目的单独类型检查通过。完整日志保存在本工作目录的 wow-companion-equipment-history-*.log 中。</div>
+<details><summary>本轮检查命令与结果</summary><pre class="code">pnpm -F @wow-companion/i18n build — 通过
+pnpm -F @wow-companion/stage-tamagotchi typecheck — 通过
+pnpm -F @wow-companion/stage-tamagotchi build — 通过
 pnpm lint — 通过，仓库其他文件仍有警告
 pnpm typecheck — 未通过，model-driver-mediapipe 缺少依赖
 pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-runtime.test.ts wow-companion-client.test.ts wow-companion-profiles.test.ts wow-companion-http.test.ts wow-companion-gold.test.ts wow-companion-policy.test.ts wow-companion-equipment.test.ts wow-companion-equipment-history.test.ts src/main/libs/bootkit/lifecycle.test.ts — 9 文件，105 项通过
@@ -707,7 +707,7 @@ pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project b
 <tr data-side="desktop"><td>金币账本持久化与去重</td><td><span class="tag desktop">魔兽陪伴精灵 · 2.1 新增</span></td><td>主进程保存账本，按累计计数差额入账。重复帧、重载与桥接重启不会重复累计。用整数铜币计算，保存时原子替换文件。</td><td>演示、过期或异常快照不入账。坏文件保留并报错；保存失败显示错误。邮件、交易、银行存取都体现为角色钱包流动。</td></tr>
 </tbody></table></div><p class="caption" id="count" aria-live="polite">显示全部功能</p></section>
 
-<section id="logic"><div class="section-title"><small>03 / DATA FLOW</small><h2>一次升级，如何抵达精灵</h2></div><div class="flow"><article><span class="step-no">01</span><h3>游戏确认升级</h3><p><code>PLAYER_LEVEL_UP(30)</code><br>插件更新 level 与 seq，生成带校验的新快照。</p></article><article><span class="step-no">02</span><h3>桌面读到新帧</h3><p>截图解码通过后，将 29 → 30 识别为一条 <code>level_up</code> 事件。</p></article><article><span class="step-no">03</span><h3>魔兽陪伴精灵判断时机</h3><p>检查角色会话、重复事件、时效、静音、战斗与冷却设置。</p></article><article><span class="step-no">04</span><h3>角色作出回应</h3><p>把确认的升级事实交给魔兽陪伴精灵角色，使用已配置的模型与语音表达祝贺。</p></article></div><div class="note"><strong>本机内存与传输：</strong>WoW Lua 无法直接写入供外部软件访问的共享内存。本版由插件显示编码网格，魔兽陪伴精灵管理的 Python 子进程解码后将状态保存在本机内存，通过本机 HTTP 交给魔兽陪伴精灵。<br><strong>集成的含义：</strong>正常使用只启动魔兽陪伴精灵。桥接仍是隐藏的 Python 子进程，没有改为纯 JavaScript，也没有附带 Python 解释器。源码目录中 airi 与 WOWAddons 并列；安装包通过 extraResources 包含桥接脚本。<br><strong>传输与 AI 分工：</strong>等级判断、校验和去重由代码完成。无需让视觉大模型反复识别数字；AI 负责收到事实后的表达。</div><div class="two-col"><div><h3>线上快照的简化示例</h3><pre class="code">{
+<section id="logic"><div class="section-title"><small>03 / DATA FLOW</small><h2>一次升级，如何抵达精灵</h2></div><div class="flow"><article><span class="step-no">01</span><h3>游戏确认升级</h3><p><code>PLAYER_LEVEL_UP(30)</code><br>插件更新 level 与 seq，生成带校验的新快照。</p></article><article><span class="step-no">02</span><h3>桌面读到新帧</h3><p>截图解码通过后，将 29 → 30 识别为一条 <code>level_up</code> 事件。</p></article><article><span class="step-no">03</span><h3>魔兽陪伴精灵判断时机</h3><p>检查角色会话、重复事件、时效、静音、战斗与冷却设置。</p></article><article><span class="step-no">04</span><h3>角色作出回应</h3><p>把确认的升级事实交给魔兽陪伴精灵角色，使用已配置的模型与语音表达祝贺。</p></article></div><div class="note"><strong>本机内存与传输：</strong>WoW Lua 无法直接写入供外部软件访问的共享内存。本版由插件显示编码网格，魔兽陪伴精灵管理的 Python 子进程解码后将状态保存在本机内存，通过本机 HTTP 交给魔兽陪伴精灵。<br><strong>集成的含义：</strong>正常使用只启动魔兽陪伴精灵。桥接仍是隐藏的 Python 子进程，没有改为纯 JavaScript，也没有附带 Python 解释器。源码目录中 wow-companion 与 WOWAddons 并列；安装包通过 extraResources 包含桥接脚本。<br><strong>传输与 AI 分工：</strong>等级判断、校验和去重由代码完成。无需让视觉大模型反复识别数字；AI 负责收到事实后的表达。</div><div class="two-col"><div><h3>线上快照的简化示例</h3><pre class="code">{
   "v": 3, "session": "本次登录会话",
   "account": "local-account-example",
   "moneyEpoch": "character-segment-example",
@@ -730,19 +730,19 @@ pnpm exec vitest run --config apps/stage-tamagotchi/vitest.config.ts --project b
 # 仅独立调试时使用，正常使用不需要
 .\Start-WoWCompanion.ps1 -BridgeOnly
 
-# AIRI 位于其他目录
-.\Start-WoWCompanion.ps1 -AiriPath '你的 AIRI 源码目录'
+# wow-companion 位于其他目录
+.\Start-WoWCompanion.ps1 -CompanionPath '你的 wow-companion 源码目录'
 
-# AIRI 首次安装与依赖构建
-cd I:\GameTools\airi
-pnpm install --frozen-lockfile --ignore-scripts --filter '@proj-airi/stage-tamagotchi...'
-pnpm -r --filter '@proj-airi/stage-tamagotchi^...' run build
-pnpm -F '@proj-airi/stage-tamagotchi' exec install-electron
-pnpm -F '@proj-airi/stage-tamagotchi' build
+# wow-companion 首次安装与依赖构建
+cd I:\GameTools\wow-companion
+pnpm install --frozen-lockfile --ignore-scripts --filter '@wow-companion/stage-tamagotchi...'
+pnpm -r --filter '@wow-companion/stage-tamagotchi^...' run build
+pnpm -F '@wow-companion/stage-tamagotchi' exec install-electron
+pnpm -F '@wow-companion/stage-tamagotchi' build
 
-# 修改 AIRI 源码后重建再启动；开发调试可用 Start-WoWCompanion.ps1 -Dev
+# 修改 wow-companion 源码后重建再启动；开发调试可用 Start-WoWCompanion.ps1 -Dev
 
-# 停止独立调试启动的桥接；AIRI 自己启动的桥接随关闭连接或退出 AIRI 停止
+# 停止独立调试启动的桥接；wow-companion 自己启动的桥接随关闭连接或退出 wow-companion 停止
 I:\GameTools\WOWAddons\WoWCompanionBridge\stop.ps1</pre></details></section>
 
 <section id="user-tasks">
@@ -762,7 +762,7 @@ I:\GameTools\WOWAddons\WoWCompanionBridge\stop.ps1</pre></details></section>
 
 <article class="task" id="task-game"><span class="task-label">02 · 必做 · 需要你登录正式服角色</span><h3>启用插件，并确认黑白网格正在更新</h3>
 <ol><li>使用正式服插件 2.9.0，并在游戏中执行 <code>/reload</code> 加载。首次安装或新增模块时，完整退出并重新启动游戏。配套桌面和桥接版本为 2.10.0。</li>
-<li>在插件列表勾选 <strong>魔兽陪伴精灵 / 魔兽陪伴精灵桥接</strong>（英文名 <code>WoW Companion / AIRI Bridge</code>）。安装位置是 <code>I:\Game\World of Warcraft\_retail_\Interface\AddOns\WoWMapCompanion</code>，无需再次复制文件。</li>
+<li>在插件列表勾选 <strong>魔兽陪伴精灵 / 魔兽陪伴精灵桥接</strong>（英文名 <code>WoW Companion / wow-companion Bridge</code>）。安装位置是 <code>I:\Game\World of Warcraft\_retail_\Interface\AddOns\WoWMapCompanion</code>，无需再次复制文件。</li>
 <li>登录角色，确认只显示黑白数据传输码，地图、角色和金币文字面板已经消失。在聊天框依次输入下方两条命令，每条输入后按回车。</li></ol>
 <pre class="code">/wowc selftest
 /wowc status</pre>
@@ -828,7 +828,7 @@ I:\GameTools\WOWAddons\WoWCompanionBridge\stop.ps1</pre></details></section>
 <li><strong>自然发生收支时核对：</strong>记录页面当前累计数。在正常游玩获得金币后核对流入增量，正常修理或消费后核对流出增量。净变化应等于流入减流出。无需为了验收专门花钱或转账。</li>
 <li><strong>汇总更多角色和账号：</strong>依次登录你希望纳入统计的角色，保持网格可见并等待实时连接。同账号的角色出现在同一组；其他账号分别建组。未登录过的角色不会自动出现。</li>
 <li><strong>核对持久化：</strong>记下累计数，游戏输入 <code>/reload</code>，再正常退出并启动魔兽陪伴精灵。没有发生新收支时，累计数应保持一致。演示模式不会加入金币账本，离线时仍可查看历史汇总。</li>
-<li><strong>备份与排错：</strong>先正常退出 WoW 和魔兽陪伴精灵，再备份游戏 <code>_retail_\WTF\Account\你的账号目录\SavedVariables\WoWMapCompanion.lua</code> 与魔兽陪伴精灵用户数据目录中的金币账本。若页面显示账本读取或保存错误，先保留原文件和错误信息，不要清空重建。文件名为 <code>wow-companion-gold-v1.json</code>，位于魔兽陪伴精灵用户数据根目录。本机源码版路径为 <code>C:\Users\10413\AppData\Roaming\@proj-airi\stage-tamagotchi\wow-companion-gold-v1.json</code>。使用其他安装版或自定义数据目录时，以实际目录为准；勿把整个用户目录中的模型配置上传。</li></ol>
+<li><strong>备份与排错：</strong>先正常退出 WoW 和魔兽陪伴精灵，再备份游戏 <code>_retail_\WTF\Account\你的账号目录\SavedVariables\WoWMapCompanion.lua</code> 与魔兽陪伴精灵用户数据目录中的金币账本。若页面显示账本读取或保存错误，先保留原文件和错误信息，不要清空重建。文件名为 <code>wow-companion-gold-v1.json</code>，位于魔兽陪伴精灵用户数据根目录。本机源码版路径为 <code>C:\Users\10413\AppData\Roaming\@wow-companion\stage-tamagotchi\wow-companion-gold-v1.json</code>。使用其他安装版或自定义数据目录时，以实际目录为准；勿把整个用户目录中的模型配置上传。</li></ol>
 <p class="done">成功标志：余额一致，收入和支出分别增加，重载不重复，同账号多角色归组，重新打开魔兽陪伴精灵后统计和账号备注仍在。</p><p class="caption">计数起点是插件开始观察金币变化的时间。历史财富、插件停用期间的交易和未保存的崩溃前变化不会自动补齐。</p></article>
 
 
@@ -836,7 +836,7 @@ I:\GameTools\WOWAddons\WoWCompanionBridge\stop.ps1</pre></details></section>
 <article class="task" id="task-help"><span class="task-label">排错 · 卡在哪一步，就反馈那一步</span><h3>出现问题时，按现象缩小范围</h3>
 <div class="table-wrap"><table class="troubleshooting"><caption class="sr-only">协助验收常见问题</caption><thead><tr><th>看到的现象</th><th>先做什么</th><th>仍不成功时提供</th></tr></thead><tbody>
 <tr><td>本机网页打不开 / 桥接服务未连接</td><td>先确认新版魔兽陪伴精灵正在运行，陪伴连接已开启并保存，再看连接、采集状态与错误。关闭连接或退出魔兽陪伴精灵后，自动桥接停止，网页打不开正常。</td><td>魔兽陪伴精灵连接状态、错误文字与启动方式。</td></tr>
-<tr><td>找不到 Python / 版本不足 / 缺少桥接资源</td><td>确认本机有 Python 3.10+。源码版保持 airi 与 WOWAddons 并列；安装版需包含桥接脚本。修复后正常退出并重新启动魔兽陪伴精灵。</td><td>具体错误、Python 版本、魔兽陪伴精灵与桥接目录位置。</td></tr>
+<tr><td>找不到 Python / 版本不足 / 缺少桥接资源</td><td>确认本机有 Python 3.10+。源码版保持 wow-companion 与 WOWAddons 并列；安装版需包含桥接脚本。修复后正常退出并重新启动魔兽陪伴精灵。</td><td>具体错误、Python 版本、魔兽陪伴精灵与桥接目录位置。</td></tr>
 <tr><td>启动失败重试 / 端口被不兼容服务占用</td><td>保留错误和日志。核对占用对应端口（正式服 18765、无限服 18766）的程序，由其原启动方式退出。修复后等待自动重试，或关闭再开启陪伴连接。不要按端口批量结束未知进程。</td><td>连接状态、报错文字、日志末尾相关内容。</td></tr>
 <tr><td>等待游戏 / 网格模糊 / 校验失败</td><td>确认遥测开启、暂停关闭、游戏可见；核对桌面坐标、每格大小和遮挡。若有灰边或背景色混入，先切到窗口模式再切回全屏（窗口化），使用原生分辨率，输入 <code>/reload</code> 后重新校准并刷新预览。</td><td><code>/wowc status</code> 输出、网格与采集预览、分辨率及缩放信息。</td></tr>
 <tr><td>画面已过期</td><td>恢复游戏渲染并露出网格，等待新心跳；检查是否最小化、切屏或出现加载画面。</td><td>停更前做了什么、持续多久、当时的窗口/显示器布局。</td></tr>
@@ -851,7 +851,7 @@ I:\GameTools\WOWAddons\WoWCompanionBridge\stop.ps1</pre></details></section>
 游戏版本（如涉及插件）：
 显示器：主屏/副屏；分辨率 __；Windows 缩放 __；游戏窗口模式 __
 /wowc status 输出（如涉及采集）：
-AIRI 连接状态与错误：
+wow-companion 连接状态与错误：
 采集状态：真实在线 / 等待 / 过期 / 演示 / 未连接
 坐标与尺寸：X=__，Y=__，每格=__，轮询=__
 普通文字聊天：成功/失败；发声试听：成功/失败/未配置
@@ -872,7 +872,7 @@ AIRI 连接状态与错误：
 
 
 
-<section id="files"><div class="section-title"><small>07 / DELIVERABLES</small><h2>代码与交付文件</h2></div><div class="files"><article class="file"><a href="WoWForeverCompanion-1.9.0.zip">无限服插件 ZIP · 1.9.0</a><p>独立插件；<a href="WoWForeverCompanion/README.md">安装与命令说明</a>。客户端开放后手动复制，当前未安装到任何游戏目录。</p></article><article class="file"><a href="WoWMapCompanion/README.md">WoWMapCompanion/</a><p>正式服插件 2.12.0 源码、安装说明、命令与 Lua 测试。</p></article><article class="file"><a href="WoWCompanionBridge/README.md">WoWCompanionBridge/</a><p>本机采集服务、校准页、启动/停止脚本、测试；最近 200 条事件保存在内存，重启清空。</p></article><article class="file"><a href="../airi/apps/stage-tamagotchi/src/renderer/pages/settings/wow-companion.vue">I:\GameTools\airi</a><p>在用户下载的魔兽陪伴精灵源码上直接实现。设置路由：/settings/wow-companion（正式服）、/settings/wow-companion-forever（无限服）。</p></article><article class="file"><a href="WoWCompanion-PROTOCOL.md">WoWCompanion-PROTOCOL.md</a><p>字节布局、心跳规则、快照、HTTP 边界和采集条件。</p></article><article class="file"><a href="Install-WoWCompanion.ps1">Install-WoWCompanion.ps1</a><p>部署正式服插件，保存已有版本的本机备份。</p></article><article class="file"><a href="Start-WoWCompanion.cmd">Start-WoWCompanion.cmd</a><p>正常模式只启动魔兽陪伴精灵，由魔兽陪伴精灵自动管理桥接；运行日志在 logs/。开发模式用 -Dev，独立采集调试用 -BridgeOnly。</p></article></div><p class="caption">历史正式服 2.8.0 更新前备份：<code>backups/WoWMapCompanion-20261025-125952-986/</code>。<a href="WoWMapCompanion-2.12.0.zip">下载正式服插件 2.12.0</a> · <a href="WoWCompanion-2.20.0-source.zip">最新完整二开源码 2.20.0</a>（含当前地图坐标与已拉取的新功能；桥接 2.12.0，不含魔兽陪伴精灵上游全仓和依赖）。</p><p class="caption">魔兽陪伴精灵源码基线：<code>747d4f68aa42180671de3071fb78d5e6129433bd</code>。本页完全离线，无外部字体或脚本。<a href="https://github.com/moeru-ai/airi">魔兽陪伴精灵上游项目 ↗</a></p></section>
+<section id="files"><div class="section-title"><small>07 / DELIVERABLES</small><h2>代码与交付文件</h2></div><div class="files"><article class="file"><a href="WoWForeverCompanion-1.9.0.zip">无限服插件 ZIP · 1.9.0</a><p>独立插件；<a href="WoWForeverCompanion/README.md">安装与命令说明</a>。客户端开放后手动复制，当前未安装到任何游戏目录。</p></article><article class="file"><a href="WoWMapCompanion/README.md">WoWMapCompanion/</a><p>正式服插件 2.12.0 源码、安装说明、命令与 Lua 测试。</p></article><article class="file"><a href="WoWCompanionBridge/README.md">WoWCompanionBridge/</a><p>本机采集服务、校准页、启动/停止脚本、测试；最近 200 条事件保存在内存，重启清空。</p></article><article class="file"><a href="../wow-companion/apps/stage-tamagotchi/src/renderer/pages/settings/wow-companion.vue">I:\GameTools\wow-companion</a><p>在用户下载的魔兽陪伴精灵源码上直接实现。设置路由：/settings/wow-companion（正式服）、/settings/wow-companion-forever（无限服）。</p></article><article class="file"><a href="WoWCompanion-PROTOCOL.md">WoWCompanion-PROTOCOL.md</a><p>字节布局、心跳规则、快照、HTTP 边界和采集条件。</p></article><article class="file"><a href="Install-WoWCompanion.ps1">Install-WoWCompanion.ps1</a><p>部署正式服插件，保存已有版本的本机备份。</p></article><article class="file"><a href="Start-WoWCompanion.cmd">Start-WoWCompanion.cmd</a><p>正常模式只启动魔兽陪伴精灵，由魔兽陪伴精灵自动管理桥接；运行日志在 logs/。开发模式用 -Dev，独立采集调试用 -BridgeOnly。</p></article></div><p class="caption">历史正式服 2.8.0 更新前备份：<code>backups/WoWMapCompanion-20261025-125952-986/</code>。<a href="WoWMapCompanion-2.12.0.zip">下载正式服插件 2.12.0</a> · <a href="WoWCompanion-2.20.0-source.zip">最新完整二开源码 2.20.0</a>（含当前地图坐标与已拉取的新功能；桥接 2.12.0，不含魔兽陪伴精灵上游全仓和依赖）。</p><p class="caption">魔兽陪伴精灵源码基线：<code>747d4f68aa42180671de3071fb78d5e6129433bd</code>。本页完全离线，无外部字体或脚本。<a href="https://github.com/moeru-ai/airi">魔兽陪伴精灵上游项目 ↗</a></p></section>
 <footer><span>魔兽陪伴精灵 · 实现说明 · 2026.10.25</span><span>游戏事实交给代码，陪伴表达交给角色。</span></footer>
 </main>
 <script>

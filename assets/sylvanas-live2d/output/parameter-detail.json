@@ -1,9 +1,9 @@
 {
   "kind": "Real Cubism Core UV, triangle and selected parameter sample inspection",
   "ok": true,
-  "modelSettingsPath": "E:/PythonWorkspace/wow-airi-companion/assets/sylvanas-live2d/output/runtime/sylvanas-chibi-v1.model3.json",
+  "modelSettingsPath": "E:/PythonWorkspace/wow-companion/assets/sylvanas-live2d/output/runtime/sylvanas-chibi-v1.model3.json",
   "modelSettingsSha256": "33b869f4433d4a3ed8c04d2e6fff516fe4cf72e6e4a850513b73736afe2b8a80",
-  "mocPath": "E:\\PythonWorkspace\\wow-airi-companion\\assets\\sylvanas-live2d\\output\\runtime\\sylvanas-chibi-v1.moc3",
+  "mocPath": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\output\\runtime\\sylvanas-chibi-v1.moc3",
   "mocSha256": "d81927bbb184292cf461c8f744697a00e6f0a46d0f75c5d48223e99359e60455",
   "coreScriptPath": "D:/CodexData/visualizations/2026/10/28/01a180d2-2bfb-70d3-802b-10423a349d51/core-validation/live2dcubismcore.min.js",
   "coreSha256": "944988f1523c9f888afe3611b630121ff503ea6246971d2eeee76f45cbfb8004",
@@ -4968,7 +4968,7 @@
   ],
   "limits": [
     "Only the explicitly supplied Core script identified by its SHA-256 was tested.",
-    "No browser rendering, AIRI import/persistence, motion playback, lip-sync timing, alpha-texture sampling, or combined parameter states were tested."
+    "No browser rendering, wow-companion import/persistence, motion playback, lip-sync timing, alpha-texture sampling, or combined parameter states were tested."
   ],
   "inputsUnchanged": true
 }

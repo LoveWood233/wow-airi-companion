@@ -1,7 +1,7 @@
 {
   "kind": "Cubism Core parsing and individual parameter-boundary inspection",
   "ok": true,
-  "modelSettingsPath": "E:\\PythonWorkspace\\wow-airi-companion\\assets\\sylvanas-live2d\\output\\v2\\runtime\\sylvanas-chibi-v2.model3.json",
+  "modelSettingsPath": "E:\\PythonWorkspace\\wow-companion\\assets\\sylvanas-live2d\\output\\v2\\runtime\\sylvanas-chibi-v2.model3.json",
   "coreScriptPath": "D:\\CodexData\\visualizations\\2026\\10\\28\\01a180d2-2bfb-70d3-802b-10423a349d51\\core-validation\\live2dcubismcore.min.js",
   "coreSourceUrlProvidedByCaller": null,
   "coordinateAndColorTolerance": 1e-7,
@@ -15,7 +15,7 @@
     "Each parameter is tested at its minimum and maximum with all other parameters at their defaults.",
     "Interior keyforms and combined parameter states are not tested.",
     "Changed drawable data does not prove an acceptable visible gesture.",
-    "No AIRI import, persistence, rendering, motion playback, physics or speech timing is tested."
+    "No wow-companion import, persistence, rendering, motion playback, physics or speech timing is tested."
   ],
   "fileReferences": [
     {
@@ -36,12 +36,12 @@
       "sha256": "8869283efc9f60d57a1e2faccf8c8a8fb91db5ef1981e0bf80410d09f5298c64"
     },
     {
-      "relativePath": "motions/airi-idle-companion.motion3.json",
+      "relativePath": "motions/wow-companion-idle-companion.motion3.json",
       "bytes": 11815,
       "sha256": "8a5af546d21b23d8e11c69a0239f69d50f86360b172ee7b6b00726fa951bc981"
     },
     {
-      "relativePath": "motions/airi-yawn.motion3.json",
+      "relativePath": "motions/wow-companion-yawn.motion3.json",
       "bytes": 3232,
       "sha256": "775815bfcd08f818da816f57eaadeec54d301d1fbe93c9fc33409b02c2adc52b"
     }

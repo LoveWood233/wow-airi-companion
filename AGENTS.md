@@ -1,11 +1,11 @@
 # 项目位置
 
-本仓库是“魔兽陪伴精灵”的唯一开发目录：`I:\GameTools\wow-airi-companion`。
+本仓库是“魔兽陪伴精灵”的唯一开发目录：`E:\PythonWorkspace\wow-companion`。
 
-- 桌面源码和依赖位于 `airi/`。
+- 桌面源码和依赖位于 `wow-companion/`。
 - 游戏插件、桥接、数据中台、交付脚本和说明位于 `WOWAddons/`。
-- 在 `airi/` 中工作时，遵循该目录的 `AGENTS.md`。
-- 后续源码修改、构建和打包均在本仓库执行。不要重新创建 `I:\GameTools\airi`，也不要将依赖链接指向旧开发目录。
+- 在 `wow-companion/` 中工作时，遵循该目录的 `AGENTS.md`。
+- 后续源码修改、构建和打包均在本仓库执行，不要将依赖链接指向旧开发目录。
 - `I:\GameTools\WOWAddons` 保留旧入口兼容用途。实际开发与启动目标使用本仓库。
 - `backups/`、`logs/`、依赖、构建产物和本机配置不提交到 Git。
 

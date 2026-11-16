@@ -1,22 +1,22 @@
 
- RUN  v4.1.11 E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d
+ RUN  v4.1.11 E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d
 
  ❯ |node| src/controls/manifest.test.ts (0 test)
  ❯ |node| src/utils/opfs-loader.test.ts (0 test)
  ❯ |node| src/utils/live2d-validator.test.ts (0 test)
 (!) Failed to run dependency scan. Skipping dependency pre-bundling. Error: The following dependencies are imported but could not be resolved:
 
-  @pixi/app (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
-  @pixi/sprite (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
-  @pixi/extensions (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
-  @pixi/ticker (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
-  @pixi/core (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.ts)
-  @pixi/constants (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.ts)
-  es-toolkit (imported by E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/filters/screen-ambient-light.ts)
+  @pixi/app (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
+  @pixi/sprite (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
+  @pixi/extensions (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
+  @pixi/ticker (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.browser.test.ts)
+  @pixi/core (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.ts)
+  @pixi/constants (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.ts)
+  es-toolkit (imported by E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/filters/screen-ambient-light.ts)
 
 Are they installed?
-    at file:///C:/Users/10413/AppData/Local/Temp/wow-airi-knowledge-validation-20261028/node_modules/vite/dist/node/chunks/node.js:28519:33
-    at async file:///C:/Users/10413/AppData/Local/Temp/wow-airi-knowledge-validation-20261028/node_modules/vite/dist/node/chunks/node.js:35839:15
+    at file:///C:/Users/10413/AppData/Local/Temp/wow-wow-companion-knowledge-validation-20261028/node_modules/vite/dist/node/chunks/node.js:28519:33
+    at async file:///C:/Users/10413/AppData/Local/Temp/wow-wow-companion-knowledge-validation-20261028/node_modules/vite/dist/node/chunks/node.js:35839:15
  ❯ |node| src/utils/live2d-zip-loader.test.ts (0 test)
  ❯ |node| src/composables/live2d/motion-control-spring.test.ts (0 test)
  ❯ |node| src/stores/motion-control.test.ts (0 test)
@@ -28,7 +28,7 @@ Are they installed?
 ⎯⎯⎯⎯⎯⎯ Failed Suites 7 ⎯⎯⎯⎯⎯⎯⎯
 
  FAIL  |node| src/controls/manifest.test.ts [ src/controls/manifest.test.ts ]
-Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/controls/manifest.test.ts
+Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/controls/manifest.test.ts
  ❯ src/controls/manifest.test.ts:1:1
       1| import JSZip from 'jszip'
        | ^
@@ -38,11 +38,11 @@ Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-com
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/9]⎯
 
  FAIL  |node| src/stores/motion-control.test.ts [ src/stores/motion-control.test.ts ]
-Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/stores/motion-control.ts
+Error: Cannot find package '@wow-companion/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/stores/motion-control.ts
  ❯ src/stores/motion-control.ts:3:1
-      1| import type { Pose } from '@proj-airi/model-driver-magic-live2d'
+      1| import type { Pose } from '@wow-companion/model-driver-magic-live2d'
       2|
-      3| import { neutralPose } from '@proj-airi/model-driver-magic-live2d'
+      3| import { neutralPose } from '@wow-companion/model-driver-magic-live2d'
        | ^
       4| import { useBroadcastChannel } from '@vueuse/core'
       5| import { defineStore } from 'pinia'
@@ -51,7 +51,7 @@ Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from 
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/9]⎯
 
  FAIL  |node| src/utils/live2d-validator.test.ts [ src/utils/live2d-validator.test.ts ]
-Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/utils/live2d-validator.test.ts
+Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/utils/live2d-validator.test.ts
  ❯ src/utils/live2d-validator.test.ts:1:1
       1| import JSZip from 'jszip'
        | ^
@@ -61,7 +61,7 @@ Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-com
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/9]⎯
 
  FAIL  |node| src/utils/live2d-zip-loader.test.ts [ src/utils/live2d-zip-loader.test.ts ]
-Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/utils/live2d-zip-loader.test.ts
+Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/utils/live2d-zip-loader.test.ts
  ❯ src/utils/live2d-zip-loader.test.ts:1:1
       1| import JSZip from 'jszip'
        | ^
@@ -71,7 +71,7 @@ Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-com
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/9]⎯
 
  FAIL  |node| src/utils/opfs-loader.test.ts [ src/utils/opfs-loader.test.ts ]
-Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/utils/opfs-loader.test.ts
+Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/utils/opfs-loader.test.ts
  ❯ src/utils/opfs-loader.test.ts:1:1
       1| import JSZip from 'jszip'
        | ^
@@ -81,11 +81,11 @@ Error: Cannot find package 'jszip' imported from E:/PythonWorkspace/wow-airi-com
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/9]⎯
 
  FAIL  |node| src/composables/live2d/motion-control-spring.test.ts [ src/composables/live2d/motion-control-spring.test.ts ]
-Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/stores/motion-control.ts
+Error: Cannot find package '@wow-companion/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/stores/motion-control.ts
  ❯ src/stores/motion-control.ts:3:1
-      1| import type { Pose } from '@proj-airi/model-driver-magic-live2d'
+      1| import type { Pose } from '@wow-companion/model-driver-magic-live2d'
       2|
-      3| import { neutralPose } from '@proj-airi/model-driver-magic-live2d'
+      3| import { neutralPose } from '@wow-companion/model-driver-magic-live2d'
        | ^
       4| import { useBroadcastChannel } from '@vueuse/core'
       5| import { defineStore } from 'pinia'
@@ -94,11 +94,11 @@ Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from 
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/9]⎯
 
  FAIL  |node| src/composables/live2d/motion-manager.test.ts [ src/composables/live2d/motion-manager.test.ts ]
-Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/stores/motion-control.ts
+Error: Cannot find package '@wow-companion/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/stores/motion-control.ts
  ❯ src/stores/motion-control.ts:3:1
-      1| import type { Pose } from '@proj-airi/model-driver-magic-live2d'
+      1| import type { Pose } from '@wow-companion/model-driver-magic-live2d'
       2|
-      3| import { neutralPose } from '@proj-airi/model-driver-magic-live2d'
+      3| import { neutralPose } from '@wow-companion/model-driver-magic-live2d'
        | ^
       4| import { useBroadcastChannel } from '@vueuse/core'
       5| import { defineStore } from 'pinia'
@@ -111,11 +111,11 @@ Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from 
 
  FAIL  |node| src/composables/live2d/eye-tracking.test.ts > useLive2DEyeFocusFor > maps a plain tracking source into Live2D render coordinates
  FAIL  |node| src/composables/live2d/eye-tracking.test.ts > useLive2DEyeFocusFor > returns an off-canvas focus target when tracking source is absent
-Error: Cannot find package '@proj-airi/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d/src/stores/motion-control.ts
+Error: Cannot find package '@wow-companion/model-driver-magic-live2d' imported from E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d/src/stores/motion-control.ts
  ❯ src/stores/motion-control.ts:3:1
-      1| import type { Pose } from '@proj-airi/model-driver-magic-live2d'
+      1| import type { Pose } from '@wow-companion/model-driver-magic-live2d'
       2|
-      3| import { neutralPose } from '@proj-airi/model-driver-magic-live2d'
+      3| import { neutralPose } from '@wow-companion/model-driver-magic-live2d'
        | ^
       4| import { useBroadcastChannel } from '@vueuse/core'
       5| import { defineStore } from 'pinia'
@@ -138,7 +138,7 @@ Error: browserType.launch: Executable doesn't exist at C:\Users\10413\AppData\Lo
 ║                                                            ║
 ║ <3 Playwright Team                                         ║
 ╚════════════════════════════════════════════════════════════╝
- ❯ C:/Users/10413/AppData/Local/Temp/wow-airi-knowledge-validation-20261028/node_modules/@vitest/browser-playwright/dist/index.js:941:55
+ ❯ C:/Users/10413/AppData/Local/Temp/wow-wow-companion-knowledge-validation-20261028/node_modules/@vitest/browser-playwright/dist/index.js:941:55
 
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
 Serialized Error: { log: [] }
@@ -160,19 +160,19 @@ error during close browserType.launch: Executable doesn't exist at C:\Users\1041
 ║                                                            ║
 ║ <3 Playwright Team                                         ║
 ╚════════════════════════════════════════════════════════════╝
-    at C:\Users\10413\AppData\Local\Temp\wow-airi-knowledge-validation-20261028\node_modules\@vitest\browser-playwright\dist\index.js:941:55 {
+    at C:\Users\10413\AppData\Local\Temp\wow-wow-companion-knowledge-validation-20261028\node_modules\@vitest\browser-playwright\dist\index.js:941:55 {
   log: [],
   name: 'Error',
   type: 'Unhandled Error',
   stacks: [
     {
       method: '',
-      file: 'C:/Users/10413/AppData/Local/Temp/wow-airi-knowledge-validation-20261028/node_modules/@vitest/browser-playwright/dist/index.js',
+      file: 'C:/Users/10413/AppData/Local/Temp/wow-wow-companion-knowledge-validation-20261028/node_modules/@vitest/browser-playwright/dist/index.js',
       line: 941,
       column: 55
     }
   ]
 }
 undefined
-E:\PythonWorkspace\wow-airi-companion\airi\packages\stage-ui-live2d:
+E:\PythonWorkspace\wow-companion\wow-companion\packages\stage-ui-live2d:
 [ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command failed with exit code 1: vitest run

@@ -2,12 +2,12 @@
 
 日期：2026-11-01。
 
-发布仓库：`LoveWood233/wow-airi-companion`，分支 `main`。
-同步来源：`I:\GameTools\WOWAddons`。发布工作区：`I:\GameTools\wow-airi-companion`。
+发布仓库：`LoveWood233/wow-companion`，分支 `main`。
+同步来源：`I:\GameTools\WOWAddons`。发布工作区：`I:\GameTools\wow-companion`。
 
 ## 提交内容
 
-- 新增 [游戏插件与 AIRI 通信说明](wow-addon-airi-communication.md)，并在根 README、两服插件、桥接和宏导入说明中添加入口。
+- 新增 [游戏插件与 wow-companion 通信说明](wow-addon-wow-companion-communication.md)，并在根 README、两服插件、桥接和宏导入说明中添加入口。
 - 同步正式服插件 2.19.0、无限服插件 1.17.0、桥接 2.19.0 的源文件、测试和合成测试样本。
 - 同步离线历史、背包库存、任务、天赋及相关分片协议。无限服同时包含区域等级提示的已有实现。
 - 宏导入插件 1.0.0 和早期外部情报服务代码已经在仓库中，本次核对与本机一致。
@@ -27,9 +27,9 @@
 | `WOWAddons/WoWMapCompanion`：`python -m unittest discover -s tests -q` | 217 项通过 |
 | `WOWAddons/WoWForeverCompanion`：`python -m unittest discover -s tests -q` | 224 项通过 |
 | `WOWAddons/WoWCompanionBridge`：`python -m unittest discover -s . -q` | 274 项通过 |
-| AIRI 桌面工作区：`pnpm exec vitest run --project=node wow-companion-client.test.ts wow-companion-runtime.test.ts wow-companion-gold.test.ts wow-companion-loadouts.test.ts wow-companion-level-history.test.ts` | 85 项通过，9 项按测试运行条件跳过 |
-| 实际 Lua 帧 → 当前 Python `CompanionState` → AIRI `bridgeSchema` | 两服均接受，状态均为 `live`，来源均为 `screen` |
-| AIRI 根目录：`pnpm lint` | 0 错误，670 个现有警告 |
+| wow-companion 桌面工作区：`pnpm exec vitest run --project=node wow-companion-client.test.ts wow-companion-runtime.test.ts wow-companion-gold.test.ts wow-companion-loadouts.test.ts wow-companion-level-history.test.ts` | 85 项通过，9 项按测试运行条件跳过 |
+| 实际 Lua 帧 → 当前 Python `CompanionState` → wow-companion `bridgeSchema` | 两服均接受，状态均为 `live`，来源均为 `screen` |
+| wow-companion 根目录：`pnpm lint` | 0 错误，670 个现有警告 |
 | 新文档本地链接、各 TOC 所列文件 | 全部存在 |
 | 改动文件的密钥与运行数据筛查 | 未发现密钥字面量或运行数据文件 |
 | Git 差异空白检查 | 通过 |
@@ -42,7 +42,7 @@ pnpm 命令均带 `--config.verify-deps-before-run=false`，避免检查时自�
 
 ## 实现边界
 
-本次同步保持主心跳 v3 和 WCP1/WCF1 帧边界。新增数据模块不代表 AIRI 界面已经消费了所有字段。
-插件的 `snapshotJSON` 离线保存已包含在源码中，但当前仓库 AIRI 角色服务尚未扫描 SavedVariables 并自动补录。
+本次同步保持主心跳 v3 和 WCP1/WCF1 帧边界。新增数据模块不代表 wow-companion 界面已经消费了所有字段。
+插件的 `snapshotJSON` 离线保存已包含在源码中，但当前仓库 wow-companion 角色服务尚未扫描 SavedVariables 并自动补录。
 文档明确区分插件存档、桥接接收与桌面消费，未把其他本地开发成果写成已发布桌面能力。
 没有执行真实游戏画面、输入法、窗口焦点和语音设备验收。

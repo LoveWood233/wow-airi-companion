@@ -1,6 +1,6 @@
 import { Ticker } from '@pixi/ticker'
-import 'airi-live2d-zip-loader'
-import { loadLive2DModelPreview } from 'airi-live2d-preview'
+import 'wow-companion-live2d-zip-loader'
+import { loadLive2DModelPreview } from 'wow-companion-live2d-preview'
 
 window.live2dValidation = {
   ready: true,

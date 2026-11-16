@@ -48,18 +48,18 @@
 
 日志：`I:/GameTools/WOWAddons/logs/setup-*.log`。截图保存在 `output/first-use-guide`。
 
-复现命令（工作目录 `I:/GameTools/airi`）：
+复现命令（工作目录 `I:/GameTools/wow-companion`）：
 
 ```powershell
 node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-setup-files.test.ts wow-companion-runtime.test.ts
 node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-setup-checks.browser.test.ts wow-guide.browser.test.ts use-wow-guide-startup.browser.test.ts
-pnpm --config.verify-deps-before-run=false -F @proj-airi/i18n build
-pnpm --config.verify-deps-before-run=false -F @proj-airi/i18n typecheck
-pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi typecheck
-pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi build
+pnpm --config.verify-deps-before-run=false -F @wow-companion/i18n build
+pnpm --config.verify-deps-before-run=false -F @wow-companion/i18n typecheck
+pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi typecheck
+pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi build
 pnpm --config.verify-deps-before-run=false lint
 pnpm --config.verify-deps-before-run=false typecheck
 ```
 
-新构建在 `I:/GameTools/airi/apps/stage-tamagotchi/out`。正常重启陪伴精灵后加载。
+新构建在 `I:/GameTools/wow-companion/apps/stage-tamagotchi/out`。正常重启陪伴精灵后加载。
 用户自己的模型连接、输出设备及真实角色画面，以检查卡中的实际测试结果为准。

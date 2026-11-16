@@ -1,6 +1,6 @@
 # 希尔瓦娜斯卡通陪伴形象 v0.3
 
-可手动导入 AIRI 的 Spine 4.2 角色包，包含 12 根骨骼、9 个网格、2 张贴图和 19 个动作。
+可手动导入 wow-companion 的 Spine 4.2 角色包，包含 12 根骨骼、9 个网格、2 张贴图和 19 个动作。
 
 [下载导入 ZIP](output/sylvanas-companion.spine.zip) · [全身立绘](output/portrait.png) · [握弓近景](output/grip-closeup-idle.png)
 
@@ -8,10 +8,10 @@
 
 v0.3 使用闭合持弓手，按贴图中的拳心和弓柄中心对齐。手指覆盖握柄，弓与手共同跟随前臂运动。预览提供“握弓近景”，可以检查动作中的接触关系。
 
-## 导入 AIRI
+## 导入 wow-companion
 
 1. 下载 `output/sylvanas-companion.spine.zip`，保持 ZIP 完整。
-2. 在 AIRI 设置 → 模型 → 模型选择器中选择 Spine，导入 ZIP。
+2. 在 wow-companion 设置 → 模型 → 模型选择器中选择 Spine，导入 ZIP。
 3. 选择该角色，皮肤使用 `default`，待机动作使用 `idle`。
 4. 建议动画速度 1.0、混合时长 0.2–0.3 秒、最高帧率 60。
 
@@ -19,9 +19,9 @@ v0.3 使用闭合持弓手，按贴图中的拳心和弓柄中心对齐。手指
 
 ### 透明混合模式
 
-两张 PNG 使用 straight alpha，atlas 页面均标为 `pma: false`。本仓库当前 AIRI 默认使用 premultiplied alpha，模型设置页没有对应开关。
+两张 PNG 使用 straight alpha，atlas 页面均标为 `pma: false`。本仓库当前 wow-companion 默认使用 premultiplied alpha，模型设置页没有对应开关。
 
-首次接入时，在 AIRI 渲染窗口开发者工具控制台执行，然后重启 AIRI：
+首次接入时，在 wow-companion 渲染窗口开发者工具控制台执行，然后重启 wow-companion：
 
 ```js
 localStorage.setItem('settings/spine/premultiplied-alpha', 'false')
@@ -38,7 +38,7 @@ cd assets/sylvanas-companion
 pnpm install --frozen-lockfile --ignore-scripts
 pnpm build
 pnpm validate
-pnpm validate:airi
+pnpm validate:wow-companion
 pnpm preview:bundle
 python tools/serve-preview.py
 ```
@@ -47,7 +47,7 @@ python tools/serve-preview.py
 
 `pnpm build` 生成散装 JSON、atlas、PNG 和导入 ZIP。预览 bundle、依赖、录像以及散装输出不提交到 Git；导入 ZIP、审阅 PNG 和验证报告保留在仓库中。
 
-自动陪伴调度属于本地预览。导入 AIRI 后，额外互动动作需要由应用事件触发。尚未在完整 AIRI Electron 应用中完成端到端导入验收。
+自动陪伴调度属于本地预览。导入 wow-companion 后，额外互动动作需要由应用事件触发。尚未在完整 wow-companion Electron 应用中完成端到端导入验收。
 
 ## 动作
 
@@ -64,7 +64,7 @@ python tools/serve-preview.py
 | think / question / curious | 思考 / 疑问 / 好奇 |
 | surprise / awkward | 惊讶 / 害羞 |
 
-AIRI 情绪映射：`happy → celebrate`，`surprised → surprise`，`neutral → idle`。眼睛和嘴仍在头部贴图内，没有独立眨眼、口型、面捕或 3D 转身；情绪通过身体姿态表达。
+wow-companion 情绪映射：`happy → celebrate`，`surprised → surprise`，`neutral → idle`。眼睛和嘴仍在头部贴图内，没有独立眨眼、口型、面捕或 3D 转身；情绪通过身体姿态表达。
 
 ## 制作源文件
 
@@ -76,7 +76,7 @@ AIRI 情绪映射：`happy → celebrate`，`surprised → surprise`，`neutral 
 - `source/grip-landmarks.json`：人工定位的肩、肘、拳心像素坐标及弓柄 UV。
 - `tools/build-rig.mjs`：构建骨骼、动画、图集和 ZIP。
 - `tools/validate-rig.mjs`：检查格式、网格、动作、握持关系和 ZIP。
-- `tools/check-airi-loader.mjs`：直接编译本仓库的 AIRI ZIP loader，验证两张贴图均可解析。
+- `tools/check-wow-companion-loader.mjs`：直接编译本仓库的 wow-companion ZIP loader，验证两张贴图均可解析。
 
 正常重建只使用已保存的网格数据，无需 Python 图像库。如果修改握弓手贴图或标记点，先安装 Pillow、NumPy，再执行 `python tools/prepare-grip-region.py` 更新右臂网格，随后重新构建和验证。
 
@@ -89,9 +89,9 @@ AIRI 情绪映射：`happy → celebrate`，`surprised → surprise`，`neutral 
 - 握点按实际渲染网格三角形插值计算，不用骨骼原点代替手掌接触位置。
 - 禁止弓相对闭合持弓手独立运动，动作首尾恢复，待机循环闭合。
 - 已目视检查待机、警戒的握弓近景及舒展全身姿态。
-- AIRI ZIP loader 检查记录包含本仓库 loader 源码和资产包的 SHA-256。
+- wow-companion ZIP loader 检查记录包含本仓库 loader 源码和资产包的 SHA-256。
 
-详细数据见 [动画验证报告](output/validation-report.json) 和 [AIRI loader 报告](output/airi-loader-report.json)。后一项只验证资源加载，不代表完整桌面应用验收。
+详细数据见 [动画验证报告](output/validation-report.json) 和 [wow-companion loader 报告](output/wow-companion-loader-report.json)。后一项只验证资源加载，不代表完整桌面应用验收。
 
 ## 来源与许可范围
 

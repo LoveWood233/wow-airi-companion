@@ -1,10 +1,10 @@
 # 魔兽陪伴精灵
 
-本仓库是项目的唯一开发目录：`I:\GameTools\wow-airi-companion`。目录统一于2026-11-08完成。
+本仓库是项目的唯一开发目录：`E:\PythonWorkspace\wow-companion`。项目命名于2026-11-10统一。
 
 | 目录 | 内容 |
 | --- | --- |
-| `airi/` | 桌面二开源码、工作区依赖、构建脚本与本机发行目录 |
+| `wow-companion/` | 桌面二开源码、工作区依赖、构建脚本与本机发行目录 |
 | `WOWAddons/` | 正式服与无限服插件、屏幕桥接、数据中台、数据资料、启动与交付脚本 |
 | `assets/` | 仓库已有的角色与参考资源 |
 | `backups/`、`logs/` | 本机迁移恢复资料与验证记录，Git忽略 |
@@ -13,21 +13,25 @@
 
 ## 启动
 
-双击仓库根目录的 [Start-WoWCompanion.cmd](Start-WoWCompanion.cmd)。启动入口使用本仓库 `airi/apps/stage-tamagotchi` 中的程序。
+双击仓库根目录的 [Start-WoWCompanion.cmd](Start-WoWCompanion.cmd)。启动入口使用本仓库 `wow-companion/apps/stage-tamagotchi` 中的程序。
 
-个人资料继续位于 `%USERPROFILE%\.airi-wow-companion`。`APP_USER_DATA_PATH` 可指定独立资料目录。
+个人资料位于 `%USERPROFILE%\.wow-companion`。`APP_USER_DATA_PATH` 可指定独立资料目录。
 原 `I:\GameTools\WOWAddons` 的启动脚本转发到本仓库。后续开发、构建和交付均在本仓库执行。
+
+已有资料先正常退出程序，再按[交接文档](HANDOVER.md#62-普通启动与配置目录)迁移到新目录。迁移命令保留旧目录，转换副本中的存储标识。
+
+启动失败时会显示错误提示和日志路径。最近一次启动日志的位置记录在 `WOWAddons/logs/latest-launcher-log.txt`；桌面进程错误另见同目录的 `companion-*-error.log`。仅克隆源码的电脑需先按交接文档安装依赖并构建。自动化排错可设置 `WOW_COMPANION_NO_ERROR_DIALOG=1`，通过退出码和日志检查失败，避免弹出提示框。
 
 ## 开发与协作
 
-先阅读 [AGENTS.md](AGENTS.md) 和 [交接文档](HANDOVER.md)，再进入 `airi/` 并阅读该目录的开发规范。
+先阅读 [AGENTS.md](AGENTS.md) 和 [交接文档](HANDOVER.md)，再进入 `wow-companion/` 并阅读该目录的开发规范。
 
 ```powershell
-Set-Location I:\GameTools\wow-airi-companion\airi
+Set-Location E:\PythonWorkspace\wow-companion\wow-companion
 $env:pnpm_config_verify_deps_before_run='warn'
-pnpm -F @proj-airi/i18n build
-pnpm -F @proj-airi/stage-tamagotchi typecheck
-pnpm -F @proj-airi/stage-tamagotchi build
+pnpm -F @wow-companion/i18n build
+pnpm -F @wow-companion/stage-tamagotchi typecheck
+pnpm -F @wow-companion/stage-tamagotchi build
 ```
 
 现有工作区保留了迁移后的本机依赖。新电脑必须按交接文档安装依赖，不能复制本机的绝对目录链接。
@@ -35,35 +39,35 @@ pnpm -F @proj-airi/stage-tamagotchi build
 
 ## 使用与实现资料
 
-- [桌面源码说明](airi/README.md)
+- [桌面源码说明](wow-companion/README.md)
 - [当前功能、安装与实现说明](WOWAddons/wow-companion-implementation.html)
 - [插件与桥接说明](WOWAddons/README.md)
 - [数据中台部署](WOWAddons/WoWCompanionDataHub/README.md)
-- [MIT许可证](airi/LICENSE)
+- [MIT许可证](wow-companion/LICENSE)
 
-旧官方AIRI仓库的Git元数据、原目标源码及兼容合并恢复资料保存在本机 `backups/migration-20261108-001/`。
+旧上游仓库的Git元数据、原目标源码及兼容合并恢复资料保存在本机 `backups/migration-20261108-001/`。
 以下保留早期同步记录，路径与版本按对应历史时点阅读。
 
 <details>
 <summary>仓库既有源码快照与开发历史（保留原同步记录）</summary>
 
-# 魔兽世界陪伴精灵 · WoW AIRI Companion
+# 魔兽世界陪伴精灵 · wow-companion
 
-魔兽世界正式服与无限服插件、本机屏幕桥接服务，以及 AIRI 桌面端二开的完整项目快照。
+魔兽世界正式服与无限服插件、本机屏幕桥接服务，以及 wow-companion 桌面端二开的完整项目快照。
 
-插件把角色、地图、金币、升级、死亡等状态编码到游戏画面的 WCP1 黑白网格；Python 桥接程序解码后提供本机 HTTP 接口，AIRI 根据角色设定生成聊天和语音回应，并在本机保存每个账号的金币收支账本。
+插件把角色、地图、金币、升级、死亡等状态编码到游戏画面的 WCP1 黑白网格；Python 桥接程序解码后提供本机 HTTP 接口，wow-companion 根据角色设定生成聊天和语音回应，并在本机保存每个账号的金币收支账本。
 
 ## 最新功能清单（2026-11-01）
 
 [最新功能与待办](WOWAddons/魔兽陪伴精灵-最新功能与待办-2026-11-01.md)整理了本地已实现能力、待实机验收项目、独立成果和未开发扩展，并记录备份、安装与更新交付的最新检查结果。
 
-## 游戏插件如何与 AIRI 通信
+## 游戏插件如何与 wow-companion 通信
 
-[游戏插件与 AIRI 通信说明](WOWAddons/wow-addon-airi-communication.md)介绍 Lua 采集、WCP1/WCF1 屏幕传输、Python 本机 HTTP、Eventa IPC、离线存档和宏导入回执，并提供源码入口与排查步骤。
+[游戏插件与 wow-companion 通信说明](WOWAddons/wow-addon-wow-companion-communication.md)介绍 Lua 采集、WCP1/WCF1 屏幕传输、Python 本机 HTTP、Eventa IPC、离线存档和宏导入回执，并提供源码入口与排查步骤。
 
 本次同步正式服插件 **2.20.0**、无限服插件 **1.18.0**、桥接 **2.20.0** 的源码与测试。宏导入插件 **1.0.0** 的源码已在仓库中。
-新增源码包含离线历史、库存、任务和天赋传输。插件保存能力、桥接接收能力与 AIRI 界面消费能力分别说明，不能由插件版本推断桌面功能已经全部接通。
-当前仓库 AIRI 的通用角色服务尚未导入 SavedVariables 中的 `snapshotJSON`。其他本地向导、备份及安装更新功能也不因本次插件同步自动发布。
+新增源码包含离线历史、库存、任务和天赋传输。插件保存能力、桥接接收能力与 wow-companion 界面消费能力分别说明，不能由插件版本推断桌面功能已经全部接通。
+当前仓库 wow-companion 的通用角色服务尚未导入 SavedVariables 中的 `snapshotJSON`。其他本地向导、备份及安装更新功能也不因本次插件同步自动发布。
 
 ## 已有桌面功能基线：日历与组队增益提醒
 
@@ -88,7 +92,7 @@ pnpm -F @proj-airi/stage-tamagotchi build
 
 [阅读 12 页 PDF](WOWAddons/output/pdf/魔兽世界经典角色语录与陪伴人设.pdf)：收录希尔瓦娜斯、阿尔萨斯、伊利丹等 12 位角色的 24 条短句、6 项玩家梗或归属辨析，以及来源、语气规则和原创陪伴示例。
 
-[结构化 JSON](WOWAddons/research/warcraft-characters/warcraft-character-library.json) 与 [生成脚本](WOWAddons/research/warcraft-characters/build_library.py) 一并保存。原作短引、中文译写和原创示例分别标注。该资料用于后续开发，尚未接入 AIRI，也未包含人物模型或原声资源。
+[结构化 JSON](WOWAddons/research/warcraft-characters/warcraft-character-library.json) 与 [生成脚本](WOWAddons/research/warcraft-characters/build_library.py) 一并保存。原作短引、中文译写和原创示例分别标注。该资料用于后续开发，尚未接入 wow-companion，也未包含人物模型或原声资源。
 
 ## 游戏截图辅助
 
@@ -96,18 +100,18 @@ pnpm -F @proj-airi/stage-tamagotchi build
 先在“视觉”设置中配置支持图片的模型，然后在聊天或语音中说“帮我看看面前这个地形能走过去吗”或“任务 NPC 在这里却找不到，你能带我过去吗”。
 也可输入 `/look 帮我找附近的入口` 明确触发。精灵截取一帧已验证的游戏窗口，结合当前问题分析可见路线、任务文字与地标。
 移动或转动镜头后再次请求，才会查看新画面。普通聊天和游戏事件不会触发此截图；它不自动操控角色，也不能仅凭一帧确认碰撞或任务相位。
-当前支持 Windows，原图不保存到本地聊天记录。架构、验证命令和限制见[截图辅助说明](airi/docs/ai/adr/wow-screen-assist.md)。
+当前支持 Windows，原图不保存到本地聊天记录。架构、验证命令和限制见[截图辅助说明](wow-companion/docs/ai/adr/wow-screen-assist.md)。
 
 ## 快捷启动魔兽世界
 
 桌面端“设置 → 游戏启动配置”可分别保存战网、正式服、无限服和怀旧服程序路径，并设置默认启动目标。
 选择实际 `.exe` 后点击“校验并保存”。角色工具栏的快捷启动按钮会启动已保存的默认目标；未配置时进入配置页。
 保存与启动前均核对官方签名、程序身份和游戏安装版本，选错版本不会覆盖原配置。战网目标会打开战网，登录和更新由游戏及战网处理。
-当前支持 Windows。具体安装目录、校验规则和支持范围见[启动功能说明](airi/docs/ai/adr/wow-companion-launcher.md)。
+当前支持 Windows。具体安装目录、校验规则和支持范围见[启动功能说明](wow-companion/docs/ai/adr/wow-companion-launcher.md)。
 
 ## 魔兽聊天知识库
 
-[知识库说明](airi/packages/stage-shared/src/wow-knowledge/README.md)介绍正式服、无限服、怀旧服的知识分类，以及通用知识与中文、英文社区用语的区别。
+[知识库说明](wow-companion/packages/stage-shared/src/wow-knowledge/README.md)介绍正式服、无限服、怀旧服的知识分类，以及通用知识与中文、英文社区用语的区别。
 知识条目包含缩写释义、梗的使用语境、来源和核对日期。聊天按当前消息检索相关内容，优先采用用户明确提到的游戏版本。
 怀旧服目前用于知识检索与聊天，不包含新的实时采集插件。版本机制和未确认的台词归属保留明确边界。
 
@@ -115,7 +119,7 @@ pnpm -F @proj-airi/stage-tamagotchi build
 
 [希尔瓦娜斯卡通陪伴形象 v0.3](assets/sylvanas-companion/README.md)：Spine 4.2 模型，包含 19 个动作、肘部弯曲和闭合握弓手。
 
-[下载 AIRI 导入包](assets/sylvanas-companion/output/sylvanas-companion.spine.zip) · [全身预览](assets/sylvanas-companion/output/portrait.png) · [握弓近景](assets/sylvanas-companion/output/grip-closeup-idle.png)
+[下载 wow-companion 导入包](assets/sylvanas-companion/output/sylvanas-companion.spine.zip) · [全身预览](assets/sylvanas-companion/output/portrait.png) · [握弓近景](assets/sylvanas-companion/output/grip-closeup-idle.png)
 
 该角色采用手动导入，未替换默认形象。首次导入需要按资产说明设置透明混合模式。源贴图、生成提示词、绑定脚本和验证记录一并保存在资产目录。
 
@@ -139,11 +143,11 @@ pnpm -F @proj-airi/stage-tamagotchi build
 | `WOWAddons/WoWForeverCompanion/` | 无限服独立 Lua 插件、WCF1 编码、测试与安装说明 |
 | `WOWAddons/WoWMacroImport/` | 宏校验、保存窗口与自动导入回执 |
 | `WOWAddons/WoWCompanionBridge/` | Windows 屏幕采集、协议解码、事件状态、本机校准页面和测试 |
-| `airi/` | AIRI 上游完整源码快照，包含本次修改和新增的魔兽陪伴功能 |
+| `wow-companion/` | wow-companion 上游完整源码快照，包含本次修改和新增的魔兽陪伴功能 |
 | `assets/sylvanas-companion/` | 希尔瓦娜斯 v0.3 导入包、可重建源文件、预览与来源说明 |
 | `assets/sylvanas-live2d/` | 希尔瓦娜斯 Q 版 Live2D 导入包、Cubism 源工程、七层 PSD、提示词与验证记录 |
 | `assets/dafeiyu-classic/` | 大肥鱼八职业源图、120动作配置、60fps生成工具和原生导入验证 |
-| `WOWAddons/Start-WoWCompanion.cmd` | 启动已构建的 AIRI 桌面端，由 AIRI 自动管理桥接 |
+| `WOWAddons/Start-WoWCompanion.cmd` | 启动已构建的 wow-companion 桌面端，由 wow-companion 自动管理桥接 |
 | `WOWAddons/Install-WoWCompanion.ps1` | 将插件安装到正式服 AddOns 目录 |
 | `WOWAddons/魔兽陪伴精灵-使用说明.html` | 启动、模型配置和日常使用说明 |
 | `WOWAddons/魔兽陪伴精灵-功能现状与扩展规划.md` | 当前能力、验收边界及后续扩展建议 |
@@ -152,53 +156,53 @@ pnpm -F @proj-airi/stage-tamagotchi build
 | `WOWAddons/WoWIntelAPI/` | 早期独立攻略情报接口源码，保留归档，不属于当前陪伴流程的必需组件 |
 | `WOWAddons/wow-ai-companion.html` | 早期研究方案 |
 | `WOWAddons/*.zip` | 保留的独立宏插件与早期情报接口包；旧版陪伴插件和 source 包已清理 |
-| `snapshot-manifest.json` | 原文件 SHA-256、AIRI 基线及本次二开文件清单 |
+| `snapshot-manifest.json` | 原文件 SHA-256、wow-companion 基线及本次二开文件清单 |
 
-`airi/` 和 `WOWAddons/` 保持同级，启动脚本可按相对路径找到 AIRI。原电脑上的工作目录仍为 `I:\GameTools\airi` 和 `I:\GameTools\WOWAddons`；本仓库不会改变正在使用的程序。
+`wow-companion/` 和 `WOWAddons/` 保持同级，启动脚本按相对路径找到桌面程序。历史电脑上的开发目录不作为当前启动目标。
 
 ## 新电脑恢复与启动
 
-需要 Windows、Python 3.10+、Node.js 和 AIRI 指定的 `pnpm@11.24.0`。本次成功构建使用 Node.js `24.14.0`；上游 `.tool-versions` 的版本与此次验证环境不同。在仓库根目录执行：
+需要 Windows、Python 3.10+、Node.js 和 wow-companion 指定的 `pnpm@11.24.0`。本次成功构建使用 Node.js `24.14.0`；上游 `.tool-versions` 的版本与此次验证环境不同。在仓库根目录执行：
 
 ```powershell
-cd airi
-pnpm install --frozen-lockfile --ignore-scripts --filter '@proj-airi/stage-tamagotchi...'
-pnpm -r --filter '@proj-airi/stage-tamagotchi^...' run build
-pnpm -F '@proj-airi/stage-tamagotchi' exec install-electron
-pnpm -F '@proj-airi/stage-tamagotchi' build
+cd wow-companion
+pnpm install --frozen-lockfile --ignore-scripts --filter '@wow-companion/stage-tamagotchi...'
+pnpm -r --filter '@wow-companion/stage-tamagotchi^...' run build
+pnpm -F '@wow-companion/stage-tamagotchi' exec install-electron
+pnpm -F '@wow-companion/stage-tamagotchi' build
 cd ..\WOWAddons
 .\Install-WoWCompanion.ps1 -AddOnsPath '你的魔兽目录\_retail_\Interface\AddOns'
 .\Start-WoWCompanion.cmd
 ```
 
-随后打开本地 HTML 说明，按步骤启用插件、校准黑白网格采集区域，并在 AIRI 中选择聊天模型和语音服务。麦克风语音识别可选；游戏数据桥接不需要视觉模型。
+随后打开本地 HTML 说明，按步骤启用插件、校准黑白网格采集区域，并在 wow-companion 中选择聊天模型和语音服务。麦克风语音识别可选；游戏数据桥接不需要视觉模型。
 
 HTML 中出现的 `I:\GameTools\...` 是原电脑的实际路径；在其他电脑上请换成当前克隆目录。GitHub 文件预览不会执行 HTML，需下载或克隆后在浏览器打开。
 
-2026-10-23 更新至 2.2.0：只启动 AIRI 即可。开启陪伴连接后，AIRI 自动启动隐藏的 Python 桥接；关闭连接或退出 AIRI 时清理自有子进程，意外退出也通过管道关闭触发清理。兼容的外部桥接会被复用，保持原有生命周期。启动失败显示错误，30 秒后重试。仍需本机 Python 3.10+，本次没有捆绑 Python 解释器。源码版保留原 `bridge-config.json` 校准；打包版使用 AIRI 用户数据目录保存校准。`-BridgeOnly` 仅供独立排错。
+2026-10-23 更新至 2.2.0：只启动 wow-companion 即可。开启陪伴连接后，wow-companion 自动启动隐藏的 Python 桥接；关闭连接或退出 wow-companion 时清理自有子进程，意外退出也通过管道关闭触发清理。兼容的外部桥接会被复用，保持原有生命周期。启动失败显示错误，30 秒后重试。仍需本机 Python 3.10+，本次没有捆绑 Python 解释器。源码版保留原 `bridge-config.json` 校准；打包版使用 wow-companion 用户数据目录保存校准。`-BridgeOnly` 仅供独立排错。
 
-本轮验证：AIRI 相关 59 项、Python 桥接 33 项通过；默认端口的真实管理启停、重启、外部复用及原校准保留通过。桌面 typecheck、中英文资源构建和生产构建通过；全仓 lint 0 错误、671 条既有警告。全仓 typecheck 因 model-driver-mediapipe 等其他包缺少依赖/类型及场景包类型错误未通过。详细命令、边界和需用户验收项目见 HTML。
+本轮验证：wow-companion 相关 59 项、Python 桥接 33 项通过；默认端口的真实管理启停、重启、外部复用及原校准保留通过。桌面 typecheck、中英文资源构建和生产构建通过；全仓 lint 0 错误、671 条既有警告。全仓 typecheck 因 model-driver-mediapipe 等其他包缺少依赖/类型及场景包类型错误未通过。详细命令、边界和需用户验收项目见 HTML。
 
 ## 快照范围与验证
 
-这是可恢复的项目源码备份，不是包含依赖和 Electron 的免安装程序。保存了插件、桥接、完整 AIRI 源码、锁文件、工作区配置、补丁、资源及仍保留的独立组件包。
+这是可恢复的项目源码备份，不是包含依赖和 Electron 的免安装程序。保存了插件、桥接、完整 wow-companion 源码、锁文件、工作区配置、补丁、资源及仍保留的独立组件包。
 
 未上传模型 API Key、账号登录数据、`.env` 实际环境文件、依赖缓存、未被上游跟踪的构建产物、运行日志、PID、安装备份、本机金币账本、游戏 SavedVariables 或本机采集坐标配置。配置样例保留；被省略的环境文件路径列在 `snapshot-manifest.json` 中。恢复后重新配置模型服务和采集坐标。
 
-2026-10-22 插件更新至 2.1.1：删除游戏中央的地图、角色与金币文字面板，游戏中只保留 WCP1 数据传输码。角色、地图和金币采集继续供 AIRI 使用。已复测插件 20 项、桥接 32 项测试，全部通过；该轮仅修改插件。本次 2.2.0 更新需要正常退出旧 AIRI，再启动新版。
+2026-10-22 插件更新至 2.1.1：删除游戏中央的地图、角色与金币文字面板，游戏中只保留 WCP1 数据传输码。角色、地图和金币采集继续供 wow-companion 使用。已复测插件 20 项、桥接 32 项测试，全部通过；该轮仅修改插件。本次 2.2.0 更新需要正常退出旧 wow-companion，再启动新版。
 
-此前账号金币汇总版本 2.1.0 的验证记录：插件 20 项、桥接 32 项、AIRI 相关 43 项测试通过（含 8 项 Chromium 界面测试和 2 项退出生命周期测试）。桌面类型检查、中英文资源构建和生产构建通过；全仓 lint 0 错误、671 条原有警告。全仓 typecheck 因非桌面场景包缺少 vue-tsc 而未完成，不标记为通过。
+此前账号金币汇总版本 2.1.0 的验证记录：插件 20 项、桥接 32 项、wow-companion 相关 43 项测试通过（含 8 项 Chromium 界面测试和 2 项退出生命周期测试）。桌面类型检查、中英文资源构建和生产构建通过；全仓 lint 0 错误、671 条原有警告。全仓 typecheck 因非桌面场景包缺少 vue-tsc 而未完成，不标记为通过。
 
 金币以整数铜币记录，按账号与角色汇总流入、流出、净变化和最后已知余额，支持账号备注和重启持久化。插件首次余额不算收入，演示数据不入账，重复帧与重载不重复累计。账号标识来自本机 SavedVariables，余额不包含未观察角色、战团或公会银行。首次运行需登录各角色建立记录，真实余额与收支验收步骤见 HTML。当前新增功能通过自动化测试，尚未在真实金币交易中验收。
 
 传输码保持 64×64 像素。此前 2.0 版的连续 20 次实机采集全部为 live、无错误，CRC 正确读取等级、地图与心跳；该记录不等于本轮金币功能已实机验证。
 
-本仓库的 `airi/` 保存完整 AIRI 源码。此前的版本化插件 ZIP 和增量 source ZIP 已从当前分支删除，历史提交仍保留。`snapshot-manifest.json` 已移除相应包的文件校验项与交付路径引用，其他历史同步元数据保留原有含义。保留的 `build-delivery.py` 使用原独立 AIRI Git 仓库的差异生成增量包，不能直接把它在本合并快照仓库中的输出当作完整备份。
+本仓库的 `wow-companion/` 保存完整 wow-companion 源码。此前的版本化插件 ZIP 和增量 source ZIP 已从当前分支删除，历史提交仍保留。`snapshot-manifest.json` 已移除相应包的文件校验项与交付路径引用，其他历史同步元数据保留原有含义。保留的 `build-delivery.py` 使用原独立 wow-companion Git 仓库的差异生成增量包，不能直接把它在本合并快照仓库中的输出当作完整备份。
 
 ## 上游与许可
 
-AIRI 来源：[moeru-ai/airi](https://github.com/moeru-ai/airi)，基线提交 `747d4f68aa42180671de3071fb78d5e6129433bd`，版本 `0.12.0-beta.5`。本仓库保存当前源码快照，不复制上游完整 Git 历史。
+wow-companion 源自[上游源码仓库](https://github.com/moeru-ai/airi)，基线提交 `747d4f68aa42180671de3071fb78d5e6129433bd`，版本 `0.12.0-beta.5`。本仓库保存当前源码快照，不复制上游完整 Git 历史。
 
-保留 [AIRI MIT License](airi/LICENSE) 及源码、字体、模型和其他资源各自的许可、版权说明。各组件继续遵循其原有许可。
+保留 [wow-companion MIT License](wow-companion/LICENSE) 及源码、字体、模型和其他资源各自的许可、版权说明。各组件继续遵循其原有许可。
 
 </details>

@@ -21,9 +21,9 @@
 
 进程检查确认，用户运行的是：
 
-`I:\GameTools\wow-airi-companion\airi\apps\stage-tamagotchi\node_modules\electron\dist\electron.exe`
+`I:\GameTools\wow-companion\wow-companion\apps\stage-tamagotchi\node_modules\electron\dist\electron.exe`
 
-此前修改目录是 `I:\GameTools\airi`。
+此前修改目录是 `I:\GameTools\wow-companion`。
 实际副本的桌面构建仍为 2026-10-29，前面的更新没有进入这份构建。
 本次将共享修复保留在两个源码目录，并在实际副本同步了本轮前面已经实现的三项修改：
 
@@ -39,7 +39,7 @@
 
 ## 验证
 
-除 Python 命令外，以下命令在 `I:\GameTools\wow-airi-companion\airi` 运行。
+除 Python 命令外，以下命令在 `I:\GameTools\wow-companion\wow-companion` 运行。
 pnpm 命令均使用 `--config.verify-deps-before-run=false`。
 
 | 命令 | 最终结果 |
@@ -48,10 +48,10 @@ pnpm 命令均使用 `--config.verify-deps-before-run=false`。
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node built-in.test.ts wow-macro-import.test.ts wow-companion-equipment-prompt.test.ts wow-companion-equipment-comparisons.test.ts` | 89 项通过，2 项按运行条件跳过 |
 | `node node_modules/vitest/vitest.mjs run --config packages/stage-ui/vitest.config.ts --project node tool-call-rerun.test.ts chat.contract.test.ts llm.test.ts tool-resolver.test.ts tools.test.ts` | 133 项通过 |
 | `python -m unittest test_macro_import -q` | 实际副本的桥接目录中运行，26 项通过 |
-| `pnpm -F @proj-airi/i18n build` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| `pnpm -F @proj-airi/stage-ui typecheck` | 通过 |
-| `pnpm -F @proj-airi/stage-tamagotchi build` | 通过 |
+| `pnpm -F @wow-companion/i18n build` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| `pnpm -F @wow-companion/stage-ui typecheck` | 通过 |
+| `pnpm -F @wow-companion/stage-tamagotchi build` | 通过 |
 | `pnpm exec eslint <本次修改的 TS 和 YAML 文件> --fix` | 无错误，保留既有注释长度警告 |
 | `pnpm lint` | 0 个错误、670 个警告 |
 | `pnpm typecheck` | 未通过：既有 MediaPipe 模块缺少 `@mediapipe/tasks-vision`、`three` 等依赖 |

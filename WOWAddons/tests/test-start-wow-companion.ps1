@@ -3,9 +3,9 @@ param([string]$LauncherPath = (Join-Path (Split-Path $PSScriptRoot -Parent) 'Sta
 $ErrorActionPreference = 'Stop'
 $fixture = Join-Path ([IO.Path]::GetTempPath()) ('wow-launcher-test-' + [guid]::NewGuid())
 $launcher = Join-Path $fixture 'launcher'
-$airi = Join-Path $fixture 'airi source'
-$appPath = Join-Path $airi 'apps\stage-tamagotchi'
-foreach ($directory in @($launcher, (Join-Path $launcher 'logs'), (Join-Path $launcher 'WoWCompanionBridge'), (Join-Path $airi 'node_modules'), (Join-Path $appPath 'out\main'), (Join-Path $appPath 'node_modules\electron\dist'))) {
+$companion = Join-Path $fixture 'wow-companion source'
+$appPath = Join-Path $companion 'apps\stage-tamagotchi'
+foreach ($directory in @($launcher, (Join-Path $launcher 'logs'), (Join-Path $launcher 'WoWCompanionBridge'), (Join-Path $companion 'node_modules'), (Join-Path $appPath 'out\main'), (Join-Path $appPath 'node_modules\electron\dist'))) {
     [IO.Directory]::CreateDirectory($directory) | Out-Null
 }
 $script = Join-Path $launcher 'Start-WoWCompanion.ps1'
@@ -33,13 +33,16 @@ function New-Item {
 }
 function Test-Path {
     [CmdletBinding()] param([string]$LiteralPath, [string]$PathType = 'Any')
-    $default = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'
+    $default = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.wow-companion'
     $old = Join-Path ([Environment]::GetFolderPath('ApplicationData')) '@proj-airi\stage-tamagotchi'
+    $oldHome = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'
     foreach ($entry in @(
         @{ Path = (Join-Path $default 'Local Storage'); Value = $global:stableData },
         @{ Path = (Join-Path $default 'app-config.json'); Value = $global:stableData },
         @{ Path = (Join-Path $old 'Local Storage'); Value = $global:oldData },
-        @{ Path = (Join-Path $old 'app-config.json'); Value = $global:oldData }
+        @{ Path = (Join-Path $old 'app-config.json'); Value = $global:oldData },
+        @{ Path = (Join-Path $oldHome 'Local Storage'); Value = $global:oldData },
+        @{ Path = (Join-Path $oldHome 'app-config.json'); Value = $global:oldData }
     )) {
         if ($LiteralPath -eq $entry.Path) {
             $global:profileLookups++
@@ -115,7 +118,7 @@ function Assert-Restored {
 $initialProfile = $env:APP_USER_DATA_PATH
 $initialRunAsNode = $env:ELECTRON_RUN_AS_NODE
 $initialDirectory = (Get-Location).Path
-$default = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'
+$default = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.wow-companion'
 $explicit = Join-Path $fixture 'explicit profile'
 $environment = Join-Path $fixture 'environment profile'
 $count = 0
@@ -123,7 +126,7 @@ try {
     Reset-Mocks
     $env:APP_USER_DATA_PATH = $null
     $env:ELECTRON_RUN_AS_NODE = 'test-parent-value'
-    $output = & $script -AiriPath $airi
+    $output = & $script -CompanionPath $companion
     Assert-True ($global:launches.Count -eq 1 -and $global:launches[0].Profile -eq $default) 'Normal launch must use the stable default profile'
     Assert-True ([string]::IsNullOrEmpty($env:APP_USER_DATA_PATH)) 'Default launch must restore an absent override'
     Assert-True ($global:waitMilliseconds -eq 2000) 'Startup detection must use a bounded wait'
@@ -132,23 +135,23 @@ try {
 
     Reset-Mocks
     $env:APP_USER_DATA_PATH = $environment
-    & $script -AiriPath $airi | Out-Null
+    & $script -CompanionPath $companion | Out-Null
     Assert-True ($global:launches[0].Profile -eq $environment) 'Normal launch must honor an environment profile override'
     Assert-Restored
     $count++
 
     Reset-Mocks
     $global:oldData = $true
-    & $script -AiriPath $airi -UserDataPath " $explicit " | Out-Null
+    & $script -CompanionPath $companion -UserDataPath " $explicit " | Out-Null
     $launch = $global:launches[0]
     Assert-True ($launch.Profile -eq $explicit) 'An explicit profile must override the environment and trim outer spaces'
-    Assert-True ($launch.WindowStyle -eq 'Hidden' -and [string]::IsNullOrEmpty($launch.RunAsNode)) 'A GUI child must launch hidden without the Node flag'
-    Assert-True ($launch.Arguments -eq ('"' + $appPath + '"') -and $launch.Directory -eq $airi) 'A source path with spaces must remain one quoted application argument'
+    Assert-True ($launch.WindowStyle -eq 'Normal' -and [string]::IsNullOrEmpty($launch.RunAsNode)) 'A GUI child must show its window without the Node flag'
+    Assert-True ($launch.Arguments -eq ('"' + $appPath + '"') -and $launch.Directory -eq $companion) 'A source path with spaces must remain one quoted application argument'
     Assert-Restored
     $count++
 
     Reset-Mocks
-    & $script -AiriPath $airi -UserDataPath $explicit -Dev | Out-Null
+    & $script -CompanionPath $companion -UserDataPath $explicit -Dev | Out-Null
     Assert-True ($global:pnpmProfile -eq $explicit -and $global:launches.Count -eq 0) 'Development mode must pass the selected profile to pnpm'
     Assert-Restored
     $count++
@@ -162,8 +165,8 @@ try {
 
     Reset-Mocks
     $global:processExited = $true
-    $output = & $script -AiriPath $airi -UserDataPath $explicit
-    Assert-True ($global:launches.Count -eq 1 -and $global:refreshes -eq 1) 'A second launch must reach Electron even when another Electron process exists'
+    $output = & $script -CompanionPath $companion -UserDataPath $explicit
+    Assert-True ($global:launches.Count -eq 1 -and $global:refreshes -eq 2) 'A second launch must reach Electron and refresh its final exit status'
     Assert-True (($output -join "`n") -notmatch '4242') 'An exited child cannot report itself as a running UI'
     Assert-Restored
     $count++
@@ -171,28 +174,28 @@ try {
     Reset-Mocks
     $global:processExited = $true
     $global:processExitCode = 23
-    try { & $script -AiriPath $airi -UserDataPath $explicit | Out-Null; throw 'Expected startup failure' }
-    catch { Assert-True ($_.Exception.Message -match '23.*airi-.*-error\.log') 'A startup failure must include the exit code and error log path' }
+    try { & $script -CompanionPath $companion -UserDataPath $explicit | Out-Null; throw 'Expected startup failure' }
+    catch { Assert-True ($_.Exception.Message -match '23.*companion-.*-error\.log') 'A startup failure must include the exit code and error log path' }
     Assert-Restored
     $count++
 
     Reset-Mocks
     $global:fatalLoad = $true
-    try { & $script -AiriPath $airi -UserDataPath $explicit | Out-Null; throw 'Expected load failure' }
-    catch { Assert-True ($_.Exception.Message -match 'airi-.*-error\.log') 'A fatal load message must fail before reporting success' }
+    try { & $script -CompanionPath $companion -UserDataPath $explicit | Out-Null; throw 'Expected load failure' }
+    catch { Assert-True ($_.Exception.Message -match 'companion-.*-error\.log') 'A fatal load message must fail before reporting success' }
     Assert-Restored
     $count++
 
     Reset-Mocks
     $global:launchFailure = $true
-    try { & $script -AiriPath $airi -UserDataPath $explicit | Out-Null; throw 'Expected process creation failure' }
+    try { & $script -CompanionPath $companion -UserDataPath $explicit | Out-Null; throw 'Expected process creation failure' }
     catch { Assert-True ($_.Exception.Message -eq 'Simulated process creation failure') 'Process creation errors must propagate' }
     Assert-Restored
     $count++
 
     Reset-Mocks
     $global:pnpmExit = 19
-    try { & $script -AiriPath $airi -UserDataPath $explicit -Dev | Out-Null; throw 'Expected development failure' }
+    try { & $script -CompanionPath $companion -UserDataPath $explicit -Dev | Out-Null; throw 'Expected development failure' }
     catch { Assert-True ($_.Exception.Message -match 'exited with code 19\.') 'Development errors must propagate' }
     Assert-Restored
     $count++
@@ -200,7 +203,7 @@ try {
     Reset-Mocks
     $env:APP_USER_DATA_PATH = $null
     $global:oldData = $true
-    try { & $script -AiriPath $airi | Out-Null; throw 'Expected migration protection' }
+    try { & $script -CompanionPath $companion | Out-Null; throw 'Expected migration protection' }
     catch { Assert-True ($_.Exception.Message -like 'Existing * data was found at *-UserDataPath*') 'Old data must trigger the migration explanation' }
     Assert-True ($global:launches.Count -eq 0 -and $global:directoryRequests.Count -eq 0) 'Migration protection must precede writes and launch'
     Assert-True ([string]::IsNullOrEmpty($env:APP_USER_DATA_PATH)) 'Migration protection must preserve the parent environment'
@@ -209,10 +212,25 @@ try {
     Reset-Mocks
     $global:oldData = $true
     $global:stableData = $true
-    & $script -AiriPath $airi | Out-Null
+    & $script -CompanionPath $companion | Out-Null
     Assert-True ($global:launches.Count -eq 1 -and $global:launches[0].Profile -eq $default) 'An existing stable profile must start without migration'
     $count++
 
+    Reset-Mocks
+    $env:APP_USER_DATA_PATH = $environment
+    $packagedDirectory = Join-Path $appPath 'dist-portable-2.27.1\win-unpacked'
+    [IO.Directory]::CreateDirectory($packagedDirectory) | Out-Null
+    $packaged = Join-Path $packagedDirectory 'wow-companion.exe'
+    [IO.File]::WriteAllText($packaged, '')
+    & $script -CompanionPath $companion | Out-Null
+    $launch = $global:launches[0]
+    Assert-True ($launch.Executable -eq $packaged -and $launch.Directory -eq $packagedDirectory) 'A packaged build must use its own executable and directory'
+    Assert-True ([string]::IsNullOrEmpty($launch.Arguments) -and $launch.WindowStyle -eq 'Normal') 'A packaged build must show its window without source arguments'
+    Assert-Restored
+    $count++
+
+    $bytes = [IO.File]::ReadAllBytes($script)
+    Assert-True ($bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF) 'The launcher needs a UTF-8 BOM for Windows PowerShell 5.1'
     $tokens = $null
     $errors = $null
     [Management.Automation.Language.Parser]::ParseFile($script, [ref]$tokens, [ref]$errors) | Out-Null

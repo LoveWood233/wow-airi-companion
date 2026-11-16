@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "魔兽世界经典角色语录与陪伴人设",
   "checked_on": "2026-10-24",
-  "status": "research_reference_not_airi_config",
+  "status": "research_reference_not_wow_companion_config",
   "characters": [
     {
       "id": "sylvanas",

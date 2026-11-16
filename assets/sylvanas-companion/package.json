@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node tools/build-rig.mjs",
     "validate": "node tools/validate-rig.mjs",
-    "validate:airi": "node tools/check-airi-loader.mjs",
+    "validate:wow-companion": "node tools/check-wow-companion-loader.mjs",
     "preview:bundle": "esbuild preview/app.js --bundle --format=esm --outfile=preview/app.bundle.js"
   },
   "dependencies": {

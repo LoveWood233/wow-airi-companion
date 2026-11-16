@@ -1,4 +1,4 @@
-"""Build the sourced character reference and a data file for future AIRI work."""
+"""Build the sourced character reference and a data file for future wow-companion work."""
 from __future__ import annotations
 
 import json
@@ -234,12 +234,12 @@ def build_pdf():
         canvas.setStrokeColor(colors.HexColor('#d4dfe0'));canvas.setLineWidth(.5)
         canvas.line(46, A4[1]-38, A4[0]-46, A4[1]-38)
         canvas.setFont('YaHei',8);canvas.setFillColor(muted)
-        canvas.drawString(46,A4[1]-28,'魔兽世界角色语料  /  AIRI 陪伴开发参考')
+        canvas.drawString(46,A4[1]-28,'魔兽世界角色语料  /  wow-companion 陪伴开发参考')
         canvas.drawString(46,27,'资料核对 2026.10.24   ·   中文台词为本文译写，原声措辞待核验')
         canvas.drawRightString(A4[0]-46,27,str(doc.page))
     story=[]
     story += [p('魔兽世界经典角色语录<br/>与陪伴人设','title'),p('12 位角色 · 24 条代表短句 · 6 项梗与归属辨析','h2'),
-        p('这份资料用于未来为 AIRI 选择魔兽经典形象，并让日常聊天、升级祝贺和装备提醒带有对应语气。每位角色保留两条短句作为识别锚点，同时给出原创陪伴示例，避免每次回应都重复名言。'),
+        p('这份资料用于未来为 wow-companion 选择魔兽经典形象，并让日常聊天、升级祝贺和装备提醒带有对应语气。每位角色保留两条短句作为识别锚点，同时给出原创陪伴示例，避免每次回应都重复名言。'),
         p('范围包含魔兽世界、魔兽争霸 III，以及炉石和风暴英雄中的同一角色。跨作品条目已标明。本稿是语料与开发建议，不代表形象切换功能已经实现。'),
         p('人物速查','h2')]
     rows=[['人物','建议陪伴方向','主要语言特征']]
@@ -269,7 +269,7 @@ def build_pdf():
         story += [p(m['term'],'h2'),p(escape(m['explanation'])+' '+refs(m['source_ids'])),p('入库建议：'+escape(m['usage']),'small')]
     story += [p('额外归属提醒','h2'),p('安度因的炉石威胁表情对应第 7 页的英文短句，不应归给乌瑟尔。“为了圣光”一类职业风格词，也不能在没有证据时标成某位人物的独占名言。 '+refs(['S28']), 'small'),PageBreak()]
 
-    story += [p('未来在 AIRI 中怎样使用','h1'),p('优先做角色语气，再添加少量名言。形象、说话风格和声音分别配置，允许用户只换其中一项。以下都是后续开发建议。'),
+    story += [p('未来在 wow-companion 中怎样使用','h1'),p('优先做角色语气，再添加少量名言。形象、说话风格和声音分别配置，允许用户只换其中一项。以下都是后续开发建议。'),
       p('角色预设','h2'),p('设置页可提供人物、剧情时期、台词强度和玩梗开关。阿尔萨斯至少区分青年王子与巫妖王；希尔瓦娜斯和吉安娜也应固定一个人格阶段，避免同一段对话混用互相冲突的立场。'),
       p('三层内容','h2'),p('第一层是本稿的少量短引，保存原文与出处；第二层是明确标为原创的事件句；第三层是词汇、句长、幽默程度等语气规则。大多数回应采用第二、三层，名言作为点缀。'),
       table([['场景','适合的处理'],['普通聊天','保留角色语气，偶尔引用；不要在每句开头加称号。'],['升级与探索','原创祝贺或好奇的观察；不捏造刚解锁的技能、任务或奖励。'],['角色死亡','先鼓励休整；不使用威胁、贬低或“你自找的”式句子。'],['更高装等装备','准确说出装等比较与选择提示；名言不能替代确认文本。'],['战斗免打扰','沿用现有规则；不为了一句梗强行插播。'],['金币汇总','按实际账本解释流入和流出；不因角色风格捏造收益。']],[112,391]),
@@ -286,7 +286,7 @@ def build_pdf():
       table([['字段','用途'],['id / persona_era','稳定人物 ID 与明确的人格时期'],['quotes','英文短引、中文译写、作品场景、证据与来源编号'],['use_mode','情境可用、仅用户点梗、仅收藏参考'],['original_examples','按事件标注原创陪伴句，和原台词分开'],['tone / delivery','语言风格与普通 TTS 表达方向'],['avatar_asset / voice_profile','未来资源绑定；本稿设为 null，不冒充已有模型'],['sources','可追溯来源 URL、资料类别、核对方法与日期']],[155,348]),
       Spacer(1,12),p('未来实现时的检查','h2'),
       p('① 切换角色后，正文、字幕和语音采用同一人物设定。② 同一句不反复触发。③ 玩家梗不会被标为原台词。④ 无语音配置时仍能显示人物文案。⑤ 更换人物不会改变金币、装备判断和游戏内确认结果。'),
-      p('本文附带 JSON 是研究语料，不是 AIRI 当前可直接导入的配置格式。需要新增加载、筛选和提示词注入逻辑后才能使用。'),
+      p('本文附带 JSON 是研究语料，不是 wow-companion 当前可直接导入的配置格式。需要新增加载、筛选和提示词注入逻辑后才能使用。'),
       p('资料与资源边界','h2'),p('本稿提供短句引用、出处和原创改写，没有附带角色模型或原声录音。后续选择可使用的形象资源和语音配置，并补充对应国服版本的字幕核对。角色资料中的链接仅作参考来源。'),PageBreak()]
 
     # Split the source index into two predictable pages, keeping every entry readable.
@@ -303,7 +303,7 @@ def build_pdf():
 def main():
     budget=validate()
     payload=dict(schema_version=1,title='魔兽世界经典角色语录与陪伴人设',checked_on=DATE,
-                 status='research_reference_not_airi_config',characters=CHARACTERS,memes=MEMES,
+                 status='research_reference_not_wow_companion_config',characters=CHARACTERS,memes=MEMES,
                  adaptation_rules=RULES,sources=SOURCES,english_quote_words_by_source=budget)
     DATA.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     build_pdf()

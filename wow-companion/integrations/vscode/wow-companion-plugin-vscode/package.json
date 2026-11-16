@@ -1,0 +1,33 @@
+{
+  "name": "@wow-companion/wow-companion-plugin-vscode",
+  "type": "module",
+  "version": "0.12.0-beta.5",
+  "private": true,
+  "description": "WOW_COMPANION host plugin that bridges VS Code context and UI",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/integrations/vscode/wow-companion-plugin-vscode"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": [
+    "README.md",
+    "dist",
+    "package.json"
+  ],
+  "scripts": {
+    "dev": "pnpm run build",
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@wow-companion/plugin-sdk": "workspace:*"
+  }
+}

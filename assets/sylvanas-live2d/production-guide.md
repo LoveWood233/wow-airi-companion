@@ -10,7 +10,7 @@
 
 交付文件：
 
-- [v2 AIRI 运行 ZIP](output/sylvanas-chibi-v2.live2d.zip)。
+- [v2 wow-companion 运行 ZIP](output/sylvanas-chibi-v2.live2d.zip)。
 - [v2 Cubism 源工程](source/sylvanas-layers-v2.cmo3)与复用的[七层 PSD](source/sylvanas-layers-v1.psd)。
 - [v2 运行预览](output/v2/preview.png)、[视线与哈欠视频](output/v2/browser-validation/gaze-and-yawn.webm)与[全身视觉参考](source/concept-v2.png)。
 
@@ -69,7 +69,7 @@ PSD 封装脚本保留原始 PNG 像素。重建命令见 `python tools/pack-psd
 - `EyeBlink`：`ParamEyeLOpen`、`ParamEyeROpen`。
 - `LipSync`：`ParamMouthOpenY`。
 
-`FileReferences.Motions.Idle` 引用 `motions/airi-idle-companion.motion3.json`。该动作持续 48 秒，保持四秒呼吸周期，包含普通眨眼与一次哈欠。
+`FileReferences.Motions.Idle` 引用 `motions/wow-companion-idle-companion.motion3.json`。该动作持续 48 秒，保持四秒呼吸周期，包含普通眨眼与一次哈欠。
 
 | 时序 | 内容 |
 | --- | --- |
@@ -78,9 +78,9 @@ PSD 封装脚本保留原始 PNG 像素。重建命令见 `python tools/pack-psd
 | 35–40.2 秒 | 缓慢闭眼、张嘴停留、闭嘴和睁眼，构成一次哈欠 |
 | 48 秒结束 | 恢复循环起点的参数值 |
 
-`FileReferences.Motions.Yawn` 另有 `motions/airi-yawn.motion3.json`，持续 5.2 秒，文件本身不循环。它在 4.8 秒恢复睁眼、闭嘴和静息呼吸，并保持至结束，覆盖 SDK 的 0.3 秒淡出。
+`FileReferences.Motions.Yawn` 另有 `motions/wow-companion-yawn.motion3.json`，持续 5.2 秒，文件本身不循环。它在 4.8 秒恢复睁眼、闭嘴和静息呼吸，并保持至结束，覆盖 SDK 的 0.3 秒淡出。
 
-常态空闲动作选择 `Idle`。AIRI 的空闲动画选择器会重启所选动作，因此选 `Yawn` 会反复打哈欠，不能把非循环文件当作选择器只播放一次的保证。
+常态空闲动作选择 `Idle`。wow-companion 的空闲动画选择器会重启所选动作，因此选 `Yawn` 会反复打哈欠，不能把非循环文件当作选择器只播放一次的保证。
 
 v2 选择“自动”眨眼模式。普通眨眼已写在动作中，可以在已有安装版保留哈欠闭眼。旧应用的“强制”模式会覆盖动作眼值，本轮代码修复后才支持正确叠加。
 
@@ -104,8 +104,8 @@ sylvanas-chibi-v2.live2d.zip
   sylvanas-chibi-v2.2048/
     texture_00.png
   motions/
-    airi-idle-companion.motion3.json
-    airi-yawn.motion3.json
+    wow-companion-idle-companion.motion3.json
+    wow-companion-yawn.motion3.json
 ```
 
 本版没有物理设置和独立表情文件。模型设置仅引用实际存在的包内资源。
@@ -116,7 +116,7 @@ sylvanas-chibi-v2.live2d.zip
 
 `.cmo3`、PSD 和部件 PNG 属于制作源文件，与运行 ZIP 分开保存。本次没有制作 `.can3` 时间轴工程。
 
-## AIRI 导入与验收
+## wow-companion 导入与验收
 
 1. 打开“设置 → 模型 → 选择模型 → 导入 → Live2D”。
 2. 选择完整的 `sylvanas-chibi-v2.live2d.zip`，点击新增 v2 模型卡片应用。
@@ -125,16 +125,16 @@ sylvanas-chibi-v2.live2d.zip
 5. 分别检查双眼开闭、视线九方向与闭眼组合，以及口型 0、0.01、中间值和 1。
 6. 播放完整 Idle，检查普通眨眼、循环呼吸、第 35 秒哈欠及动作结束后的闭嘴。
 7. 实际播放语音，检查嘴部动作和结束后的闭嘴状态。
-8. 缩小到桌宠尺寸并重启 AIRI，检查显示与资源重新加载。
+8. 缩小到桌宠尺寸并重启 wow-companion，检查显示与资源重新加载。
 
 桌面入口引用 `CubismSdkForWeb-5-r.3`，实际兼容性以运行时加载的 Core 版本和哈希为准。
 
 相关项目实现：
 
-- [桌面渲染入口](../../airi/apps/stage-tamagotchi/src/renderer/index.html)。
-- [ZIP loader](../../airi/packages/stage-ui-live2d/src/utils/live2d-zip-loader.ts)与[模型校验器](../../airi/packages/stage-ui-live2d/src/utils/live2d-validator.ts)。
-- [模型组件](../../airi/packages/stage-ui-live2d/src/components/scenes/live2d/Model.vue)、[参数动画](../../airi/packages/stage-ui-live2d/src/composables/live2d/animation.ts)和[动作管理](../../airi/packages/stage-ui-live2d/src/composables/live2d/motion-manager.ts)。
-- [焦点适配器](../../airi/packages/stage-ui-live2d/src/utils/model-focus.ts)和[眨眼驱动](../../airi/packages/stage-ui-live2d/src/composables/live2d/eye-blink.ts)。
+- [桌面渲染入口](../../wow-companion/apps/stage-tamagotchi/src/renderer/index.html)。
+- [ZIP loader](../../wow-companion/packages/stage-ui-live2d/src/utils/live2d-zip-loader.ts)与[模型校验器](../../wow-companion/packages/stage-ui-live2d/src/utils/live2d-validator.ts)。
+- [模型组件](../../wow-companion/packages/stage-ui-live2d/src/components/scenes/live2d/Model.vue)、[参数动画](../../wow-companion/packages/stage-ui-live2d/src/composables/live2d/animation.ts)和[动作管理](../../wow-companion/packages/stage-ui-live2d/src/composables/live2d/motion-manager.ts)。
+- [焦点适配器](../../wow-companion/packages/stage-ui-live2d/src/utils/model-focus.ts)和[眨眼驱动](../../wow-companion/packages/stage-ui-live2d/src/composables/live2d/eye-blink.ts)。
 
 当前状态：v2 已真实导出，六项 Core 参数与浏览器动作检查通过。
 

@@ -1,0 +1,149 @@
+[
+  {
+    "name": "face-skin",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-478c93bd-82c6-422b-95b3-0ca09543e922.png",
+    "output": "layers/face-skin.png",
+    "prompt": "prompts/face-skin.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "hood-shell",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-70e856a9-bfff-44be-ba80-66c3b4f458cd.png",
+    "output": "layers/hood-shell.png",
+    "prompt": "prompts/hood-shell.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "hair-back",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-56289944-70f5-4f33-8c4d-de7fc16bfc64.png",
+    "output": "layers/hair-back.png",
+    "prompt": "prompts/hair-back.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "hair-side-left",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-253e58c1-d7bf-45c9-8486-7c7e70880c86.png",
+    "output": "layers/hair-side-left.png",
+    "prompt": "prompts/hair-side-left.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "hair-side-right",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-19ee6c81-4340-49cb-9bd2-778fd5485725.png",
+    "output": "layers/hair-side-right.png",
+    "prompt": "prompts/hair-side-right.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "hair-bangs",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-ee52688f-8b2d-4a2a-897e-55ae5b796427.png",
+    "output": "layers/hair-bangs.png",
+    "prompt": "prompts/hair-bangs.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "ear-left",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-c2b59bca-4db0-4659-af14-072a926a61b3.png",
+    "output": "layers/ear-left.png",
+    "prompt": "prompts/ear-left.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "ear-right",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-689f7bba-18f1-4584-8441-2a83525581fa.png",
+    "output": "layers/ear-right.png",
+    "prompt": "prompts/ear-right.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "torso",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-d4920a09-575a-4141-a5b2-782378aff733.png",
+    "output": "layers/torso.png",
+    "prompt": "prompts/torso.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "upper-arm-left",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-9813db6c-03c7-4488-953d-f7cb1e82779b.png",
+    "output": "layers/upper-arm-left.png",
+    "prompt": "prompts/upper-arm-left.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "upper-arm-right",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-1ddbb10f-7e26-480f-9a63-fffe1cfb6492.png",
+    "output": "layers/upper-arm-right.png",
+    "prompt": "prompts/upper-arm-right.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "forearm-hand-left",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-a7e41826-8a17-48de-98f6-5440dbc6747f.png",
+    "output": "layers/forearm-hand-left.png",
+    "prompt": "prompts/forearm-hand-left.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "forearm-hand-right",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-2cf57485-9e26-40b7-ac33-2024de172c73.png",
+    "output": "layers/forearm-hand-right.png",
+    "prompt": "prompts/forearm-hand-right.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "leg-left",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-bb2897af-5b87-488f-b942-9cef1758f0c4.png",
+    "output": "layers/leg-left.png",
+    "prompt": "prompts/leg-left.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "leg-right",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-551707ab-cf26-4c11-9cad-ee6df191492b.png",
+    "output": "layers/leg-right.png",
+    "prompt": "prompts/leg-right.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "brow-left",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-4322b1d9-8ab5-44ec-8be1-3b8f446d000b.png",
+    "output": "layers/brow-left.png",
+    "prompt": "prompts/brow-left.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "brow-right",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-becbe65e-a08c-4392-9cf7-0c938ba22ef6.png",
+    "output": "layers/brow-right.png",
+    "prompt": "prompts/brow-right.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "upper-arm-left-clean",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-78be39ce-251b-4b6b-a789-a2a52d88a965.png",
+    "output": "layers/upper-arm-left-clean.png",
+    "prompt": "prompts/upper-arm-left-clean.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "forearm-hand-left-clean",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-5360722c-84e5-447f-85bc-bc2ce113726b.png",
+    "output": "layers/forearm-hand-left-clean.png",
+    "prompt": "prompts/forearm-hand-left-clean.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "hair-bangs-clean",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-08542d61-6930-4403-bd07-94f83af9e8be.png",
+    "output": "layers/hair-bangs-clean.png",
+    "prompt": "prompts/hair-bangs-clean.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  },
+  {
+    "name": "torso-short",
+    "source": "D:\\CodexData\\generated_images\\01a180d2-2bfb-70d3-802b-10423a349d51\\exec-3e55d2e5-6c9b-447b-99eb-5c31f610f9c0.png",
+    "output": "layers/torso-short.png",
+    "prompt": "prompts/torso-short.txt",
+    "method": "Built-in imagegen; PNG bytes copied without editing"
+  }
+]

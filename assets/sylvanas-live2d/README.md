@@ -6,7 +6,7 @@ v2 增加鼠标视线跟随、内置普通眨眼和打哈欠，并保留循环�
 
 ![v2 模型预览](output/v2/preview.png)
 
-## 导入 AIRI
+## 导入 wow-companion
 
 1. 下载 `output/sylvanas-chibi-v2.live2d.zip`，保持 ZIP 完整。
 2. 打开“设置 → 模型 → 选择模型 → 导入 → Live2D”，选择 ZIP。
@@ -49,7 +49,7 @@ v2 模型包需要重新导入并选中，旧模型卡片不会自动变成 v2�
 - 外观：紫色兜帽、银发、灰蓝肤色、红瞳。
 - 比例：约 2.5 头身。
 - 气质：冷傲中带一点傲娇，适合日常桌面陪伴。
-- 最终格式：Live2D，保留可编辑源文件，交付 AIRI 可导入的模型包。
+- 最终格式：Live2D，保留可编辑源文件，交付 wow-companion 可导入的模型包。
 
 ## 文件与制作来源
 
@@ -57,7 +57,7 @@ v2 模型包需要重新导入并选中，旧模型卡片不会自动变成 v2�
 
 | 文件 | 内容 |
 | --- | --- |
-| [output/sylvanas-chibi-v2.live2d.zip](output/sylvanas-chibi-v2.live2d.zip) | 当前 AIRI 导入包，包含真实 MOC3、贴图、模型设置与 Idle/Yawn 动作 |
+| [output/sylvanas-chibi-v2.live2d.zip](output/sylvanas-chibi-v2.live2d.zip) | 当前 wow-companion 导入包，包含真实 MOC3、贴图、模型设置与 Idle/Yawn 动作 |
 | [output/v2/preview.png](output/v2/preview.png) | v2 运行模型的实际渲染预览 |
 | [视线与哈欠视频](output/v2/browser-validation/gaze-and-yawn.webm) | 浏览器画布录制，展示鼠标九方向视线与一次哈欠 |
 | [动作查看页](output/v2/browser-validation/motion-preview.html) | 视频、视线对照与哈欠时间点截图 |

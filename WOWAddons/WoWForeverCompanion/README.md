@@ -25,8 +25,8 @@
 
 以下保留旧版本开发记录；当前传输与存档边界见相邻链接。
 
-See [item archive capture and transfer](../../airi/docs/ai/adr/wow-item-storage.md) for carried items, bank coverage and completeness limits.
-通信链路、当前版本、存档边界和排查步骤见 [游戏插件与 AIRI 通信说明](../wow-addon-airi-communication.md)。下方保留各功能的开发记录。
+See [item archive capture and transfer](../../wow-companion/docs/ai/adr/wow-item-storage.md) for carried items, bank coverage and completeness limits.
+通信链路、当前版本、存档边界和排查步骤见 [游戏插件与 wow-companion 通信说明](../wow-addon-wow-companion-communication.md)。下方保留各功能的开发记录。
 
 ## 登录内脱战计数（2.23.0 独立 life 帧）
 

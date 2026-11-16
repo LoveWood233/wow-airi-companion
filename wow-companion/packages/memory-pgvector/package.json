@@ -1,0 +1,30 @@
+{
+  "name": "@wow-companion/memory-pgvector",
+  "type": "module",
+  "version": "0.12.0-beta.5",
+  "private": true,
+  "description": "",
+  "author": {
+    "name": "LoveWood233",
+    "url": "https://github.com/LoveWood233"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/packages/memory-pgvector"
+  },
+  "keywords": [],
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@guiiai/logg": "catalog:",
+    "@wow-companion/server-sdk": "workspace:^",
+    "drizzle-orm": "catalog:",
+    "postgres": "catalog:"
+  },
+  "devDependencies": {
+    "tsx": "catalog:"
+  }
+}

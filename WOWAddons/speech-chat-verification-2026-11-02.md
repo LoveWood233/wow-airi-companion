@@ -1,6 +1,6 @@
 # 语音文字移入聊天框
 
-日期：2026-11-02。实际桌面源码：`I:\GameTools\wow-airi-companion\airi`。
+日期：2026-11-02。实际桌面源码：`I:\GameTools\wow-companion\wow-companion`。
 
 ## 变化
 

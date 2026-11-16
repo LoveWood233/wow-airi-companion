@@ -1,5 +1,5 @@
 
- RUN  v4.1.11 E:/PythonWorkspace/wow-airi-companion/airi/packages/stage-ui-live2d
+ RUN  v4.1.11 E:/PythonWorkspace/wow-companion/wow-companion/packages/stage-ui-live2d
 
 
  Test Files  2 passed (2)

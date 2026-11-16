@@ -1,0 +1,38 @@
+{
+  "name": "@wow-companion/input-gamepad",
+  "type": "module",
+  "version": "0.12.0-beta.5",
+  "private": true,
+  "description": "Standard Gamepad API input for WOW_COMPANION",
+  "author": {
+    "name": "LoveWood233",
+    "url": "https://github.com/LoveWood233"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LoveWood233/wow-airi-companion.git",
+    "directory": "wow-companion/packages/input-gamepad"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "README.md",
+    "dist",
+    "package.json"
+  ],
+  "scripts": {
+    "test:run": "vitest run --config vitest.config.ts",
+    "build": "tsdown",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

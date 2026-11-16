@@ -1,0 +1,999 @@
+{
+  "scope": "Read-only source PNG dimensions, alpha bounds, and source hashes. No model or rig validation.",
+  "pixel_policy": "No PNG writes, raster edits, compositing, cropping, scaling, or repainting.",
+  "threshold_policy": "Bounding boxes use alpha >= threshold, with exclusive right/bottom edges.",
+  "source_pngs_unchanged": true,
+  "layer_count": 33,
+  "layers": [
+    {
+      "file": "brow-left.png",
+      "source": "../layers/brow-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 63893,
+      "sha256": "4bc8369af144200ea0920dd4ab5330060c421153fbcffc97d8d0ad71a6daeb3d",
+      "alpha_bbox_1": [
+        130,
+        117,
+        1075,
+        1096
+      ],
+      "alpha_bbox_16": [
+        402,
+        354,
+        538,
+        396
+      ],
+      "alpha_bbox_128": [
+        404,
+        354,
+        536,
+        395
+      ],
+      "pixels_alpha_1_to_15": 739,
+      "pixels_alpha_16_plus": 1399
+    },
+    {
+      "file": "brow-right.png",
+      "source": "../layers/brow-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 64252,
+      "sha256": "9454aa4e3146dba8ed4debe3a4a3e6f193dd44c6d78ea0daf5ea48ca8ccbdb78",
+      "alpha_bbox_1": [
+        19,
+        37,
+        815,
+        1320
+      ],
+      "alpha_bbox_16": [
+        592,
+        338,
+        754,
+        383
+      ],
+      "alpha_bbox_128": [
+        595,
+        339,
+        753,
+        382
+      ],
+      "pixels_alpha_1_to_15": 1240,
+      "pixels_alpha_16_plus": 1278
+    },
+    {
+      "file": "ear-left.png",
+      "source": "../layers/ear-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 101242,
+      "sha256": "8a7d8d49ca90685f1c28425d77fb45b5601f2b473edd0a86ac24b768aa00976d",
+      "alpha_bbox_1": [
+        89,
+        61,
+        1073,
+        1207
+      ],
+      "alpha_bbox_16": [
+        237,
+        309,
+        476,
+        545
+      ],
+      "alpha_bbox_128": [
+        238,
+        309,
+        473,
+        542
+      ],
+      "pixels_alpha_1_to_15": 1957,
+      "pixels_alpha_16_plus": 17156
+    },
+    {
+      "file": "ear-right.png",
+      "source": "../layers/ear-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 87910,
+      "sha256": "26eea05656b2d49ffda5c0801fe4212511a2a221992a06534d5741c80a6e6bd6",
+      "alpha_bbox_1": [
+        194,
+        79,
+        968,
+        1320
+      ],
+      "alpha_bbox_16": [
+        719,
+        304,
+        907,
+        498
+      ],
+      "alpha_bbox_128": [
+        720,
+        304,
+        906,
+        497
+      ],
+      "pixels_alpha_1_to_15": 1142,
+      "pixels_alpha_16_plus": 11970
+    },
+    {
+      "file": "eye-lash-upper-left.png",
+      "source": "../layers/eye-lash-upper-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 61291,
+      "sha256": "d49354f497c1893c2f54ea87a495776c366e8d1d5547926b46a72e4a74de84bd",
+      "alpha_bbox_1": [
+        57,
+        314,
+        963,
+        1220
+      ],
+      "alpha_bbox_16": [
+        371,
+        429,
+        519,
+        475
+      ],
+      "alpha_bbox_128": [
+        374,
+        431,
+        516,
+        473
+      ],
+      "pixels_alpha_1_to_15": 974,
+      "pixels_alpha_16_plus": 2109
+    },
+    {
+      "file": "eye-lash-upper-right.png",
+      "source": "../layers/eye-lash-upper-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 64703,
+      "sha256": "4a778fbdb82f02296d5f26a66f33ad8bcfef9bfaa4886b4030d92787067b1e8d",
+      "alpha_bbox_1": [
+        49,
+        19,
+        1058,
+        1412
+      ],
+      "alpha_bbox_16": [
+        571,
+        412,
+        714,
+        466
+      ],
+      "alpha_bbox_128": [
+        575,
+        414,
+        711,
+        464
+      ],
+      "pixels_alpha_1_to_15": 2148,
+      "pixels_alpha_16_plus": 2165
+    },
+    {
+      "file": "eye-line-lower-left.png",
+      "source": "../layers/eye-line-lower-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 59023,
+      "sha256": "c66326e0ee6fb4901e0f4ff5b783233a6f13992a069823e56772bc6cbf13268a",
+      "alpha_bbox_1": [
+        0,
+        160,
+        904,
+        1349
+      ],
+      "alpha_bbox_16": [
+        440,
+        517,
+        514,
+        529
+      ],
+      "alpha_bbox_128": [
+        441,
+        518,
+        510,
+        528
+      ],
+      "pixels_alpha_1_to_15": 451,
+      "pixels_alpha_16_plus": 249
+    },
+    {
+      "file": "eye-line-lower-right.png",
+      "source": "../layers/eye-line-lower-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 59801,
+      "sha256": "4fb2bfc6f42e207933bc49333b5aecbab4388ee7a39a621d64727406f84d7733",
+      "alpha_bbox_1": [
+        0,
+        195,
+        987,
+        1301
+      ],
+      "alpha_bbox_16": [
+        603,
+        482,
+        691,
+        501
+      ],
+      "alpha_bbox_128": [
+        604,
+        483,
+        690,
+        500
+      ],
+      "pixels_alpha_1_to_15": 701,
+      "pixels_alpha_16_plus": 481
+    },
+    {
+      "file": "eye-white-left.png",
+      "source": "../layers/eye-white-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 64517,
+      "sha256": "1d3e487ec13e56bd32c82cf90d6f11c943c03ad4b9df86399d3b70d4c463edfc",
+      "alpha_bbox_1": [
+        66,
+        39,
+        1038,
+        1333
+      ],
+      "alpha_bbox_16": [
+        424,
+        460,
+        524,
+        499
+      ],
+      "alpha_bbox_128": [
+        426,
+        461,
+        523,
+        498
+      ],
+      "pixels_alpha_1_to_15": 590,
+      "pixels_alpha_16_plus": 2561
+    },
+    {
+      "file": "eye-white-right.png",
+      "source": "../layers/eye-white-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 63922,
+      "sha256": "e7a7353931b6a4dd451fc66ffc87d03ca1ddcf181973902c233d66e4a192bd81",
+      "alpha_bbox_1": [
+        72,
+        53,
+        959,
+        1387
+      ],
+      "alpha_bbox_16": [
+        583,
+        436,
+        682,
+        482
+      ],
+      "alpha_bbox_128": [
+        585,
+        437,
+        681,
+        481
+      ],
+      "pixels_alpha_1_to_15": 1096,
+      "pixels_alpha_16_plus": 2927
+    },
+    {
+      "file": "face-skin.png",
+      "source": "../layers/face-skin.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 146684,
+      "sha256": "f82fe02dcda00328880dc2d9a52cc063b49477895edf8caa9bf3414bdc38c6f6",
+      "alpha_bbox_1": [
+        122,
+        72,
+        1013,
+        1220
+      ],
+      "alpha_bbox_16": [
+        406,
+        288,
+        684,
+        593
+      ],
+      "alpha_bbox_128": [
+        407,
+        289,
+        683,
+        592
+      ],
+      "pixels_alpha_1_to_15": 1695,
+      "pixels_alpha_16_plus": 63629
+    },
+    {
+      "file": "forearm-hand-left-clean.png",
+      "source": "../layers/forearm-hand-left-clean.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 119120,
+      "sha256": "da583ba4f6f844e2c93fdd27f1983319d8342b718bc6518ba56fe4135bd2d329",
+      "alpha_bbox_1": [
+        234,
+        537,
+        1000,
+        1240
+      ],
+      "alpha_bbox_16": [
+        313,
+        688,
+        508,
+        976
+      ],
+      "alpha_bbox_128": [
+        313,
+        689,
+        507,
+        975
+      ],
+      "pixels_alpha_1_to_15": 2213,
+      "pixels_alpha_16_plus": 22831
+    },
+    {
+      "file": "forearm-hand-left.png",
+      "source": "../layers/forearm-hand-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 285575,
+      "sha256": "f5f76b1e4badcd208928d844025d32ebbf64b8988b06ed0355eaa76c43e5cae9",
+      "alpha_bbox_1": [
+        95,
+        131,
+        970,
+        1156
+      ],
+      "alpha_bbox_16": [
+        312,
+        688,
+        509,
+        974
+      ],
+      "alpha_bbox_128": [
+        313,
+        688,
+        505,
+        973
+      ],
+      "pixels_alpha_1_to_15": 374825,
+      "pixels_alpha_16_plus": 23086
+    },
+    {
+      "file": "forearm-hand-right.png",
+      "source": "../layers/forearm-hand-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 96483,
+      "sha256": "ab164f927499d273d34217b1ec46908dfad459d37784b4feb40ef2936f119ffe",
+      "alpha_bbox_1": [
+        130,
+        69,
+        1113,
+        1184
+      ],
+      "alpha_bbox_16": [
+        672,
+        707,
+        827,
+        922
+      ],
+      "alpha_bbox_128": [
+        673,
+        707,
+        827,
+        921
+      ],
+      "pixels_alpha_1_to_15": 1630,
+      "pixels_alpha_16_plus": 14247
+    },
+    {
+      "file": "hair-back.png",
+      "source": "../layers/hair-back.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 569125,
+      "sha256": "718b65bfc4886a6f2f73af0a93253cb9abb9d17bb2818a9cbeed766ad379047f",
+      "alpha_bbox_1": [
+        154,
+        117,
+        1059,
+        1224
+      ],
+      "alpha_bbox_16": [
+        265,
+        197,
+        871,
+        886
+      ],
+      "alpha_bbox_128": [
+        266,
+        198,
+        870,
+        885
+      ],
+      "pixels_alpha_1_to_15": 15327,
+      "pixels_alpha_16_plus": 246648
+    },
+    {
+      "file": "hair-bangs-clean.png",
+      "source": "../layers/hair-bangs-clean.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 207515,
+      "sha256": "8427f11b77729ac6c78d3deb51c8bba78ca0cd5c077faa0996dc9d84780ba0b3",
+      "alpha_bbox_1": [
+        75,
+        189,
+        853,
+        976
+      ],
+      "alpha_bbox_16": [
+        341,
+        248,
+        816,
+        621
+      ],
+      "alpha_bbox_128": [
+        345,
+        249,
+        813,
+        619
+      ],
+      "pixels_alpha_1_to_15": 7012,
+      "pixels_alpha_16_plus": 53556
+    },
+    {
+      "file": "hair-bangs.png",
+      "source": "../layers/hair-bangs.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 212321,
+      "sha256": "bfa52cfb3ac25441239ef17b2494424b7688c64fd77b88563be06f8a13f613db",
+      "alpha_bbox_1": [
+        59,
+        70,
+        1089,
+        1376
+      ],
+      "alpha_bbox_16": [
+        345,
+        247,
+        811,
+        618
+      ],
+      "alpha_bbox_128": [
+        352,
+        247,
+        806,
+        615
+      ],
+      "pixels_alpha_1_to_15": 19038,
+      "pixels_alpha_16_plus": 51440
+    },
+    {
+      "file": "hair-side-left.png",
+      "source": "../layers/hair-side-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 199988,
+      "sha256": "f14899d565dd98df7dbc9c3b7971f80d5554f005f8a1ed57725cac1421f7f6d0",
+      "alpha_bbox_1": [
+        176,
+        36,
+        930,
+        1350
+      ],
+      "alpha_bbox_16": [
+        258,
+        259,
+        549,
+        833
+      ],
+      "alpha_bbox_128": [
+        259,
+        260,
+        548,
+        832
+      ],
+      "pixels_alpha_1_to_15": 8170,
+      "pixels_alpha_16_plus": 52589
+    },
+    {
+      "file": "hair-side-right.png",
+      "source": "../layers/hair-side-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 203235,
+      "sha256": "b5ce318074a6296ceac4a7eb264a0a605e33c80a1b41feb3678160ccb4c0b3ef",
+      "alpha_bbox_1": [
+        100,
+        55,
+        1123,
+        1354
+      ],
+      "alpha_bbox_16": [
+        622,
+        274,
+        909,
+        877
+      ],
+      "alpha_bbox_128": [
+        623,
+        276,
+        908,
+        876
+      ],
+      "pixels_alpha_1_to_15": 6766,
+      "pixels_alpha_16_plus": 52481
+    },
+    {
+      "file": "hood-shell.png",
+      "source": "../layers/hood-shell.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 227381,
+      "sha256": "441b0801b3903cd4d9a791227adda05c06b86473c5ce28059c8b6932c4126b77",
+      "alpha_bbox_1": [
+        73,
+        102,
+        1105,
+        1140
+      ],
+      "alpha_bbox_16": [
+        302,
+        125,
+        841,
+        584
+      ],
+      "alpha_bbox_128": [
+        303,
+        125,
+        840,
+        584
+      ],
+      "pixels_alpha_1_to_15": 4986,
+      "pixels_alpha_16_plus": 80324
+    },
+    {
+      "file": "iris-left.png",
+      "source": "../layers/iris-left.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 61493,
+      "sha256": "2ebd63e81fcc85b8a1f0adcc46324de28a8994b346c6c35ac8b1f07204c2fdb9",
+      "alpha_bbox_1": [
+        300,
+        19,
+        1011,
+        1025
+      ],
+      "alpha_bbox_16": [
+        441,
+        473,
+        488,
+        523
+      ],
+      "alpha_bbox_128": [
+        442,
+        474,
+        488,
+        523
+      ],
+      "pixels_alpha_1_to_15": 337,
+      "pixels_alpha_16_plus": 1891
+    },
+    {
+      "file": "iris-right.png",
+      "source": "../layers/iris-right.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 64671,
+      "sha256": "6e3e332fb5a6587700eaf2baaf52910d60f5b2f2be8d45aab6bb939d0157d4e2",
+      "alpha_bbox_1": [
+        405,
+        37,
+        979,
+        1349
+      ],
+      "alpha_bbox_16": [
+        590,
+        457,
+        644,
+        512
+      ],
+      "alpha_bbox_128": [
+        590,
+        457,
+        643,
+        512
+      ],
+      "pixels_alpha_1_to_15": 506,
+      "pixels_alpha_16_plus": 2424
+    },
+    {
+      "file": "leg-left.png",
+      "source": "../layers/leg-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 129344,
+      "sha256": "574eaff1eb850d0e4bfa606ae39d01590296f4475c76b3b15fd7f9481b21360b",
+      "alpha_bbox_1": [
+        31,
+        55,
+        1057,
+        1303
+      ],
+      "alpha_bbox_16": [
+        460,
+        852,
+        569,
+        1242
+      ],
+      "alpha_bbox_128": [
+        461,
+        853,
+        569,
+        1242
+      ],
+      "pixels_alpha_1_to_15": 1939,
+      "pixels_alpha_16_plus": 31077
+    },
+    {
+      "file": "leg-right.png",
+      "source": "../layers/leg-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 131707,
+      "sha256": "d49c20e3960371ed0af783d0e8fc2bb40202c737b6fdf794fc08b5232162a7f1",
+      "alpha_bbox_1": [
+        98,
+        166,
+        1083,
+        1336
+      ],
+      "alpha_bbox_16": [
+        596,
+        812,
+        707,
+        1241
+      ],
+      "alpha_bbox_128": [
+        597,
+        813,
+        706,
+        1241
+      ],
+      "pixels_alpha_1_to_15": 2040,
+      "pixels_alpha_16_plus": 33487
+    },
+    {
+      "file": "lip-lower.png",
+      "source": "../layers/lip-lower.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 65780,
+      "sha256": "51238491388ea08de9787b2f45315167cedd221b19b075fe1705b9aaa651dc12",
+      "alpha_bbox_1": [
+        0,
+        21,
+        1129,
+        1376
+      ],
+      "alpha_bbox_16": [
+        552,
+        479,
+        594,
+        488
+      ],
+      "alpha_bbox_128": [
+        553,
+        480,
+        592,
+        487
+      ],
+      "pixels_alpha_1_to_15": 5530,
+      "pixels_alpha_16_plus": 137
+    },
+    {
+      "file": "lip-upper.png",
+      "source": "../layers/lip-upper.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 74049,
+      "sha256": "9d36f39158a940430aa76fcf1a9bf51d94c7ca2caf826b4dabf15ae1a61972f6",
+      "alpha_bbox_1": [
+        403,
+        301,
+        1067,
+        670
+      ],
+      "alpha_bbox_16": [
+        553,
+        487,
+        597,
+        496
+      ],
+      "alpha_bbox_128": [
+        555,
+        487,
+        596,
+        495
+      ],
+      "pixels_alpha_1_to_15": 23736,
+      "pixels_alpha_16_plus": 166
+    },
+    {
+      "file": "mouth-inner.png",
+      "source": "../layers/mouth-inner.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 60667,
+      "sha256": "4ea014a6467b5e325b569028b6d59e82b064bb7621220106b7973a9fa894f73e",
+      "alpha_bbox_1": [
+        98,
+        167,
+        630,
+        1240
+      ],
+      "alpha_bbox_16": [
+        557,
+        495,
+        593,
+        515
+      ],
+      "alpha_bbox_128": [
+        558,
+        496,
+        593,
+        515
+      ],
+      "pixels_alpha_1_to_15": 208,
+      "pixels_alpha_16_plus": 560
+    },
+    {
+      "file": "torso-short.png",
+      "source": "../layers/torso-short.png",
+      "size": [
+        1082,
+        1454
+      ],
+      "bytes": 270088,
+      "sha256": "d3ed78db1cf4568505cf7f209b777612291ca67f9727b97e3e89e5b177c2dc70",
+      "alpha_bbox_1": [
+        114,
+        110,
+        987,
+        1413
+      ],
+      "alpha_bbox_16": [
+        378,
+        600,
+        704,
+        1080
+      ],
+      "alpha_bbox_128": [
+        379,
+        601,
+        703,
+        1079
+      ],
+      "pixels_alpha_1_to_15": 3975,
+      "pixels_alpha_16_plus": 91971
+    },
+    {
+      "file": "torso.png",
+      "source": "../layers/torso.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 294507,
+      "sha256": "6b7e89bad4dc11d7e6356d1c10cc63ec5f5ae0b66e1724c6c8526813f778636b",
+      "alpha_bbox_1": [
+        122,
+        79,
+        968,
+        1302
+      ],
+      "alpha_bbox_16": [
+        407,
+        544,
+        737,
+        1114
+      ],
+      "alpha_bbox_128": [
+        408,
+        545,
+        736,
+        1113
+      ],
+      "pixels_alpha_1_to_15": 3679,
+      "pixels_alpha_16_plus": 108606
+    },
+    {
+      "file": "upper-arm-left-clean.png",
+      "source": "../layers/upper-arm-left-clean.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 135268,
+      "sha256": "ee4beaa6aff39d9e7b2c2eb8c64c71b922cdcb4d746ec5fb8147e0d9b99d5e93",
+      "alpha_bbox_1": [
+        210,
+        79,
+        1105,
+        1238
+      ],
+      "alpha_bbox_16": [
+        350,
+        542,
+        517,
+        832
+      ],
+      "alpha_bbox_128": [
+        351,
+        543,
+        516,
+        831
+      ],
+      "pixels_alpha_1_to_15": 3171,
+      "pixels_alpha_16_plus": 30690
+    },
+    {
+      "file": "upper-arm-left.png",
+      "source": "../layers/upper-arm-left.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 164157,
+      "sha256": "594994568ed86c445bc9714845f75b2612c94e4ae6c5f4dd3d7e94a26b56c325",
+      "alpha_bbox_1": [
+        220,
+        229,
+        1059,
+        996
+      ],
+      "alpha_bbox_16": [
+        587,
+        544,
+        809,
+        902
+      ],
+      "alpha_bbox_128": [
+        588,
+        544,
+        808,
+        901
+      ],
+      "pixels_alpha_1_to_15": 2074,
+      "pixels_alpha_16_plus": 47009
+    },
+    {
+      "file": "upper-arm-right.png",
+      "source": "../layers/upper-arm-right.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 132857,
+      "sha256": "e1c2edc0a814e07e68147418c1624586214014f028fd807887d77f80df046bc9",
+      "alpha_bbox_1": [
+        120,
+        93,
+        1123,
+        1190
+      ],
+      "alpha_bbox_16": [
+        615,
+        543,
+        781,
+        831
+      ],
+      "alpha_bbox_128": [
+        616,
+        543,
+        781,
+        830
+      ],
+      "pixels_alpha_1_to_15": 2126,
+      "pixels_alpha_16_plus": 29602
+    },
+    {
+      "file": "cape-back-v1.png",
+      "source": "../../layers/cape-back-v1.png",
+      "size": [
+        1143,
+        1376
+      ],
+      "bytes": 324066,
+      "sha256": "1865189fe9373d029424b51f6b563c27e676dd4c174a2aedffa1edb404748db3",
+      "alpha_bbox_1": [
+        146,
+        153,
+        904,
+        1312
+      ],
+      "alpha_bbox_16": [
+        316,
+        573,
+        841,
+        1156
+      ],
+      "alpha_bbox_128": [
+        316,
+        574,
+        840,
+        1155
+      ],
+      "pixels_alpha_1_to_15": 5729,
+      "pixels_alpha_16_plus": 169545
+    }
+  ]
+}

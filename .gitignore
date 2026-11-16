@@ -18,7 +18,7 @@ dist-*/
 WOWAddons/WoWCompanion-*.zip
 WOWAddons/WoWCompanionDataHub-*.zip
 WOWAddons/output/
-airi/apps/stage-tamagotchi/resources/wow-companion-python/
+wow-companion/apps/stage-tamagotchi/resources/wow-companion-python/
 **/bridge-config*.json*
 !**/bridge-config.example.json
 
@@ -42,4 +42,4 @@ SavedVariables/
 WOWAddons/tmp/
 
 # Interrupted original download
-AIRI-WoW/
+WOW_COMPANION-WoW/

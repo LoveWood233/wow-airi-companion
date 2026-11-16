@@ -1,0 +1,6 @@
+provider: github
+owner: moeru-ai
+repo: wow-companion
+updaterCacheDirName: electron-app-updater
+allowPrerelease: true
+channel: nightly

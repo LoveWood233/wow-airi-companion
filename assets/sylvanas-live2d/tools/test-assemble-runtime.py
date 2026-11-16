@@ -39,7 +39,7 @@ def sample(curve, time):
 
 class AssemblyChecks(unittest.TestCase):
     def setUp(self):
-        self.temporary = tempfile.TemporaryDirectory(prefix="wow-airi-live2d-motion-check-")
+        self.temporary = tempfile.TemporaryDirectory(prefix="wow-wow-companion-live2d-motion-check-")
         self.directory = Path(self.temporary.name).resolve()
         self.assertTrue(self.directory.is_relative_to(Path(tempfile.gettempdir()).resolve()))
 

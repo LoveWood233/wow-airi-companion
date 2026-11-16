@@ -1,0 +1,30 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"],
+      "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/tsconfig.json"]
+    },
+    "test:run": {
+      "dependsOn": ["^build"],
+      "env": ["CI", "NODE_OPTIONS", "TESTING_AUDIO_*"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/.env*",
+        "$TURBO_ROOT$/packages/*/.env*"
+      ]
+    },
+    "@wow-companion/electron-vueuse#build": {
+      "dependsOn": ["@wow-companion/electron-eventa#build"],
+      "outputs": ["dist/**"]
+    },
+    "@wow-companion/electron-native-backdrop#build": {
+      "cache": false,
+      "outputs": ["dist/**"]
+    }
+  }
+}

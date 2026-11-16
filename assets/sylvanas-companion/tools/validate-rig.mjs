@@ -298,7 +298,7 @@ export function validateRigData(skeletonJson, atlasText, image, layoutDocument =
     assert(result.maximumRuntimeOffset > 0.25, `${name} idle deformation did not move its mesh at runtime.`)
     result.maximumRuntimeOffset = Number(result.maximumRuntimeOffset.toFixed(6))
   }
-  // Match AIRI's continuous idle on track 0 and transient emotions on track 1.
+  // Match WOW_COMPANION's continuous idle on track 0 and transient emotions on track 1.
   for (const emotion of ANIMATION_NAMES.filter(name => name !== 'idle')) {
     const skeleton = new Skeleton(data)
     skeleton.setSkinByName('default')

@@ -2,7 +2,7 @@
 
 日期：2026-10-31
 
-桌面项目：`I:\GameTools\airi`
+桌面项目：`I:\GameTools\wow-companion`
 
 桥接项目：`I:\GameTools\WOWAddons\WoWCompanionBridge`
 
@@ -37,14 +37,14 @@
 | 工作目录 | 命令 | 结果 |
 | --- | --- | --- |
 | WOWAddons | `python -m unittest discover -s WoWCompanionBridge -p 'test_*.py'` | 214 项通过 |
-| airi | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-connection-status.browser.test.ts wow-companion.browser.test.ts` | 129 项通过 |
-| airi | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-client.test.ts wow-companion-runtime.test.ts` | 29 项通过，9 项跳过 |
-| airi | `pnpm -F @proj-airi/stage-tamagotchi typecheck` | 通过 |
-| airi | `pnpm -F @proj-airi/stage-tamagotchi build` | 通过 |
-| airi | `pnpm -F @proj-airi/i18n typecheck` | 通过 |
-| airi | `pnpm -F @proj-airi/i18n build` | 通过 |
-| airi | `pnpm lint` | 0 错误、670 项既有警告 |
-| airi | `pnpm typecheck` | 既有 scenarios-stage-tamagotchi-browser 包缺少 vue-tsc，未通过；本次桌面独立检查通过 |
+| wow-companion | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser wow-connection-status.browser.test.ts wow-companion.browser.test.ts` | 129 项通过 |
+| wow-companion | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-client.test.ts wow-companion-runtime.test.ts` | 29 项通过，9 项跳过 |
+| wow-companion | `pnpm -F @wow-companion/stage-tamagotchi typecheck` | 通过 |
+| wow-companion | `pnpm -F @wow-companion/stage-tamagotchi build` | 通过 |
+| wow-companion | `pnpm -F @wow-companion/i18n typecheck` | 通过 |
+| wow-companion | `pnpm -F @wow-companion/i18n build` | 通过 |
+| wow-companion | `pnpm lint` | 0 错误、670 项既有警告 |
+| wow-companion | `pnpm typecheck` | 既有 scenarios-stage-tamagotchi-browser 包缺少 vue-tsc，未通过；本次桌面独立检查通过 |
 
 自动检查覆盖移动、缩放、窗口在采集中变化、冻结帧、错误协议、持久化失败、重启重新验证、窗口查询限频、旧校准写入失效、重复分片、超时、重试接口及中文窄屏深色布局。
 模型与语音未发起真实请求。窗口测试为合成数据，未实际操作用户游戏或写入用户当前校准文件。
@@ -52,11 +52,11 @@
 
 ## 交付
 
-- [设计记录](/I:/GameTools/airi/docs/ai/adr/wow-companion-connection.md)
+- [设计记录](/I:/GameTools/wow-companion/docs/ai/adr/wow-companion-connection.md)
 - [桥接说明](/I:/GameTools/WOWAddons/WoWCompanionBridge/README.md)
 - [窗口绑定与局部捕获](/I:/GameTools/WOWAddons/WoWCompanionBridge/window.py)
 - [校准确认与保存](/I:/GameTools/WOWAddons/WoWCompanionBridge/connection.py)
-- [连接诊断界面](/I:/GameTools/airi/apps/stage-tamagotchi/src/renderer/components/wow-connection-status.vue)
+- [连接诊断界面](/I:/GameTools/wow-companion/apps/stage-tamagotchi/src/renderer/components/wow-connection-status.vue)
 - 截图：`I:\GameTools\WOWAddons\output\connection`
 - 日志：`I:\GameTools\WOWAddons\logs\connection-*.log`
 

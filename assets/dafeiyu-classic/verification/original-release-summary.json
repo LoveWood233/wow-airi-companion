@@ -154,6 +154,6 @@
     "This is image interpolation, not a skeletal rig. Some occluded contours can still soften or overlap; continuity metrics do not prove anatomically valid joints.",
     "Native import was verified in temporary profiles, not in the user current Electron window."
   ],
-  "airiCommit": "e3ddb35f8bf692c4fe3f8284caae9f4e4d526790",
+  "wow-companionCommit": "e3ddb35f8bf692c4fe3f8284caae9f4e4d526790",
   "dshPetCommit": "be4536da0ca71947058777d904874977ab9ab841"
 }

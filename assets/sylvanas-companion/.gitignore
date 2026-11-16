@@ -9,4 +9,4 @@ output/*
 !output/grip-closeup-idle.png
 !output/grip-closeup-ready.png
 !output/validation-report.json
-!output/airi-loader-report.json
+!output/wow-companion-loader-report.json

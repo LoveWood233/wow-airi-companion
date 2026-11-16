@@ -16,10 +16,10 @@
 | --- | --- |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-snapshot-request.test.ts wow-companion-loadout-context.test.ts` | 28 项通过 |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project browser src/renderer/pages/settings/wow-companion.browser.test.ts` | 最终 123 项通过；首次启动遇到动态模块加载失败，重试后通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/i18n build` | 通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/i18n build` | 通过 |
 | 本次 TypeScript 文件与中英文文案专项 ESLint | 通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi typecheck` | 最终通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi build` | 最终通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi typecheck` | 最终通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi build` | 最终通过 |
 | `pnpm --config.verify-deps-before-run=false lint` | 最终 0 错误、670 警告 |
 | `pnpm --config.verify-deps-before-run=false typecheck` | 被现有 scenarios-stage-tamagotchi-browser 缺少 vue-tsc 阻塞 |
 

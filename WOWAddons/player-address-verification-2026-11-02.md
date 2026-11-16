@@ -19,12 +19,12 @@
 
 | 目录 | 命令（公共前缀之后） | 结果 |
 | --- | --- | --- |
-| `airi/apps/stage-tamagotchi` | `exec vitest run --project=node wow-companion-player-address.test.ts wow-player-address-request.test.ts` | 93 项通过 |
-| `airi/apps/stage-tamagotchi` | `exec vitest run --project=browser wow-companion.browser.test.ts wow-player-address-settings.browser.test.ts companion-chat-prompt.browser.test.ts InteractiveArea.browser.test.ts` | 156 项通过 |
-| `airi/apps/stage-tamagotchi` | `typecheck` | 通过 |
-| `airi/apps/stage-tamagotchi` | `build` | 通过，已更新运行目录的 `out` |
-| `airi` | `lint` | 通过，0 个错误，670 个已有警告 |
-| `airi` | `typecheck` | 未通过，见下方说明 |
+| `wow-companion/apps/stage-tamagotchi` | `exec vitest run --project=node wow-companion-player-address.test.ts wow-player-address-request.test.ts` | 93 项通过 |
+| `wow-companion/apps/stage-tamagotchi` | `exec vitest run --project=browser wow-companion.browser.test.ts wow-player-address-settings.browser.test.ts companion-chat-prompt.browser.test.ts InteractiveArea.browser.test.ts` | 156 项通过 |
+| `wow-companion/apps/stage-tamagotchi` | `typecheck` | 通过 |
+| `wow-companion/apps/stage-tamagotchi` | `build` | 通过，已更新运行目录的 `out` |
+| `wow-companion` | `lint` | 通过，0 个错误，670 个已有警告 |
+| `wow-companion` | `typecheck` | 未通过，见下方说明 |
 
 已对改动的 TypeScript、Vue 文件执行定向 ESLint。`git diff --check` 通过。
 
@@ -34,7 +34,7 @@
 
 浏览器测试存在原有的 ResizeObserver 和 UnoCSS 警告，最终测试结果及退出码通过。
 
-截图已人工检查：`airi/apps/stage-tamagotchi/src/renderer/pages/settings/__screenshots__/wow-player-address-390.png`。
+截图已人工检查：`wow-companion/apps/stage-tamagotchi/src/renderer/pages/settings/__screenshots__/wow-player-address-390.png`。
 
 日志位于 `I:/GameTools/WOWAddons/logs/player-address-*.log`。
 

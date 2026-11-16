@@ -33,7 +33,7 @@ await fs.mkdir(options.out, { recursive: true })
 
 const { rolldown } = await import(pathToFileURL(path.join(options.toolchain, 'rolldown/dist/index.mjs')).href)
 const { chromium } = await import(pathToFileURL(path.join(options.toolchain, 'playwright/index.mjs')).href)
-const store = path.join(options.repo, 'airi/node_modules/.pnpm')
+const store = path.join(options.repo, 'wow-companion/node_modules/.pnpm')
 const entries = await fs.readdir(store)
 const resources = new Map()
 const hashes = []
@@ -90,25 +90,25 @@ for (const [name, exported] of Object.entries(exportsByPackage)) {
   imports[name] = url
 }
 const sources = {
-  'airi-eye-blink': 'composables/live2d/eye-blink.ts',
-  'airi-model-focus': 'utils/model-focus.ts',
-  'airi-live2d-zip-loader': 'utils/live2d-zip-loader.ts',
-  'airi-live2d-validator': 'utils/live2d-validator.ts',
-  'airi-live2d-preview': 'utils/live2d-preview.ts',
+  'wow-companion-eye-blink': 'composables/live2d/eye-blink.ts',
+  'wow-companion-model-focus': 'utils/model-focus.ts',
+  'wow-companion-live2d-zip-loader': 'utils/live2d-zip-loader.ts',
+  'wow-companion-live2d-validator': 'utils/live2d-validator.ts',
+  'wow-companion-live2d-preview': 'utils/live2d-preview.ts',
 }
-const sourceRoot = path.join(options.repo, 'airi/packages/stage-ui-live2d/src')
+const sourceRoot = path.join(options.repo, 'wow-companion/packages/stage-ui-live2d/src')
 if (options.animationProbe) {
   const filename = path.join(sourceRoot, 'composables/live2d/motion-manager.ts')
   const bytes = await fs.readFile(filename)
   if (!bytes.toString('utf8').includes('delete internalModel.breath')) throw new Error('Review changed production SDK breath disabling implementation before probing animation')
-  hashes.push({ path: filename, sha256: hash(bytes), bytes: bytes.length, purpose: 'SDK breath disabling behavior reference, not the full AIRI motion-plugin runtime' })
+  hashes.push({ path: filename, sha256: hash(bytes), bytes: bytes.length, purpose: 'SDK breath disabling behavior reference, not the full WOW_COMPANION motion-plugin runtime' })
 }
 const cropPath = path.join(await packageDirectory('@lemonneko/crop-empty-pixels', '0.1.1'), 'dist/index.js')
 const bundle = await rolldown({
   input: options.entry ?? path.join(directory, 'browser-entry.mjs'),
   external: id => Object.hasOwn(imports, id),
   plugins: [{
-    name: 'current-airi-source',
+    name: 'current-wow-companion-source',
     resolveId(id) {
       if (sources[id]) return path.join(sourceRoot, sources[id])
       if (id === '@lemonneko/crop-empty-pixels') return cropPath
@@ -129,7 +129,7 @@ try {
   }
 }
 finally { await bundle.close() }
-const html = `<!doctype html><meta charset="utf-8"><title>Actual AIRI Live2D utility validation</title><style>body{background:#657080;color:white;font:16px sans-serif}img,canvas{max-width:700px;max-height:840px}</style><h1>Actual AIRI Live2D utilities</h1><img id="preview" alt="AIRI ZIP preview"><canvas id="runtime"></canvas>${scripts.map(url => `<script src="${url}"></script>`).join('')}<script type="importmap">${JSON.stringify({ imports })}</script><script type="module" src="/bundle.mjs"></script>`
+const html = `<!doctype html><meta charset="utf-8"><title>Actual WOW_COMPANION Live2D utility validation</title><style>body{background:#657080;color:white;font:16px sans-serif}img,canvas{max-width:700px;max-height:840px}</style><h1>Actual WOW_COMPANION Live2D utilities</h1><img id="preview" alt="WOW_COMPANION ZIP preview"><canvas id="runtime"></canvas>${scripts.map(url => `<script src="${url}"></script>`).join('')}<script type="importmap">${JSON.stringify({ imports })}</script><script type="module" src="/bundle.mjs"></script>`
 resources.set('/', { contentType: 'text/html', bytes: Buffer.from(html) })
 if (options.zip) await resource('/input.zip', options.zip, 'application/zip')
 
@@ -146,7 +146,7 @@ const report = {
   kind: 'Actual repository Live2D ZIP validator, preview utility, and runtime browser inspection',
   ok: false,
   mode: options.prepareOnly ? 'prepare-only-no-model-tested' : options.diagnostic ? 'intermediate-diagnostic-zip-not-final' : 'final-zip',
-  limits: ['This standalone harness does not test AIRI model storage, Electron selection, stage persistence, physics, or speech timing. The animation probe exercises SDK playback, not the full AIRI plugin combination.', 'Browser distributions use the exact installed package versions. Imports share their real globals.', 'Runtime effect checks cover requested parameter boundaries. Only explicitly supplied named states add intermediate or combined-state coverage.', 'A non-empty render requires visual review of the saved PNGs.'],
+  limits: ['This standalone harness does not test WOW_COMPANION model storage, Electron selection, stage persistence, physics, or speech timing. The animation probe exercises SDK playback, not the full WOW_COMPANION plugin combination.', 'Browser distributions use the exact installed package versions. Imports share their real globals.', 'Runtime effect checks cover requested parameter boundaries. Only explicitly supplied named states add intermediate or combined-state coverage.', 'A non-empty render requires visual review of the saved PNGs.'],
   sources: hashes,
   errors,
   consoleMessages,
@@ -199,7 +199,7 @@ try {
       await fs.writeFile(path.join(options.out, name), bytes)
       return { file: name, bytes: bytes.length, sha256: hash(bytes) }
     }
-    if (result.preview) result.preview.image = await savePng('airi-preview.png', result.preview.dataUrl)
+    if (result.preview) result.preview.image = await savePng('wow-companion-preview.png', result.preview.dataUrl)
     if (result.preview) delete result.preview.dataUrl
     if (result.runtime) {
       result.runtime.defaultImage = await savePng('runtime-default.png', result.runtime.defaultPng)

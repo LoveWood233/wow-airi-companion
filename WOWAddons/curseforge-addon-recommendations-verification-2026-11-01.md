@@ -2,8 +2,8 @@
 
 日期：2026-11-01。
 
-实际修改并构建的桌面项目：`I:\GameTools\wow-airi-companion\airi`。
-桌面项目的共享包链接指向 `I:\GameTools\airi\packages`，因此同步了本次涉及的共享聊天卡片行为和中英文翻译，并重建该处 i18n 包。
+实际修改并构建的桌面项目：`I:\GameTools\wow-companion\wow-companion`。
+桌面项目的共享包链接指向 `I:\GameTools\wow-companion\packages`，因此同步了本次涉及的共享聊天卡片行为和中英文翻译，并重建该处 i18n 包。
 
 ## 插件中心故障
 

@@ -4,8 +4,8 @@
 
 桌面端维护两个固定文件：
 
-- `C:/Users/10413/.airi-wow-companion/wow-companion-retail-archive-v1.json`
-- `C:/Users/10413/.airi-wow-companion/wow-companion-forever-archive-v1.json`
+- `C:/Users/10413/.wow-companion/wow-companion-retail-archive-v1.json`
+- `C:/Users/10413/.wow-companion/wow-companion-forever-archive-v1.json`
 
 数据由现有传输码采集，再从经过校验的持久化存储汇总。文件约每 5 秒替换一次，正常退出时再次保存。
 现有金币、装备与等级原始存储继续保留。新文件包含跨账号总额、每个角色的余额、装备、装备获取历史、升级耗时记录及新增收支变化日志。
@@ -26,9 +26,9 @@
 | 命令 | 结果 |
 | --- | --- |
 | `node node_modules/vitest/vitest.mjs run --config apps/stage-tamagotchi/vitest.config.ts --project node wow-companion-archive.test.ts wow-companion-gold.test.ts wow-companion-level-history.test.ts wow-companion-loadouts.test.ts` | 最终 64 项通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi typecheck` | 最终通过 |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-tamagotchi build` | 最终通过 |
-| `pnpm --config.verify-deps-before-run=false exec eslint apps/stage-tamagotchi/src/main/services/airi/wow-companion-archive.ts apps/stage-tamagotchi/src/main/services/airi/wow-companion-archive.test.ts apps/stage-tamagotchi/src/main/services/airi/wow-companion.ts --fix` | 通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi typecheck` | 最终通过 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-tamagotchi build` | 最终通过 |
+| `pnpm --config.verify-deps-before-run=false exec eslint apps/stage-tamagotchi/src/main/services/wow-companion/wow-companion-archive.ts apps/stage-tamagotchi/src/main/services/wow-companion/wow-companion-archive.test.ts apps/stage-tamagotchi/src/main/services/wow-companion/wow-companion.ts --fix` | 通过 |
 | `pnpm --config.verify-deps-before-run=false lint` | 全仓库未通过：其他同时开发的文件有 5 个错误，另有 670 个警告；本次三个代码文件专项检查通过 |
 
 测试覆盖首次基线、收入与支出同时发生、重启去重、大额精度、累计计数重置、写入节流、退出保存、损坏文件保护、版本隔离和源数据读取失败。

@@ -830,7 +830,7 @@ def validate_snapshot(value: object) -> dict:
     if not isinstance(value, dict):
         raise FrameError("快照必须是 JSON 对象")
     if type(value.get("v")) is not int or value["v"] != 3:
-        raise FrameError("角色快照需要 v3，请同时更新插件、桥接和 AIRI")
+        raise FrameError("角色快照需要 v3，请同时更新插件、桥接和 wow-companion")
     string_limits = {"session": 64, "guid": 96, "name": 64, "realm": 96, "class": 32, "zone": 192}
     result = {"v": 3}
     for key, maximum in string_limits.items():

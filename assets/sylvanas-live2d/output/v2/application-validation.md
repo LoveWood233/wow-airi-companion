@@ -12,7 +12,7 @@
 
 原强制眨眼在表情系统关闭时，用静态眼睛开度替换 Idle 动作的眼部曲线。哈欠动作即使写入闭眼参数，最终也会被改回睁眼。
 
-眨眼状态机现由 [eye-blink.ts](../../../../airi/packages/stage-ui-live2d/src/composables/live2d/eye-blink.ts) 管理。原 `motion-manager` 公共出口继续导出同一函数。
+眨眼状态机现由 [eye-blink.ts](../../../../wow-companion/packages/stage-ui-live2d/src/composables/live2d/eye-blink.ts) 管理。原 `motion-manager` 公共出口继续导出同一函数。
 
 当前 Cubism 4 动作存在眼部曲线时，强制眨眼将计时器因子与本帧动作开度相乘。没有眼部曲线时，仍以用户静态开度为基准，避免重复乘上上一帧闭眼值。
 
@@ -22,11 +22,11 @@
 
 实际鼠标输入原先经过 `Model.vue → Live2DModel.focus()`。SDK 0.4.0 使用 `atan2`、`cos` 和 `sin` 把所有指针位置投影到单位圆，模型中心也会得到满幅视线。
 
-[model-focus.ts](../../../../airi/packages/stage-ui-live2d/src/utils/model-focus.ts) 现在使用容器和模型布局的逆变换，再保留指针到中心的归一化距离。精确中心对应 `(0, 0)`，近中心移动保持小幅度，越界位置按轴限制在 `[-1, 1]`。生产 `Model.vue` 已调用这一适配器，没有修改 SDK 或依赖。
+[model-focus.ts](../../../../wow-companion/packages/stage-ui-live2d/src/utils/model-focus.ts) 现在使用容器和模型布局的逆变换，再保留指针到中心的归一化距离。精确中心对应 `(0, 0)`，近中心移动保持小幅度，越界位置按轴限制在 `[-1, 1]`。生产 `Model.vue` 已调用这一适配器，没有修改 SDK 或依赖。
 
 ## 定向回归
 
-[eye-blink.test.ts](../../../../airi/packages/stage-ui-live2d/src/composables/live2d/eye-blink.test.ts) 共 5 项通过：
+[eye-blink.test.ts](../../../../wow-companion/packages/stage-ui-live2d/src/composables/live2d/eye-blink.test.ts) 共 5 项通过：
 
 - 保留 Idle 动作的左右眼曲线，并允许自动眨眼在其上闭合。
 - 没有眼部曲线时，眨眼后双眼能恢复，避免反馈衰减。
@@ -38,20 +38,20 @@
 
 定向测试使用真实生产模块。它没有模拟 Pinia，也没有模拟缺失的工作区包。SDK 模型参数接口使用测试替身，不代表完整桌面应用或实际模型的渲染验收。
 
-[model-focus.test.ts](../../../../airi/packages/stage-ui-live2d/src/utils/model-focus.test.ts) 另有 8 项通过，覆盖中心、近中心、四个轴向、越界限制，以及容器缩放和模型布局变换。两组定向测试合计 13 项通过。
+[model-focus.test.ts](../../../../wow-companion/packages/stage-ui-live2d/src/utils/model-focus.test.ts) 另有 8 项通过，覆盖中心、近中心、四个轴向、越界限制，以及容器缩放和模型布局变换。两组定向测试合计 13 项通过。
 
 ## 实际命令与结果
 
-以下命令在 `airi` 目录执行。未安装依赖，未更改 TypeScript 或 Vitest 配置。
+以下命令在 `wow-companion` 目录执行。未安装依赖，未更改 TypeScript 或 Vitest 配置。
 
 | 命令 | 结果 | 日志 |
 | --- | --- | --- |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-ui-live2d exec vitest run --project node src/utils/model-focus.test.ts src/composables/live2d/eye-blink.test.ts` | 退出码 0，13 项通过 | [定向回归](application-checks/targeted-motion-tests.txt) |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-ui-live2d exec vitest run --project node src/composables/live2d/motion-manager.test.ts` | 退出码 1，缺失工作区驱动包，0 项执行 | [关联回归](application-checks/motion-manager-tests.txt) |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-ui-live2d typecheck` | 退出码 127，缺少 `vue-tsc` | [包类型检查](application-checks/package-typecheck.txt) |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-ui-live2d exec vitest run --project node src/utils/model-focus.test.ts src/composables/live2d/eye-blink.test.ts` | 退出码 0，13 项通过 | [定向回归](application-checks/targeted-motion-tests.txt) |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-ui-live2d exec vitest run --project node src/composables/live2d/motion-manager.test.ts` | 退出码 1，缺失工作区驱动包，0 项执行 | [关联回归](application-checks/motion-manager-tests.txt) |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-ui-live2d typecheck` | 退出码 127，缺少 `vue-tsc` | [包类型检查](application-checks/package-typecheck.txt) |
 | `pnpm --config.verify-deps-before-run=false typecheck` | 退出码 127，缺少 `turbo` | [根类型检查](application-checks/root-typecheck.txt) |
 | `pnpm --config.verify-deps-before-run=false lint` | 退出码 127，缺少 `moeru-lint` | [格式检查](application-checks/root-lint.txt) |
 
-关联回归的导入错误为缺失 `@proj-airi/model-driver-magic-live2d`。该包的公共入口指向构建产物，当前工作区未提供可用的安装或构建结果。
+关联回归的导入错误为缺失 `@wow-companion/model-driver-magic-live2d`。该包的公共入口指向构建产物，当前工作区未提供可用的安装或构建结果。
 
 定向回归通过不能替代受阻的关联回归、类型检查或格式检查。真实模型的 Core、动作播放和浏览器截图需另看对应模型报告。

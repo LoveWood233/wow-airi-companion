@@ -309,7 +309,7 @@ async function run(options) {
       'Each parameter is tested at its minimum and maximum with all other parameters at their defaults.',
       'Interior keyforms and combined parameter states are not tested.',
       'Changed drawable data does not prove an acceptable visible gesture.',
-      'No AIRI import, persistence, rendering, motion playback, physics or speech timing is tested.',
+      'No WOW_COMPANION import, persistence, rendering, motion playback, physics or speech timing is tested.',
     ],
   }
   const inputPaths = [options.model, options.core]

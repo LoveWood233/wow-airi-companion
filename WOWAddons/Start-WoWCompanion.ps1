@@ -1,5 +1,5 @@
-param(
-    [string]$AiriPath = (Join-Path (Split-Path $PSScriptRoot -Parent) 'airi'),
+﻿param(
+    [string]$CompanionPath = (Join-Path (Split-Path $PSScriptRoot -Parent) 'wow-companion'),
     [string]$UserDataPath = $env:APP_USER_DATA_PATH,
     [switch]$BridgeOnly,
     [ValidateSet('retail', 'forever')][string]$Game = 'retail',
@@ -12,42 +12,47 @@ if ($BridgeOnly) {
     & $bridgeStart -Game $Game
     return
 }
-if (-not (Test-Path -LiteralPath (Join-Path $AiriPath 'apps\stage-tamagotchi\package.json'))) {
-    throw "魔兽陪伴精灵 source was not found: $AiriPath. Pass -AiriPath with the source directory."
+if (-not (Test-Path -LiteralPath (Join-Path $CompanionPath 'apps\stage-tamagotchi\package.json'))) {
+    throw "魔兽陪伴精灵 source was not found: $CompanionPath. Pass -CompanionPath with the source directory."
 }
 Write-Output '正在启动魔兽陪伴精灵。开启陪伴连接后，程序会自动管理桥接。'
 $oldUserDataPath = $env:APP_USER_DATA_PATH
-Push-Location -LiteralPath $AiriPath
+Push-Location -LiteralPath $CompanionPath
 try {
     $usingDefaultUserDataPath = [string]::IsNullOrWhiteSpace($UserDataPath)
     if ($usingDefaultUserDataPath) {
-        $UserDataPath = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'
+        $UserDataPath = Join-Path ([Environment]::GetFolderPath('UserProfile')) '.wow-companion'
     }
     $resolvedUserDataPath = [System.IO.Path]::GetFullPath($UserDataPath.Trim())
     if ($usingDefaultUserDataPath) {
-        $oldProfile = Join-Path ([Environment]::GetFolderPath('ApplicationData')) '@proj-airi\stage-tamagotchi'
         $hasNewData = (Test-Path -LiteralPath (Join-Path $resolvedUserDataPath 'Local Storage') -PathType Container) -or (Test-Path -LiteralPath (Join-Path $resolvedUserDataPath 'app-config.json') -PathType Leaf)
-        $hasOldData = (Test-Path -LiteralPath (Join-Path $oldProfile 'Local Storage') -PathType Container) -or (Test-Path -LiteralPath (Join-Path $oldProfile 'app-config.json') -PathType Leaf)
-        if (-not $hasNewData -and $hasOldData) {
-            throw "Existing 魔兽陪伴精灵 data was found at $oldProfile. Back up and migrate a consistent profile to $resolvedUserDataPath before starting. AppData can show a merged MSIX view, so this launcher will not copy it automatically. To deliberately keep the old directory, pass -UserDataPath '$oldProfile'."
+        $previousProfiles = @(
+            (Join-Path ([Environment]::GetFolderPath('UserProfile')) '.airi-wow-companion'),
+            (Join-Path ([Environment]::GetFolderPath('ApplicationData')) '@proj-airi\stage-tamagotchi')
+        )
+        foreach ($oldProfile in $previousProfiles) {
+            $hasOldData = (Test-Path -LiteralPath (Join-Path $oldProfile 'Local Storage') -PathType Container) -or (Test-Path -LiteralPath (Join-Path $oldProfile 'app-config.json') -PathType Leaf)
+            if (-not $hasNewData -and $hasOldData) {
+                throw "Existing 魔兽陪伴精灵 data was found at $oldProfile. Close the previous application, then run node apps/stage-tamagotchi/scripts/migrate-profile.mjs --source '$oldProfile' --target '$resolvedUserDataPath' --source-closed from the wow-companion source directory. The original profile remains available for rollback. An explicit -UserDataPath selects an independent profile."
+            }
         }
     }
     New-Item -ItemType Directory -Path $resolvedUserDataPath -Force | Out-Null
     # Keep the profile outside AppData, which packaged launchers can redirect.
     $env:APP_USER_DATA_PATH = $resolvedUserDataPath
     Write-Output "魔兽陪伴精灵数据目录： $resolvedUserDataPath"
-    Write-Output "魔兽陪伴精灵程序目录： $AiriPath"
-    $appPath = Join-Path $AiriPath 'apps\stage-tamagotchi'
+    Write-Output "魔兽陪伴精灵程序目录： $CompanionPath"
+    $appPath = Join-Path $CompanionPath 'apps\stage-tamagotchi'
     $packaged = Join-Path $appPath 'dist-portable-2.27.1\win-unpacked\wow-companion.exe'
     $usePackaged = -not $Dev -and (Test-Path -LiteralPath $packaged -PathType Leaf)
     if (-not $usePackaged) {
-        if (-not (Test-Path -LiteralPath (Join-Path $AiriPath 'node_modules'))) {
+        if (-not (Test-Path -LiteralPath (Join-Path $CompanionPath 'node_modules'))) {
             throw '魔兽陪伴精灵 dependencies are missing. Read the setup section in wow-companion-implementation.html.'
         }
         $pnpm = Get-Command pnpm.cmd -ErrorAction Stop
     }
     if ($Dev) {
-        & $pnpm.Source -F '@proj-airi/stage-tamagotchi' dev
+        & $pnpm.Source -F '@wow-companion/stage-tamagotchi' dev
         if ($LASTEXITCODE -ne 0) { throw "魔兽陪伴精灵 exited with code $LASTEXITCODE." }
         return
     }
@@ -58,10 +63,10 @@ try {
     }
     else {
         $executable = Join-Path $appPath 'node_modules\electron\dist\electron.exe'
-        $workingDirectory = $AiriPath
+        $workingDirectory = $CompanionPath
         if (-not (Test-Path -LiteralPath $executable)) { throw 'Electron runtime is missing. Complete the 魔兽陪伴精灵 installation first.' }
         if (-not (Test-Path -LiteralPath (Join-Path $appPath 'out\main\index.js'))) {
-            & $pnpm.Source -F '@proj-airi/stage-tamagotchi' build
+            & $pnpm.Source -F '@wow-companion/stage-tamagotchi' build
             if ($LASTEXITCODE -ne 0) { throw '魔兽陪伴精灵 build failed. See the build output above.' }
         }
         Write-Output '发行目录尚未构建，使用当前源码的桌面构建。'

@@ -73,7 +73,7 @@ class ProtocolTests(unittest.TestCase):
         legacy = snapshot(v=2)
         del legacy["faction"]
         del legacy["race"]
-        with self.assertRaisesRegex(FrameError, "v3.*插件、桥接和 AIRI"):
+        with self.assertRaisesRegex(FrameError, "v3.*插件、桥接和 wow-companion"):
             encode_frame(legacy)
 
     def test_faction_and_race_reject_missing_invalid_types_and_control_characters(self):
@@ -359,7 +359,7 @@ class HttpTests(unittest.TestCase):
     def test_origin_validation(self):
         for origin in ("null", "https://localhost.evil.example", "https://evil@localhost", "file://", "http://localhost/path"):
             self.assertFalse(allowed_origin(origin))
-        self.assertTrue(allowed_origin("airi://local"))
+        self.assertTrue(allowed_origin("wow-companion://local"))
 
 
 if __name__ == "__main__":

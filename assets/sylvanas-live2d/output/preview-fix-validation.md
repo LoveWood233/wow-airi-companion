@@ -2,13 +2,13 @@
 
 本次浏览器检查通过。输入 ZIP SHA-256：`fb7dbae27c1cd59d332e27ff801c2b0066fbc030a251ea3d5bbbd6c12b6c6db5`。
 
-这是当前仓库模块的真实浏览器检查，没有启动 AIRI 完整应用。未覆盖 Electron 导入、模型存储、选择或重启持久化。
+这是当前仓库模块的真实浏览器检查，没有启动 wow-companion 完整应用。未覆盖 Electron 导入、模型存储、选择或重启持久化。
 
 ## 修复与证据
 
 含 Idle 的 ZIP 在旧预览函数中触发异步动作启动，模型先被清理，随后出现 `undefined.stopAllMotions`。
 
-[预览函数](../../../airi/packages/stage-ui-live2d/src/utils/live2d-preview.ts) 现在关闭自动更新和动作预加载。构造、加载和绘制位于同一资源作用域，`finally` 释放模型、纹理、应用和画布。文件直接包装为 `File`，不再创建额外对象 URL。
+[预览函数](../../../wow-companion/packages/stage-ui-live2d/src/utils/live2d-preview.ts) 现在关闭自动更新和动作预加载。构造、加载和绘制位于同一资源作用域，`finally` 释放模型、纹理、应用和画布。文件直接包装为 `File`，不再创建额外对象 URL。
 
 | 检查 | 结果 | 证据 |
 | --- | --- | --- |
@@ -29,7 +29,7 @@
 - 实际 Idle 播放超过四秒，已按项目实现删除 SDK 默认 `breath`。`ParamBreath` 覆盖 `0→1`，Body 顶点最大变化约 `0.003547`。
 - 停止 Idle 的八秒控制阶段中，呼吸保持 `0`、Body 顶点不变，Groups 对应的原生眨眼实际覆盖 `0→1`。
 
-原生 SDK 在 Idle 更新成功时跳过自动眨眼，因此 Idle 采样中没有原生眨眼。AIRI 默认开启的 Force Auto Blink 插件能补充这一过程，依据是项目源码。本工具没有运行完整应用的插件组合或用户持久化设置，不能据此声称完成应用内同时播放验证。
+原生 SDK 在 Idle 更新成功时跳过自动眨眼，因此 Idle 采样中没有原生眨眼。wow-companion 默认开启的 Force Auto Blink 插件能补充这一过程，依据是项目源码。本工具没有运行完整应用的插件组合或用户持久化设置，不能据此声称完成应用内同时播放验证。
 
 [默认交付预览](preview.png) · [脸部对照](browser-validation/face-comparison.png) · [Idle 采样查看页](browser-validation/idle-sampling.html)
 
@@ -73,12 +73,12 @@ Copy-Item "$validation/runtime-default.png" 'assets/sylvanas-live2d/output/previ
 
 ## 要求的项目检查
 
-以下命令均在 `airi` 目录、修复后的源码上实际执行。没有自动安装或修复依赖。
+以下命令均在 `wow-companion` 目录、修复后的源码上实际执行。没有自动安装或修复依赖。
 
 | 命令 | 退出码与实际结果 |
 | --- | --- |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-ui-live2d typecheck` | `127`，缺少 `vue-tsc` |
-| `pnpm --config.verify-deps-before-run=false -F @proj-airi/stage-ui-live2d exec vitest run` | `1`，37 通过、2 失败，另有依赖导入和 Chromium 启动失败 |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-ui-live2d typecheck` | `127`，缺少 `vue-tsc` |
+| `pnpm --config.verify-deps-before-run=false -F @wow-companion/stage-ui-live2d exec vitest run` | `1`，37 通过、2 失败，另有依赖导入和 Chromium 启动失败 |
 | `pnpm --config.verify-deps-before-run=false typecheck` | `127`，缺少 `turbo` |
 | `pnpm --config.verify-deps-before-run=false lint` | `127`，缺少 `moeru-lint` |
 

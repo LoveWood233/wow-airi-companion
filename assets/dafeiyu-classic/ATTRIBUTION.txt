@@ -15,7 +15,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 本版是Q版二次设计，不是游戏模型导出，不声称获得Blizzard独立授权。
 https://news.blizzard.com/en-gb/article/23764288/season-of-mastery-blackwing-lair-is-now-live
 
-动作名与接口：LoveWood233/wow-airi-companion
+动作名与接口：LoveWood233/wow-companion
 https://github.com/LoveWood233/wow-airi-companion
 锁定版本：e3ddb35f8bf692c4fe3f8284caae9f4e4d526790。
 原114动作名、分类和事件映射来自该版本builtin/pack.json。
