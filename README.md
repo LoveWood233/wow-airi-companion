@@ -203,9 +203,7 @@ $addOnsPath = Read-Host '请输入正式服 Interface\AddOns 目录（相对于�
 
 本仓库的 `wow-companion/` 保存完整 wow-companion 源码。此前的版本化插件 ZIP 和增量 source ZIP 已从当前分支删除，历史提交仍保留。`snapshot-manifest.json` 已移除相应包的文件校验项与交付路径引用，其他历史同步元数据保留原有含义。保留的 `build-delivery.py` 使用原独立 wow-companion Git 仓库的差异生成增量包，不能直接把它在本合并快照仓库中的输出当作完整备份。
 
-## 上游与许可
-
-wow-companion 源自[上游源码仓库](https://github.com/moeru-ai/airi)，基线提交 `747d4f68aa42180671de3071fb78d5e6129433bd`，版本 `0.12.0-beta.5`。本仓库保存当前源码快照，不复制上游完整 Git 历史。
+## 开源许可
 
 保留 [wow-companion MIT License](wow-companion/LICENSE) 及源码、字体、模型和其他资源各自的许可、版权说明。各组件继续遵循其原有许可。
 
